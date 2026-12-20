@@ -1,0 +1,2002 @@
+[
+{
+"q": "¿Quién es considerado el Padre de la Patria uruguaya?",
+"o": [
+"José Gervasio Artigas",
+"Juan Antonio Lavalleja",
+"Fructuoso Rivera",
+"Manuel Oribe"
+],
+"a": 0
+},
+{
+"q": "¿En qué año desembarcaron los Treinta y Tres Orientales?",
+"o": [
+"1825",
+"1811",
+"1828",
+"1830"
+],
+"a": 0
+},
+{
+"q": "¿En qué playa desembarcaron los Treinta y Tres Orientales?",
+"o": [
+"Playa Brava",
+"Playa de la Agraciada",
+"Playa de los Pocitos",
+"Playa Ramírez"
+],
+"a": 1
+},
+{
+"q": "¿Quién encabezó la Cruzada Libertadora de los Treinta y Tres?",
+"o": [
+"Juan Antonio Lavalleja",
+"Venancio Flores",
+"Joaquín Suárez",
+"Rafael Hortiguera"
+],
+"a": 0
+},
+{
+"q": "¿En qué año se juró la primera Constitución del Uruguay?",
+"o": [
+"1825",
+"1830",
+"1828",
+"1852"
+],
+"a": 1
+},
+{
+"q": "¿Quién fue el primer presidente constitucional del Uruguay?",
+"o": [
+"Manuel Oribe",
+"Juan Antonio Lavalleja",
+"Fructuoso Rivera",
+"Joaquín Suárez"
+],
+"a": 2
+},
+{
+"q": "¿Qué batalla se libró el 18 de mayo de 1811?",
+"o": [
+"Las Piedras",
+"Sarandí",
+"Rincón",
+"Ituzaingó"
+],
+"a": 0
+},
+{
+"q": "¿Cómo se llama la migración del pueblo oriental tras Artigas en 1811?",
+"o": [
+"Marcha Patriótica",
+"Éxodo del Pueblo Oriental",
+"Retirada Grande",
+"Gran Travesía"
+],
+"a": 1
+},
+{
+"q": "¿Qué título tuvo Artigas al frente de la Liga Federal?",
+"o": [
+"Director Supremo",
+"Protector de los Pueblos Libres",
+"Gobernador Supremo",
+"Libertador del Sur"
+],
+"a": 1
+},
+{
+"q": "¿En qué país murió José Artigas?",
+"o": [
+"Paraguay",
+"Brasil",
+"Argentina",
+"Uruguay"
+],
+"a": 0
+},
+{
+"q": "¿Qué se conmemora el 25 de agosto?",
+"o": [
+"La Jura de la Constitución",
+"La Declaratoria de la Independencia",
+"La batalla de Las Piedras",
+"El desembarco de los Treinta y Tres"
+],
+"a": 1
+},
+{
+"q": "¿Qué se conmemora el 18 de julio?",
+"o": [
+"La batalla de Las Piedras",
+"La Declaratoria de la Independencia",
+"La Jura de la primera Constitución",
+"El natalicio de Artigas"
+],
+"a": 2
+},
+{
+"q": "¿Qué se recuerda el 19 de junio?",
+"o": [
+"La Jura de la Constitución",
+"El golpe de Estado de 1973",
+"El natalicio de Artigas",
+"La batalla de Sarandí"
+],
+"a": 2
+},
+{
+"q": "¿Qué ciudad sitió Manuel Oribe durante la Guerra Grande?",
+"o": [
+"Colonia",
+"Salto",
+"Paysandú",
+"Montevideo"
+],
+"a": 3
+},
+{
+"q": "¿Cómo se llamó el territorio uruguayo bajo dominio luso-brasileño?",
+"o": [
+"Provincia Gaucha",
+"Reino Cisandino",
+"Capitanía Oriental",
+"Provincia Cisplatina"
+],
+"a": 3
+},
+{
+"q": "¿Quién fundó Montevideo en 1726?",
+"o": [
+"Pedro de Mendoza",
+"Hernando Arias de Saavedra",
+"Juan de Garay",
+"Bruno Mauricio de Zabala"
+],
+"a": 3
+},
+{
+"q": "¿Qué navegante descubrió el Río de la Plata en 1516?",
+"o": [
+"Hernando de Magallanes",
+"Sebastián Gaboto",
+"Juan Díaz de Solís",
+"Américo Vespucio"
+],
+"a": 2
+},
+{
+"q": "¿Qué país fundó Colonia del Sacramento en 1680?",
+"o": [
+"Francia",
+"Portugal",
+"España",
+"Inglaterra"
+],
+"a": 1
+},
+{
+"q": "¿Quién fue presidente en 1903-1907 y otra vez en 1911-1915?",
+"o": [
+"Claudio Williman",
+"José Batlle y Ordóñez",
+"Feliciano Viera",
+"Baltasar Brum"
+],
+"a": 1
+},
+{
+"q": "¿Qué diario fundó José Batlle y Ordóñez?",
+"o": [
+"El Día",
+"El País",
+"El Observador",
+"Últimas Noticias"
+],
+"a": 0
+},
+{
+"q": "¿Qué jornada laboral estableció la ley batllista de 1915?",
+"o": [
+"Diez horas",
+"Seis horas",
+"Ocho horas",
+"Doce horas"
+],
+"a": 2
+},
+{
+"q": "¿Quién impulsó la reforma de la educación común, gratuita y obligatoria?",
+"o": [
+"José Enrique Rodó",
+"José Pedro Varela",
+"Carlos Vaz Ferreira",
+"Dámaso Larrañaga"
+],
+"a": 1
+},
+{
+"q": "¿En qué año comenzó la última dictadura cívico-militar?",
+"o": [
+"1973",
+"1968",
+"1976",
+"1980"
+],
+"a": 0
+},
+{
+"q": "¿Qué presidente electo disolvió el Parlamento en 1973?",
+"o": [
+"Jorge Pacheco Areco",
+"Juan María Bordaberry",
+"Gabriel Terra",
+"Julio María Sanguinetti"
+],
+"a": 1
+},
+{
+"q": "¿En qué año volvió la democracia con Sanguinetti como presidente?",
+"o": [
+"1984",
+"1985",
+"1983",
+"1989"
+],
+"a": 1
+},
+{
+"q": "¿Qué rechazó el pueblo en el plebiscito de noviembre de 1980?",
+"o": [
+"La Ley de Caducidad",
+"El Pacto del Club Naval",
+"El proyecto de constitución de la dictadura",
+"La ley de ocho horas"
+],
+"a": 2
+},
+{
+"q": "¿Qué guerrilla urbana lideró Raúl Sendic?",
+"o": [
+"MLN-Tupamaros",
+"Montoneros",
+"Sendero Luminoso",
+"Las FARC"
+],
+"a": 0
+},
+{
+"q": "¿Qué general fue el primer presidente del Frente Amplio?",
+"o": [
+"Óscar Gestido",
+"Liber Arce",
+"Hugo Batalla",
+"Líber Seregni"
+],
+"a": 3
+},
+{
+"q": "¿Qué caudillo blanco murió tras la batalla de Masoller en 1904?",
+"o": [
+"Basilio Muñoz",
+"Timoteo Aparicio",
+"Aparicio Saravia",
+"Luis Alberto de Herrera"
+],
+"a": 2
+},
+{
+"q": "¿Qué jefe defendió Paysandú en el sitio de 1864-1865?",
+"o": [
+"Manuel Oribe",
+"Lorenzo Batlle",
+"Leandro Gómez",
+"Venancio Flores"
+],
+"a": 2
+},
+{
+"q": "¿Qué potencia medió para el nacimiento del Estado uruguayo en 1828?",
+"o": [
+"Francia",
+"Gran Bretaña",
+"Estados Unidos",
+"Portugal"
+],
+"a": 1
+},
+{
+"q": "¿Contra qué país se libró la Guerra de la Triple Alianza, con Uruguay incluido?",
+"o": [
+"Bolivia",
+"Paraguay",
+"Chile",
+"Perú"
+],
+"a": 1
+},
+{
+"q": "¿Quién fue el primer director de la Biblioteca Nacional?",
+"o": [
+"José Pedro Varela",
+"Andrés Lamas",
+"Dámaso Antonio Larrañaga",
+"Bartolomé Hidalgo"
+],
+"a": 2
+},
+{
+"q": "¿Qué presidente uruguayo fue médico oncólogo?",
+"o": [
+"Tabaré Vázquez",
+"José Mujica",
+"Jorge Batlle",
+"Luis Alberto Lacalle"
+],
+"a": 0
+},
+{
+"q": "¿Qué líder blanco fue detenido al volver del exilio en 1984?",
+"o": [
+"Jorge Batlle",
+"Líber Seregni",
+"Zelmar Michelini",
+"Wilson Ferreira Aldunate"
+],
+"a": 3
+},
+{
+"q": "¿Qué acuerdo de 1984 habilitó la salida democrática?",
+"o": [
+"Pacto del Club Naval",
+"Pacto del Chuy",
+"Pacto de Olivos",
+"Acta de Mayo"
+],
+"a": 0
+},
+{
+"q": "¿Cómo se llama la ley de 1986 sobre juzgar delitos de la dictadura?",
+"o": [
+"Ley de Punto Final",
+"Ley de Amnistía General",
+"Ley de Obediencia Debida",
+"Ley de Caducidad"
+],
+"a": 3
+},
+{
+"q": "¿En qué año asumió el primer gobierno del Frente Amplio?",
+"o": [
+"1995",
+"2000",
+"2005",
+"2010"
+],
+"a": 2
+},
+{
+"q": "¿Qué presidente asumió en 1990?",
+"o": [
+"Luis Alberto Lacalle",
+"Julio María Sanguinetti",
+"Jorge Batlle",
+"Tabaré Vázquez"
+],
+"a": 0
+},
+{
+"q": "¿Quién gobernó Uruguay entre 2010 y 2015?",
+"o": [
+"Tabaré Vázquez",
+"Jorge Batlle",
+"Luis Lacalle Pou",
+"José «Pepe» Mujica"
+],
+"a": 3
+},
+{
+"q": "¿Quién escribió la letra del Himno Nacional?",
+"o": [
+"Bartolomé Hidalgo",
+"Francisco Acuña de Figueroa",
+"Juan Zorrilla de San Martín",
+"Pedro Figari"
+],
+"a": 1
+},
+{
+"q": "¿Quién compuso la música del Himno Nacional?",
+"o": [
+"Eduardo Fabini",
+"Alfredo Zitarrosa",
+"Francisco José Debali",
+"Gerardo Matos Rodríguez"
+],
+"a": 2
+},
+{
+"q": "¿Cómo empieza el Himno Nacional uruguayo?",
+"o": [
+"Orientales, la Patria o la tumba",
+"Libertad en la Patria oriental",
+"Con libertad ni ofendo ni temo",
+"Salve, tierra de Artigas"
+],
+"a": 0
+},
+{
+"q": "¿Cuántas franjas horizontales tiene la bandera nacional?",
+"o": [
+"Once",
+"Cinco",
+"Siete",
+"Nueve"
+],
+"a": 3
+},
+{
+"q": "¿Cuántos rayos tiene el Sol de Mayo de la bandera?",
+"o": [
+"Ocho",
+"Veinte",
+"Dieciséis",
+"Doce"
+],
+"a": 2
+},
+{
+"q": "¿Qué animal del escudo nacional simboliza la libertad?",
+"o": [
+"El buey",
+"El caballo",
+"El tero",
+"El ñandú"
+],
+"a": 1
+},
+{
+"q": "¿Qué simboliza el buey en el escudo nacional?",
+"o": [
+"La justicia",
+"La libertad",
+"La fuerza",
+"La abundancia"
+],
+"a": 3
+},
+{
+"q": "¿Qué tiene la bandera de Artigas que no tiene la nacional?",
+"o": [
+"Una estrella blanca",
+"Un escudo central",
+"Un sol dorado",
+"Una franja roja diagonal"
+],
+"a": 3
+},
+{
+"q": "¿Cómo se llama la moneda de Uruguay?",
+"o": [
+"Peso uruguayo",
+"Guaraní",
+"Real",
+"Bolívar"
+],
+"a": 0
+},
+{
+"q": "¿Qué significa «Oriental» en República Oriental del Uruguay?",
+"o": [
+"Cercano a Asia",
+"Al este de Brasil",
+"Al este del río Uruguay",
+"Gente de la costa norte"
+],
+"a": 2
+},
+{
+"q": "¿Cuál es la capital del departamento de Cerro Largo?",
+"o": [
+"Treinta y Tres",
+"Río Branco",
+"Rivera",
+"Melo"
+],
+"a": 3
+},
+{
+"q": "¿Cuál es la capital del departamento de Flores?",
+"o": [
+"Florida",
+"Trinidad",
+"Ismael Cortinas",
+"Durazno"
+],
+"a": 1
+},
+{
+"q": "¿Cuál es la capital del departamento de Lavalleja?",
+"o": [
+"Solís de Mataojo",
+"Pan de Azúcar",
+"Maldonado",
+"Minas"
+],
+"a": 3
+},
+{
+"q": "¿Cuál es la capital del departamento de Río Negro?",
+"o": [
+"Young",
+"Fray Bentos",
+"Mercedes",
+"Paysandú"
+],
+"a": 1
+},
+{
+"q": "¿Cuál es la capital del departamento de San José?",
+"o": [
+"San José de Mayo",
+"Ciudad del Plata",
+"Libertad",
+"Canelones"
+],
+"a": 0
+},
+{
+"q": "¿Cuál es la capital del departamento de Soriano?",
+"o": [
+"Dolores",
+"Cardona",
+"Fray Bentos",
+"Mercedes"
+],
+"a": 3
+},
+{
+"q": "¿Cuál es la capital del departamento de Colonia?",
+"o": [
+"Nueva Helvecia",
+"Carmelo",
+"Colonia del Sacramento",
+"Rosario"
+],
+"a": 2
+},
+{
+"q": "¿Cuántos departamentos tiene Uruguay?",
+"o": [
+"19",
+"15",
+"17",
+"21"
+],
+"a": 0
+},
+{
+"q": "¿Cuál es el departamento más pequeño del país?",
+"o": [
+"Flores",
+"Canelones",
+"Colonia",
+"Montevideo"
+],
+"a": 3
+},
+{
+"q": "¿Cuál es el departamento más extenso del país?",
+"o": [
+"Salto",
+"Cerro Largo",
+"Tacuarembó",
+"Rivera"
+],
+"a": 2
+},
+{
+"q": "¿En qué departamento está el Cerro Catedral, punto más alto del país?",
+"o": [
+"Rocha",
+"Rivera",
+"Lavalleja",
+"Maldonado"
+],
+"a": 3
+},
+{
+"q": "¿Qué río atraviesa el país y lo divide en dos mitades?",
+"o": [
+"Río Cuareim",
+"Río Santa Lucía",
+"Río Negro",
+"Río Yí"
+],
+"a": 2
+},
+{
+"q": "¿Qué río separa Uruguay de Argentina?",
+"o": [
+"Río Cuareim",
+"Río Uruguay",
+"Río Yaguarón",
+"Río Negro"
+],
+"a": 1
+},
+{
+"q": "¿Qué laguna comparten Uruguay y Brasil?",
+"o": [
+"Laguna Garzón",
+"Laguna Blanca",
+"Laguna del Sauce",
+"Laguna Merín"
+],
+"a": 3
+},
+{
+"q": "¿Qué estuario baña la costa sur de Uruguay?",
+"o": [
+"Río Paraná",
+"Río Paraguay",
+"Río Salado",
+"Río de la Plata"
+],
+"a": 3
+},
+{
+"q": "¿Qué represa comparten Uruguay y Argentina?",
+"o": [
+"Rincón del Bonete",
+"Baygorria",
+"Palmar",
+"Salto Grande"
+],
+"a": 3
+},
+{
+"q": "¿Qué embalse, también llamado Lago Gabriel Terra, está en el río Negro?",
+"o": [
+"Baygorria",
+"Salto Grande",
+"Palmar",
+"Rincón del Bonete"
+],
+"a": 3
+},
+{
+"q": "¿Qué ciudad de Rocha limita con Brasil por una avenida?",
+"o": [
+"Castillos",
+"La Paloma",
+"Chuy",
+"Lascano"
+],
+"a": 2
+},
+{
+"q": "¿Con qué ciudad brasileña forma frontera seca la ciudad de Rivera?",
+"o": [
+"Santana do Livramento",
+"Uruguaiana",
+"Jaguarão",
+"Chuí"
+],
+"a": 0
+},
+{
+"q": "¿Qué ciudad uruguaya se une con Gualeguaychú por un puente?",
+"o": [
+"Salto",
+"Paysandú",
+"Fray Bentos",
+"Colonia"
+],
+"a": 2
+},
+{
+"q": "¿En qué departamento están las Termas del Arapey?",
+"o": [
+"Artigas",
+"Paysandú",
+"Salto",
+"Rivera"
+],
+"a": 2
+},
+{
+"q": "¿En qué departamento está la ciudad de Atlántida?",
+"o": [
+"Maldonado",
+"Rocha",
+"San José",
+"Canelones"
+],
+"a": 3
+},
+{
+"q": "¿En qué departamento está la ciudad de Carmelo?",
+"o": [
+"Río Negro",
+"Colonia",
+"San José",
+"Soriano"
+],
+"a": 1
+},
+{
+"q": "¿En qué departamento está la ciudad de Dolores?",
+"o": [
+"Soriano",
+"Colonia",
+"Flores",
+"Durazno"
+],
+"a": 0
+},
+{
+"q": "¿Qué río abastece de agua potable a Montevideo?",
+"o": [
+"Río Cuareim",
+"Río Negro",
+"Río Yí",
+"Río Santa Lucía"
+],
+"a": 3
+},
+{
+"q": "¿Qué río marca la frontera con Brasil en el departamento de Artigas?",
+"o": [
+"Arapey",
+"Queguay",
+"Tacuarí",
+"Cuareim"
+],
+"a": 3
+},
+{
+"q": "¿Con qué dos países limita Uruguay?",
+"o": [
+"Brasil y Paraguay",
+"Argentina y Chile",
+"Paraguay y Argentina",
+"Argentina y Brasil"
+],
+"a": 3
+},
+{
+"q": "¿En qué departamento queda Punta del Este?",
+"o": [
+"Rocha",
+"Maldonado",
+"Canelones",
+"Colonia"
+],
+"a": 1
+},
+{
+"q": "¿Qué representa la escultura de Playa Brava en Punta del Este?",
+"o": [
+"Un pie",
+"Una cabeza",
+"Dedos de una mano",
+"Un ojo"
+],
+"a": 2
+},
+{
+"q": "¿Quién creó Casapueblo?",
+"o": [
+"Joaquín Torres García",
+"Carlos Páez Vilaró",
+"Eladio Dieste",
+"Pedro Figari"
+],
+"a": 1
+},
+{
+"q": "¿En qué lugar está Casapueblo?",
+"o": [
+"Punta Negra",
+"Cabo Polonio",
+"La Paloma",
+"Punta Ballena"
+],
+"a": 3
+},
+{
+"q": "¿Qué servicio no tuvo Cabo Polonio durante años?",
+"o": [
+"Faro",
+"Lobería",
+"Red eléctrica pública",
+"Playa"
+],
+"a": 2
+},
+{
+"q": "¿Qué animal se observa en la lobería de Cabo Polonio?",
+"o": [
+"Pingüinos",
+"Focas leopardo",
+"Lobos marinos",
+"Delfines rosados"
+],
+"a": 2
+},
+{
+"q": "¿Cómo se llega usualmente a Cabo Polonio desde la ruta?",
+"o": [
+"En tren",
+"En camión 4x4 por las dunas",
+"En lancha",
+"En teleférico"
+],
+"a": 1
+},
+{
+"q": "¿En qué año fue declarado Patrimonio Mundial el Barrio Histórico de Colonia?",
+"o": [
+"1995",
+"1985",
+"2005",
+"2015"
+],
+"a": 0
+},
+{
+"q": "¿Qué producto fabricaba el Anglo de Fray Bentos?",
+"o": [
+"Conservas de pescado",
+"Extracto de carne y corned beef",
+"Cuero curtido",
+"Lana peinada"
+],
+"a": 1
+},
+{
+"q": "¿Cómo se llama la calle empedrada más famosa de Colonia?",
+"o": [
+"Calle de los Suspiros",
+"Calle del Faro",
+"Calle de los Aromos",
+"Calle Real"
+],
+"a": 0
+},
+{
+"q": "¿Qué teatro de Montevideo se inauguró en 1856?",
+"o": [
+"Teatro Larrañaga",
+"Teatro Macció",
+"Teatro Politeama",
+"Teatro Solís"
+],
+"a": 3
+},
+{
+"q": "¿Qué edificio de Plaza Independencia fue el más alto de Sudamérica en 1928?",
+"o": [
+"Palacio Legislativo",
+"Torre Ejecutiva",
+"Palacio Taranco",
+"Palacio Salvo"
+],
+"a": 3
+},
+{
+"q": "¿Quién descansa en el mausoleo subterráneo de Plaza Independencia?",
+"o": [
+"Lavalleja",
+"Rivera",
+"Batlle y Ordóñez",
+"Artigas"
+],
+"a": 3
+},
+{
+"q": "¿Cómo se llama el antiguo portón de la muralla que está en Plaza Independencia?",
+"o": [
+"Puerta del Sol",
+"Puerta de la Ciudadela",
+"Puerta de Colonia",
+"Puerta del Cabildo"
+],
+"a": 1
+},
+{
+"q": "¿Qué mercado de Montevideo es famoso por sus parrillas?",
+"o": [
+"Mercado del Puerto",
+"Mercado Modelo",
+"Mercado Central",
+"Mercado Agrícola"
+],
+"a": 0
+},
+{
+"q": "¿Quién fundó el balneario Piriápolis?",
+"o": [
+"Carlos Páez Vilaró",
+"Francisco Piria",
+"José Batlle y Ordóñez",
+"Antonio Lussich"
+],
+"a": 1
+},
+{
+"q": "¿En qué departamento está el Salto del Penitente?",
+"o": [
+"Lavalleja",
+"Rocha",
+"Tacuarembó",
+"Durazno"
+],
+"a": 0
+},
+{
+"q": "¿Qué fortaleza histórica está en el Parque Nacional Santa Teresa?",
+"o": [
+"Fortaleza San Miguel",
+"Fortaleza de San Carlos",
+"Fortaleza de Santa Teresa",
+"Fortaleza del Cerro"
+],
+"a": 2
+},
+{
+"q": "¿En qué departamento está Punta del Diablo?",
+"o": [
+"Rocha",
+"Maldonado",
+"Canelones",
+"Colonia"
+],
+"a": 0
+},
+{
+"q": "¿Qué puente ondulado une Punta del Este con La Barra?",
+"o": [
+"Puente de La Barra",
+"Puente Brasil",
+"Puente del Plata",
+"Puente de Laguna Garzón"
+],
+"a": 0
+},
+{
+"q": "¿Qué ingeniero diseñó la iglesia de ladrillo de Atlántida?",
+"o": [
+"Julio Vilamajó",
+"Carlos Ott",
+"Eladio Dieste",
+"Mario Payssé Reyes"
+],
+"a": 2
+},
+{
+"q": "¿Qué isla frente a Punta del Este tiene una gran colonia de lobos marinos?",
+"o": [
+"Isla San Gabriel",
+"Isla de Lobos",
+"Isla Gorriti",
+"Isla de Flores"
+],
+"a": 1
+},
+{
+"q": "¿En qué departamento está el museo de Gardel en Valle Edén?",
+"o": [
+"Rivera",
+"Tacuarembó",
+"Durazno",
+"Cerro Largo"
+],
+"a": 1
+},
+{
+"q": "¿En qué año la UNESCO declaró el candombe Patrimonio Inmaterial?",
+"o": [
+"2009",
+"2001",
+"2012",
+"2015"
+],
+"a": 0
+},
+{
+"q": "¿Cuáles son los tres tambores del candombe?",
+"o": [
+"Chico, repique y piano",
+"Bombo, caja y platillo",
+"Tumba, quinto y conga",
+"Bongó, tan-tan y bata"
+],
+"a": 0
+},
+{
+"q": "¿En qué barrios montevideanos nacieron las Llamadas?",
+"o": [
+"Barrio Sur y Palermo",
+"Malvín y Buceo",
+"Pocitos y Carrasco",
+"Cordón y Tres Cruces"
+],
+"a": 0
+},
+{
+"q": "¿Qué instrumentos acompañan a la murga uruguaya?",
+"o": [
+"Charango, quena y zampoña",
+"Guitarra y bandoneón",
+"Bombo, platillos y redoblante",
+"Violín y acordeón"
+],
+"a": 2
+},
+{
+"q": "¿Cómo se llama la canción final de una murga?",
+"o": [
+"Retirada",
+"Saludo",
+"Cuplé",
+"Popurrí"
+],
+"a": 0
+},
+{
+"q": "¿Dónde se realiza el Concurso Oficial de Agrupaciones Carnavalescas?",
+"o": [
+"Teatro de Verano",
+"Teatro Solís",
+"Estadio Centenario",
+"Palacio Peñarol"
+],
+"a": 0
+},
+{
+"q": "¿Qué se dice del Carnaval uruguayo?",
+"o": [
+"Que dura un solo fin de semana",
+"Que se hace en julio",
+"Que solo existe en Salto",
+"Que es el más largo del mundo"
+],
+"a": 3
+},
+{
+"q": "¿Qué personaje de las Llamadas lleva una escoba?",
+"o": [
+"El Gramillero",
+"El Escobero",
+"La Mama Vieja",
+"El Vedette"
+],
+"a": 1
+},
+{
+"q": "¿Qué cantautor uruguayo es autor de «Stefanie» y «Doña Soledad»?",
+"o": [
+"Daniel Viglietti",
+"Jaime Roos",
+"Eduardo Mateo",
+"Alfredo Zitarrosa"
+],
+"a": 3
+},
+{
+"q": "¿Qué músico, apodado «El Negro», fue cantante de Totem?",
+"o": [
+"Hugo Fattoruso",
+"Rubén Rada",
+"Jorge Drexler",
+"Jaime Roos"
+],
+"a": 1
+},
+{
+"q": "¿Quién compuso «Brindis por Pierrot»?",
+"o": [
+"Rubén Rada",
+"Alfredo Zitarrosa",
+"Jaime Roos",
+"Jorge Drexler"
+],
+"a": 2
+},
+{
+"q": "¿Qué uruguayo ganó el Óscar por «Al otro lado del río»?",
+"o": [
+"Jaime Roos",
+"Jorge Drexler",
+"Rubén Rada",
+"Eduardo Mateo"
+],
+"a": 1
+},
+{
+"q": "¿Quién compuso el tango «La Cumparsita»?",
+"o": [
+"Carlos Gardel",
+"Gerardo Matos Rodríguez",
+"Julio Sosa",
+"Eduardo Fabini"
+],
+"a": 1
+},
+{
+"q": "¿Qué cantante de tango uruguayo era conocido como «El Varón del Tango»?",
+"o": [
+"Roberto Goyeneche",
+"Julio Sosa",
+"Héctor Gagliardi",
+"Alberto Castillo"
+],
+"a": 1
+},
+{
+"q": "¿Quiénes integraban el dúo Los Olimareños?",
+"o": [
+"Daniel Viglietti y Zitarrosa",
+"Rada y Roos",
+"Los Zucará",
+"Braulio López y Pepe Guerra"
+],
+"a": 3
+},
+{
+"q": "¿Quién compuso «A desalambrar»?",
+"o": [
+"Alfredo Zitarrosa",
+"Rubén Rada",
+"Jaime Roos",
+"Daniel Viglietti"
+],
+"a": 3
+},
+{
+"q": "¿Qué escritor uruguayo escribió «La tregua» y «Gracias por el fuego»?",
+"o": [
+"Eduardo Galeano",
+"Juan Carlos Onetti",
+"Horacio Quiroga",
+"Mario Benedetti"
+],
+"a": 3
+},
+{
+"q": "¿Quién escribió «Las venas abiertas de América Latina»?",
+"o": [
+"Eduardo Galeano",
+"José Enrique Rodó",
+"Mario Benedetti",
+"Felisberto Hernández"
+],
+"a": 0
+},
+{
+"q": "¿Qué escritor uruguayo es autor de «Cuentos de la selva»?",
+"o": [
+"Felisberto Hernández",
+"Horacio Quiroga",
+"Juan Carlos Onetti",
+"Mario Levrero"
+],
+"a": 1
+},
+{
+"q": "¿Cómo se llama la ciudad ficticia de las novelas de Onetti?",
+"o": [
+"Villa Rica",
+"Santa María",
+"San Carlos",
+"Santa Teresa"
+],
+"a": 1
+},
+{
+"q": "¿Qué escritor uruguayo ganó el Premio Cervantes en 1980?",
+"o": [
+"Idea Vilariño",
+"Juan Carlos Onetti",
+"Mario Benedetti",
+"Eduardo Galeano"
+],
+"a": 1
+},
+{
+"q": "¿Quién escribió el ensayo «Ariel» en 1900?",
+"o": [
+"José Pedro Varela",
+"Eduardo Acevedo Díaz",
+"José Enrique Rodó",
+"Carlos Vaz Ferreira"
+],
+"a": 2
+},
+{
+"q": "¿Qué dramaturgo uruguayo escribió «M'hijo el dotor»?",
+"o": [
+"Carlos Gorostiza",
+"Ernesto Herrera",
+"Florencio Sánchez",
+"Mauricio Rosencof"
+],
+"a": 2
+},
+{
+"q": "¿Qué poeta uruguaya fue llamada «Juana de América»?",
+"o": [
+"Idea Vilariño",
+"Juana de Ibarbourou",
+"Sara de Ibáñez",
+"Delmira Agustini"
+],
+"a": 1
+},
+{
+"q": "¿Qué poeta uruguaya escribió «Los cálices vacíos»?",
+"o": [
+"Juana de Ibarbourou",
+"Idea Vilariño",
+"María Eugenia Vaz Ferreira",
+"Delmira Agustini"
+],
+"a": 3
+},
+{
+"q": "¿Qué pintor uruguayo fundó el Universalismo Constructivo?",
+"o": [
+"Pedro Figari",
+"Juan Manuel Blanes",
+"Joaquín Torres García",
+"Rafael Barradas"
+],
+"a": 2
+},
+{
+"q": "¿Quién pintó «El juramento de los Treinta y Tres Orientales»?",
+"o": [
+"Pedro Figari",
+"Carlos Páez Vilaró",
+"Joaquín Torres García",
+"Juan Manuel Blanes"
+],
+"a": 3
+},
+{
+"q": "¿Qué pintor uruguayo retrató escenas de candombe y de gauchos?",
+"o": [
+"Rafael Barradas",
+"Juan Manuel Blanes",
+"Carlos Federico Sáez",
+"Pedro Figari"
+],
+"a": 3
+},
+{
+"q": "¿Quién escribió el poema épico «Tabaré»?",
+"o": [
+"Julio Herrera y Reissig",
+"Carlos Roxlo",
+"Juan Zorrilla de San Martín",
+"Bartolomé Hidalgo"
+],
+"a": 2
+},
+{
+"q": "¿Quién es considerado iniciador de la poesía gauchesca?",
+"o": [
+"Hilario Ascasubi",
+"Estanislao del Campo",
+"Bartolomé Hidalgo",
+"José Hernández"
+],
+"a": 2
+},
+{
+"q": "¿Cuántos años dura el mandato presidencial?",
+"o": [
+"Cinco años",
+"Cuatro años",
+"Seis años",
+"Tres años"
+],
+"a": 0
+},
+{
+"q": "¿Cuántos diputados tiene la Cámara de Representantes?",
+"o": [
+"120",
+"75",
+"99",
+"90"
+],
+"a": 2
+},
+{
+"q": "¿Cuántos senadores tiene la Cámara, sin contar al vicepresidente?",
+"o": [
+"19",
+"30",
+"50",
+"40"
+],
+"a": 1
+},
+{
+"q": "¿Qué característica tiene el voto en Uruguay?",
+"o": [
+"Es optativo",
+"Es solo para hombres",
+"Es por correo únicamente",
+"Es obligatorio"
+],
+"a": 3
+},
+{
+"q": "¿Cómo se llaman los dos partidos tradicionales?",
+"o": [
+"Colorado y Nacional",
+"Radical y Socialista",
+"Liberal y Conservador",
+"Frente Amplio y Colorado"
+],
+"a": 0
+},
+{
+"q": "¿En qué año se fundó el Frente Amplio?",
+"o": [
+"1971",
+"1960",
+"1984",
+"1989"
+],
+"a": 0
+},
+{
+"q": "¿A partir de qué edad se vota en Uruguay?",
+"o": [
+"18 años",
+"16 años",
+"20 años",
+"21 años"
+],
+"a": 0
+},
+{
+"q": "¿En qué año la Constitución separó a la Iglesia del Estado?",
+"o": [
+"1934",
+"1967",
+"1830",
+"1918"
+],
+"a": 3
+},
+{
+"q": "¿Qué órgano colegiado gobernó entre 1952 y 1967?",
+"o": [
+"Consejo Nacional de Gobierno",
+"Directorio Central",
+"Junta de Gobierno",
+"Triunvirato Oriental"
+],
+"a": 0
+},
+{
+"q": "¿Cómo se llama el edificio sede de la Presidencia en Plaza Independencia?",
+"o": [
+"Edificio Libertad",
+"Torre Ejecutiva",
+"Palacio Salvo",
+"Palacio Taranco"
+],
+"a": 1
+},
+{
+"q": "¿Qué órgano encabeza el Poder Judicial?",
+"o": [
+"Suprema Corte de Justicia",
+"Corte Electoral",
+"Fiscalía de Corte",
+"Tribunal Constitucional"
+],
+"a": 0
+},
+{
+"q": "¿Cómo se llama el jefe del gobierno de cada departamento?",
+"o": [
+"Prefecto",
+"Alcalde",
+"Gobernador",
+"Intendente"
+],
+"a": 3
+},
+{
+"q": "¿Qué mecanismo permite que el pueblo derogue una ley votando?",
+"o": [
+"Referéndum",
+"Balotaje",
+"Cabildo abierto",
+"Interpelación"
+],
+"a": 0
+},
+{
+"q": "¿Cómo se llama la segunda vuelta electoral presidencial?",
+"o": [
+"Plebiscito",
+"Referéndum",
+"Balotaje",
+"Interpelación"
+],
+"a": 2
+},
+{
+"q": "¿Qué héroe italiano organizó la Legión Italiana en Montevideo?",
+"o": [
+"Giuseppe Garibaldi",
+"Camillo Cavour",
+"Víctor Manuel II",
+"Giuseppe Mazzini"
+],
+"a": 0
+},
+{
+"q": "¿Qué médica y feminista fue la primera en graduarse en Uruguay?",
+"o": [
+"Paulina Luisi",
+"Delmira Agustini",
+"María Abella de Ramírez",
+"Juana de Ibarbourou"
+],
+"a": 0
+},
+{
+"q": "¿Qué expresidente se suicidó en 1933 contra el golpe de Terra?",
+"o": [
+"Baltasar Brum",
+"Claudio Williman",
+"Feliciano Viera",
+"Juan Campisteguy"
+],
+"a": 0
+},
+{
+"q": "¿Qué presidente dio un golpe de Estado en 1933?",
+"o": [
+"Gabriel Terra",
+"Alfredo Baldomir",
+"Juan Campisteguy",
+"Tomás Berreta"
+],
+"a": 0
+},
+{
+"q": "¿Quién creó el Arboretum de Punta Ballena?",
+"o": [
+"Eladio Dieste",
+"Francisco Piria",
+"Carlos Thays",
+"Antonio Lussich"
+],
+"a": 3
+},
+{
+"q": "¿Qué poeta modernista escribió «Los éxtasis de la montaña»?",
+"o": [
+"Julio Herrera y Reissig",
+"Carlos Roxlo",
+"José Enrique Rodó",
+"Emilio Oribe"
+],
+"a": 0
+},
+{
+"q": "¿Qué corte de carne lleva el chivito al pan?",
+"o": [
+"Lomo",
+"Vacío",
+"Entraña",
+"Asado de tira"
+],
+"a": 0
+},
+{
+"q": "¿En qué balneario se dice que nació el chivito?",
+"o": [
+"Punta del Este",
+"Piriápolis",
+"La Paloma",
+"Colonia"
+],
+"a": 0
+},
+{
+"q": "¿Con qué se rellena tradicionalmente la pasta frola?",
+"o": [
+"Queso crema",
+"Jamón y queso",
+"Dulce de membrillo",
+"Chocolate amargo"
+],
+"a": 2
+},
+{
+"q": "¿Qué masa frita se come con mate los días de lluvia?",
+"o": [
+"Churro",
+"Empanada",
+"Torta frita",
+"Buñuelo de acelga"
+],
+"a": 2
+},
+{
+"q": "¿Qué cooperativa láctea es emblema de los productos uruguayos?",
+"o": [
+"Ilolay",
+"La Serenísima",
+"Sancor",
+"Conaprole"
+],
+"a": 3
+},
+{
+"q": "¿Cuál es una marca uruguaya de yerba mate?",
+"o": [
+"Taragüí",
+"Rosamonte",
+"Canarias",
+"Cruz de Malta"
+],
+"a": 2
+},
+{
+"q": "¿Qué lleva el gramajo?",
+"o": [
+"Arroz, carne y arvejas",
+"Fideos, queso y tomate",
+"Papas fritas, jamón y huevo",
+"Polenta, pollo y morrón"
+],
+"a": 2
+},
+{
+"q": "¿Cómo se llama el sándwich triple clásico de las confiterías?",
+"o": [
+"Gramajo",
+"Chivito canadiense",
+"Olímpico",
+"Carlitos"
+],
+"a": 2
+},
+{
+"q": "¿Qué postre de Paysandú lleva bizcochuelo, nata y durazno?",
+"o": [
+"Lemon pie",
+"Tarta Balcarce",
+"Chaja",
+"Imperial"
+],
+"a": 2
+},
+{
+"q": "¿Cómo se llama el postre de queso con dulce de membrillo?",
+"o": [
+"Martín Fierro",
+"Flan mixto",
+"Tres leches",
+"Postre Balcarce"
+],
+"a": 0
+},
+{
+"q": "¿Qué bebida mezcla vino blanco seco y espumante?",
+"o": [
+"Grappamiel",
+"Clericó",
+"Fernet con cola",
+"Medio y medio"
+],
+"a": 3
+},
+{
+"q": "¿Qué cepa es la emblemática de Uruguay?",
+"o": [
+"Torrontés",
+"Malbec",
+"Tannat",
+"Carménère"
+],
+"a": 2
+},
+{
+"q": "¿Qué embutido de sangre se sirve en el asado?",
+"o": [
+"Salame",
+"Mortadela",
+"Morcilla",
+"Longaniza"
+],
+"a": 2
+},
+{
+"q": "¿Cómo se llama la milanesa con jamón, salsa y queso?",
+"o": [
+"A caballo",
+"Rellena",
+"Napolitana",
+"Suiza"
+],
+"a": 2
+},
+{
+"q": "¿Qué noche del 24 de agosto es de música y baile de antaño?",
+"o": [
+"Noche de Reyes",
+"Noche de los Fogones",
+"Noche de San Juan",
+"Noche de la Nostalgia"
+],
+"a": 3
+},
+{
+"q": "¿En qué mes se celebra el Día del Patrimonio?",
+"o": [
+"Octubre",
+"Abril",
+"Julio",
+"Diciembre"
+],
+"a": 0
+},
+{
+"q": "¿Cómo se llama oficialmente la Semana Santa en Uruguay?",
+"o": [
+"Semana Criolla",
+"Semana de la Patria",
+"Semana Nacional",
+"Semana de Turismo"
+],
+"a": 3
+},
+{
+"q": "¿Cómo se llama oficialmente la Navidad en Uruguay?",
+"o": [
+"Día de la Paz",
+"Día de la Familia",
+"Día de los Niños",
+"Día de la Patria"
+],
+"a": 1
+},
+{
+"q": "¿Qué se celebra el 2 de febrero en las playas de Montevideo?",
+"o": [
+"El Día de la Playa",
+"La Noche de la Nostalgia",
+"La Fiesta de la Vendimia",
+"La fiesta de Iemanjá"
+],
+"a": 3
+},
+{
+"q": "¿En qué departamento se hace la Fiesta de la Patria Gaucha?",
+"o": [
+"Rocha",
+"Colonia",
+"Canelones",
+"Tacuarembó"
+],
+"a": 3
+},
+{
+"q": "¿Cómo se llama la fiesta criolla del Prado en Semana de Turismo?",
+"o": [
+"Rodeo del Plata",
+"Semana Criolla",
+"Fiesta de la Vendimia",
+"Fiesta del Ternero"
+],
+"a": 1
+},
+{
+"q": "¿Qué bebida se brinda típicamente en Navidad y Año Nuevo?",
+"o": [
+"Caña",
+"Grappa",
+"Sidra",
+"Vermut"
+],
+"a": 2
+},
+{
+"q": "¿Cómo se apoda a la selección uruguaya de rugby?",
+"o": [
+"Los Teros",
+"Los Pumas",
+"Los Cóndores",
+"Los Yacarés"
+],
+"a": 0
+},
+{
+"q": "¿A qué selección venció Uruguay en el Mundial de Rugby 2019?",
+"o": [
+"Gales",
+"Fiji",
+"Australia",
+"Georgia"
+],
+"a": 1
+},
+{
+"q": "¿En qué deporte ganó Uruguay bronce olímpico en 1952 y 1956?",
+"o": [
+"Rugby",
+"Básquetbol",
+"Natación",
+"Remo"
+],
+"a": 1
+},
+{
+"q": "¿Qué tenista uruguayo ganó Roland Garros de dobles en 2008?",
+"o": [
+"Martín Cuevas",
+"Marcelo Filippini",
+"Diego Pérez",
+"Pablo Cuevas"
+],
+"a": 3
+},
+{
+"q": "¿Qué deporte se corre en la Vuelta del Uruguay?",
+"o": [
+"Ciclismo",
+"Automovilismo",
+"Remo",
+"Atletismo"
+],
+"a": 0
+},
+{
+"q": "¿Qué deporte se practica en el Hipódromo de Maroñas?",
+"o": [
+"Golf",
+"Rugby",
+"Polo",
+"Carreras de caballos"
+],
+"a": 3
+},
+{
+"q": "¿En qué Mundial de Rugby debutó Uruguay?",
+"o": [
+"1999",
+"1987",
+"1991",
+"2003"
+],
+"a": 0
+},
+{
+"q": "¿Qué ciudad fue sede del Mundial de Básquet de 1967?",
+"o": [
+"Santiago",
+"Montevideo",
+"Río de Janeiro",
+"Buenos Aires"
+],
+"a": 1
+},
+{
+"q": "¿Qué significa «bo» en el habla uruguaya?",
+"o": [
+"Muy bien",
+"Adiós",
+"Jefe",
+"Equivalente a «che»"
+],
+"a": 3
+},
+{
+"q": "¿Qué significa «gurí» en el habla uruguaya?",
+"o": [
+"Anciano",
+"Niño",
+"Vecino",
+"Amigo"
+],
+"a": 1
+},
+{
+"q": "¿Qué significa «ñapa» en el habla uruguaya?",
+"o": [
+"Una equivocación",
+"Un poquito extra",
+"Una deuda",
+"Un secreto"
+],
+"a": 1
+},
+{
+"q": "¿Qué significa «ta» en el habla uruguaya?",
+"o": [
+"Todavía",
+"Tal vez",
+"Un momento",
+"Está bien"
+],
+"a": 3
+},
+{
+"q": "¿Cómo les dicen a las facturas de panadería en Uruguay?",
+"o": [
+"Galletones",
+"Masitas",
+"Tortas",
+"Bizcochos"
+],
+"a": 3
+},
+{
+"q": "¿Qué significa «cana» en el habla uruguaya?",
+"o": [
+"Dinero",
+"Cansancio",
+"Cárcel",
+"Canas"
+],
+"a": 2
+},
+{
+"q": "¿Qué significa «un pila» en el habla uruguaya?",
+"o": [
+"Nada",
+"Mucho",
+"Rápido",
+"Poco"
+],
+"a": 1
+},
+{
+"q": "¿Qué significa «gauchada»?",
+"o": [
+"Una fiesta",
+"Una pelea",
+"Un favor",
+"Un cuento"
+],
+"a": 2
+},
+{
+"q": "¿Qué significa «estar en pampa y la vía»?",
+"o": [
+"Estar perdido",
+"Quedarse sin plata",
+"Estar apurado",
+"Estar de viaje"
+],
+"a": 1
+},
+{
+"q": "¿Qué llevan muchos uruguayos bajo el brazo por la calle?",
+"o": [
+"Un paraguas",
+"Una guitarra",
+"El termo del mate",
+"El diario"
+],
+"a": 2
+},
+{
+"q": "¿Qué país fue pionero en regular todo el mercado de cannabis, en 2013?",
+"o": [
+"Canadá",
+"Uruguay",
+"Países Bajos",
+"Portugal"
+],
+"a": 1
+},
+{
+"q": "¿Qué entrega el Plan Ceibal a los escolares?",
+"o": [
+"Bicicletas",
+"Computadoras portátiles",
+"Uniformes",
+"Libros de texto"
+],
+"a": 1
+},
+{
+"q": "¿De qué flor toma su nombre el Plan Ceibal?",
+"o": [
+"El ceibo",
+"La margarita",
+"El jazmín",
+"El lapacho"
+],
+"a": 0
+},
+{
+"q": "¿Qué apodo recibió Uruguay por su estabilidad en el siglo XX?",
+"o": [
+"El Granero del Mundo",
+"La Suiza de América",
+"La Perla del Plata",
+"El Jardín de Sudamérica"
+],
+"a": 1
+},
+{
+"q": "¿En qué año se aprobó el matrimonio igualitario en Uruguay?",
+"o": [
+"2007",
+"2010",
+"2013",
+"2016"
+],
+"a": 2
+},
+{
+"q": "¿En qué año votaron mujeres por primera vez en elecciones nacionales?",
+"o": [
+"1938",
+"1918",
+"1927",
+"1952"
+],
+"a": 0
+},
+{
+"q": "¿En qué año se aprobó el divorcio por sola voluntad de la mujer?",
+"o": [
+"1907",
+"1930",
+"1913",
+"1950"
+],
+"a": 2
+},
+{
+"q": "¿Qué capital es la más austral de Sudamérica?",
+"o": [
+"Buenos Aires",
+"Montevideo",
+"Santiago",
+"Asunción"
+],
+"a": 1
+},
+{
+"q": "¿Qué prohibió Uruguay en 2006, primero en Latinoamérica?",
+"o": [
+"Los celulares al manejar",
+"Las corridas de toros",
+"Fumar en lugares cerrados",
+"El alcohol en estadios"
+],
+"a": 2
+},
+{
+"q": "¿Qué infusión es símbolo nacional y se toma con bombilla?",
+"o": [
+"Tereré",
+"Café",
+"Mate",
+"Té de boldo"
+],
+"a": 2
+}
+]

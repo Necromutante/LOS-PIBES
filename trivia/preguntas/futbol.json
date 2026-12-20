@@ -1,0 +1,2002 @@
+[
+{
+"q": "¿Cuántos jugadores tiene cada equipo en cancha al comenzar un partido?",
+"o": [
+"11",
+"10",
+"12",
+"9"
+],
+"a": 0
+},
+{
+"q": "¿Cuál es la altura reglamentaria de un arco?",
+"o": [
+"2,00 metros",
+"2,44 metros",
+"2,60 metros",
+"2,20 metros"
+],
+"a": 1
+},
+{
+"q": "¿Desde qué distancia se ejecuta un penal?",
+"o": [
+"9 metros",
+"12 metros",
+"11 metros",
+"10 metros"
+],
+"a": 2
+},
+{
+"q": "¿Cómo se llama marcar tres goles en un mismo partido?",
+"o": [
+"Doblete",
+"Póker",
+"Manita",
+"Hat-trick"
+],
+"a": 3
+},
+{
+"q": "¿Qué regla de desempate eliminó la UEFA en sus copas en 2021?",
+"o": [
+"El gol de visitante",
+"El gol de oro",
+"La prórroga",
+"La tanda de penales"
+],
+"a": 0
+},
+{
+"q": "¿En qué Mundial se usaron por primera vez las tarjetas amarilla y roja?",
+"o": [
+"1966",
+"1970",
+"1974",
+"1962"
+],
+"a": 1
+},
+{
+"q": "¿A qué distancia mínima debe estar la barrera en un tiro libre?",
+"o": [
+"8 metros",
+"10 metros",
+"9,15 metros",
+"7 metros"
+],
+"a": 2
+},
+{
+"q": "¿Cuánto dura cada tiempo suplementario?",
+"o": [
+"10 minutos",
+"20 minutos",
+"30 minutos",
+"15 minutos"
+],
+"a": 3
+},
+{
+"q": "¿Cuál es el ancho reglamentario de un arco?",
+"o": [
+"7,32 metros",
+"7,00 metros",
+"8,00 metros",
+"6,66 metros"
+],
+"a": 0
+},
+{
+"q": "¿Cuántos jugadores mínimo necesita un equipo para que se juegue el partido?",
+"o": [
+"8",
+"7",
+"9",
+"6"
+],
+"a": 1
+},
+{
+"q": "¿Es válido un gol convertido directo desde un tiro de esquina?",
+"o": [
+"No, debe tocar a otro",
+"Solo si lo toca el arquero",
+"Sí, es válido",
+"Solo en suplementario"
+],
+"a": 2
+},
+{
+"q": "¿Qué significa la sigla VAR?",
+"o": [
+"Verificador de arbitraje remoto",
+"Visor automático de reglas",
+"Valoración arbitral rápida",
+"Árbitro asistente de video"
+],
+"a": 3
+},
+{
+"q": "¿Desde qué año el arquero no puede tomar con la mano un pase atrás con el pie?",
+"o": [
+"1992",
+"1982",
+"2000",
+"1974"
+],
+"a": 0
+},
+{
+"q": "¿Cuántos penales patea cada equipo al inicio de una tanda?",
+"o": [
+"3",
+"5",
+"7",
+"4"
+],
+"a": 1
+},
+{
+"q": "¿En qué temporada la liga inglesa pasó a dar 3 puntos por victoria?",
+"o": [
+"1990/91",
+"1971/72",
+"1981/82",
+"1995/96"
+],
+"a": 2
+},
+{
+"q": "¿Cuál es el club de fútbol más antiguo del mundo, fundado en 1857?",
+"o": [
+"Aston Villa",
+"Stoke City",
+"Preston North End",
+"Sheffield FC"
+],
+"a": 3
+},
+{
+"q": "¿En qué ciudad se fundó la FIFA en 1904?",
+"o": [
+"París",
+"Zúrich",
+"Londres",
+"Bruselas"
+],
+"a": 0
+},
+{
+"q": "¿En qué país se jugó el primer Campeonato Sudamericano, en 1916?",
+"o": [
+"Uruguay",
+"Argentina",
+"Brasil",
+"Chile"
+],
+"a": 1
+},
+{
+"q": "¿Qué club ganó la primera Copa de Campeones de Europa, en 1956?",
+"o": [
+"Milan",
+"Benfica",
+"Real Madrid",
+"Manchester United"
+],
+"a": 2
+},
+{
+"q": "¿Qué club ganó la primera Copa Libertadores, en 1960?",
+"o": [
+"Olimpia",
+"Nacional",
+"San Lorenzo",
+"Peñarol"
+],
+"a": 3
+},
+{
+"q": "¿Qué selección ganó la primera Eurocopa, en 1960?",
+"o": [
+"Unión Soviética",
+"España",
+"Yugoslavia",
+"Francia"
+],
+"a": 0
+},
+{
+"q": "¿En qué año se creó la Premier League inglesa?",
+"o": [
+"1985",
+"1992",
+"1998",
+"1888"
+],
+"a": 1
+},
+{
+"q": "¿Qué arquero es el único que ganó el Balón de Oro?",
+"o": [
+"Gianluigi Buffon",
+"Oliver Kahn",
+"Lev Yashin",
+"Iker Casillas"
+],
+"a": 2
+},
+{
+"q": "¿Quién ganó el primer Balón de Oro, en 1956?",
+"o": [
+"Alfredo Di Stéfano",
+"Raymond Kopa",
+"Ferenc Puskás",
+"Stanley Matthews"
+],
+"a": 3
+},
+{
+"q": "¿Qué equipo inglés fue el primero en ganar la Copa de Europa, en 1968?",
+"o": [
+"Manchester United",
+"Liverpool",
+"Nottingham Forest",
+"Tottenham"
+],
+"a": 0
+},
+{
+"q": "¿En qué año se inauguró el Estadio Centenario de Montevideo?",
+"o": [
+"1924",
+"1930",
+"1950",
+"1916"
+],
+"a": 1
+},
+{
+"q": "¿Qué club italiano perdió a su plantel en la tragedia aérea de Superga, en 1949?",
+"o": [
+"Juventus",
+"Milan",
+"Torino",
+"Inter"
+],
+"a": 2
+},
+{
+"q": "¿Qué club inglés sufrió la tragedia aérea de Múnich, en 1958?",
+"o": [
+"Manchester City",
+"Liverpool",
+"Arsenal",
+"Manchester United"
+],
+"a": 3
+},
+{
+"q": "¿En qué año se dictó el fallo Bosman en Europa?",
+"o": [
+"1995",
+"1985",
+"2000",
+"1990"
+],
+"a": 0
+},
+{
+"q": "¿Qué club fue el primer campeón uruguayo, en 1900?",
+"o": [
+"Wanderers",
+"CURCC (hoy Peñarol)",
+"Albion",
+"Nacional"
+],
+"a": 1
+},
+{
+"q": "¿Qué apodo tiene la Juventus?",
+"o": [
+"Il Cavaliere",
+"La Beneamata",
+"La Vecchia Signora",
+"Il Biscione"
+],
+"a": 2
+},
+{
+"q": "¿En qué año fundó Joan Gamper al Barcelona?",
+"o": [
+"1902",
+"1889",
+"1910",
+"1899"
+],
+"a": 3
+},
+{
+"q": "¿De qué club se escindió el Inter de Milán en 1908?",
+"o": [
+"Milan",
+"Juventus",
+"Torino",
+"Genoa"
+],
+"a": 0
+},
+{
+"q": "¿Qué apodo tiene Boca Juniors?",
+"o": [
+"Millonario",
+"Xeneize",
+"Gaucho",
+"Ciclón"
+],
+"a": 1
+},
+{
+"q": "¿Qué apodo tiene River Plate?",
+"o": [
+"Xeneize",
+"Fortín",
+"Millonario",
+"Académico"
+],
+"a": 2
+},
+{
+"q": "¿Cuál fue el estadio del Atlético de Madrid hasta 2017?",
+"o": [
+"Santiago Bernabéu",
+"Mestalla",
+"Riazor",
+"Vicente Calderón"
+],
+"a": 3
+},
+{
+"q": "¿Qué club brasileño tiene el apodo Timão?",
+"o": [
+"Corinthians",
+"Palmeiras",
+"São Paulo",
+"Santos"
+],
+"a": 0
+},
+{
+"q": "¿Qué club argentino es conocido como el Rey de Copas?",
+"o": [
+"Boca Juniors",
+"Independiente",
+"Estudiantes",
+"Racing"
+],
+"a": 1
+},
+{
+"q": "¿Qué club inglés tiene el apodo The Gunners?",
+"o": [
+"Chelsea",
+"Tottenham",
+"Arsenal",
+"West Ham"
+],
+"a": 2
+},
+{
+"q": "¿Cómo se llama el estadio del Borussia Dortmund?",
+"o": [
+"Allianz Arena",
+"Olympiastadion",
+"Veltins-Arena",
+"Signal Iduna Park"
+],
+"a": 3
+},
+{
+"q": "¿En qué barrio de Buenos Aires está La Bombonera?",
+"o": [
+"La Boca",
+"Núñez",
+"Avellaneda",
+"Boedo"
+],
+"a": 0
+},
+{
+"q": "¿En qué club brasileño jugó Pelé la mayor parte de su carrera?",
+"o": [
+"Flamengo",
+"Santos",
+"Vasco da Gama",
+"Botafogo"
+],
+"a": 1
+},
+{
+"q": "¿Qué club español es apodado Los Merengues?",
+"o": [
+"Valencia",
+"Atlético de Madrid",
+"Real Madrid",
+"Sevilla"
+],
+"a": 2
+},
+{
+"q": "¿En qué ciudad juega el Benfica?",
+"o": [
+"Oporto",
+"Braga",
+"Coímbra",
+"Lisboa"
+],
+"a": 3
+},
+{
+"q": "¿Qué club italiano viste camiseta a rayas rojinegras?",
+"o": [
+"Milan",
+"Inter",
+"Roma",
+"Lazio"
+],
+"a": 0
+},
+{
+"q": "¿Qué club español se nutre tradicionalmente de futbolistas vascos?",
+"o": [
+"Real Sociedad",
+"Athletic Club",
+"Osasuna",
+"Alavés"
+],
+"a": 1
+},
+{
+"q": "¿Qué club de Avellaneda tiene el apodo La Academia?",
+"o": [
+"Independiente",
+"Lanús",
+"Racing Club",
+"Banfield"
+],
+"a": 2
+},
+{
+"q": "¿Qué colores tiene la camiseta de Peñarol?",
+"o": [
+"Rojo y negro",
+"Azul y amarillo",
+"Blanco y negro",
+"Amarillo y negro"
+],
+"a": 3
+},
+{
+"q": "¿De qué localidad italiana proviene el nombre de Peñarol?",
+"o": [
+"Pinerolo",
+"Turín",
+"Génova",
+"Milán"
+],
+"a": 0
+},
+{
+"q": "¿Qué club español es apodado El Submarino Amarillo?",
+"o": [
+"Valencia",
+"Villarreal",
+"Levante",
+"Celta"
+],
+"a": 1
+},
+{
+"q": "¿Qué club tiene más títulos de Champions League?",
+"o": [
+"Milan",
+"Bayern Múnich",
+"Real Madrid",
+"Liverpool"
+],
+"a": 2
+},
+{
+"q": "¿A qué rival le remontó el Liverpool la final de 2005 tras ir 3-0 abajo?",
+"o": [
+"Juventus",
+"Chelsea",
+"Bayer Leverkusen",
+"Milan"
+],
+"a": 3
+},
+{
+"q": "¿Quién marcó el gol del título del Manchester United en la final de 1999?",
+"o": [
+"Solskjær",
+"Sheringham",
+"Beckham",
+"Cole"
+],
+"a": 0
+},
+{
+"q": "¿A quién le ganó el Real Madrid la final de 2014 con gol de Ramos al 93'?",
+"o": [
+"Barcelona",
+"Atlético de Madrid",
+"Bayern Múnich",
+"Juventus"
+],
+"a": 1
+},
+{
+"q": "¿Qué compositor inspiró el himno de la Champions League?",
+"o": [
+"Mozart",
+"Beethoven",
+"Händel",
+"Vivaldi"
+],
+"a": 2
+},
+{
+"q": "¿En qué ciudad ganó el Barcelona la final de 2009 ante el Manchester United?",
+"o": [
+"Londres",
+"Atenas",
+"Moscú",
+"Roma"
+],
+"a": 3
+},
+{
+"q": "¿Qué técnico ganó la Champions con el Porto en 2004 y con el Inter en 2010?",
+"o": [
+"José Mourinho",
+"Carlo Ancelotti",
+"Louis van Gaal",
+"Rafa Benítez"
+],
+"a": 0
+},
+{
+"q": "¿Qué club ganó tres Copas de Europa seguidas entre 1971 y 1973?",
+"o": [
+"Bayern Múnich",
+"Ajax",
+"Liverpool",
+"Real Madrid"
+],
+"a": 1
+},
+{
+"q": "¿Quién es el máximo goleador histórico de la Champions League?",
+"o": [
+"Lionel Messi",
+"Robert Lewandowski",
+"Cristiano Ronaldo",
+"Karim Benzema"
+],
+"a": 2
+},
+{
+"q": "¿Qué club ganó la Champions 2012 con un penal decisivo de Drogba?",
+"o": [
+"Bayern Múnich",
+"Manchester United",
+"Arsenal",
+"Chelsea"
+],
+"a": 3
+},
+{
+"q": "¿Qué técnico dirigió al Ajax campeón de Europa en 1995?",
+"o": [
+"Louis van Gaal",
+"Johan Cruyff",
+"Guus Hiddink",
+"Rinus Michels"
+],
+"a": 0
+},
+{
+"q": "¿Qué club ganó la Champions League 2022/23 en Estambul?",
+"o": [
+"Inter",
+"Manchester City",
+"Real Madrid",
+"Chelsea"
+],
+"a": 1
+},
+{
+"q": "¿Qué club tiene más títulos de Copa Libertadores?",
+"o": [
+"Boca Juniors",
+"Peñarol",
+"Independiente",
+"River Plate"
+],
+"a": 2
+},
+{
+"q": "¿Cuántas Copas Libertadores ganó Peñarol?",
+"o": [
+"3",
+"4",
+"6",
+"5"
+],
+"a": 3
+},
+{
+"q": "¿Cuántas Copas Libertadores ganó Nacional?",
+"o": [
+"3",
+"2",
+"4",
+"5"
+],
+"a": 0
+},
+{
+"q": "¿Qué club chileno ganó la Libertadores en 1991?",
+"o": [
+"Universidad Católica",
+"Colo-Colo",
+"Universidad de Chile",
+"Cobreloa"
+],
+"a": 1
+},
+{
+"q": "¿Qué club ganó tres Libertadores seguidas entre 1968 y 1970?",
+"o": [
+"Santos",
+"Independiente",
+"Estudiantes de La Plata",
+"Peñarol"
+],
+"a": 2
+},
+{
+"q": "¿En qué estadio se jugó la final River-Boca de 2018 en Madrid?",
+"o": [
+"Metropolitano",
+"Vicente Calderón",
+"Mestalla",
+"Santiago Bernabéu"
+],
+"a": 3
+},
+{
+"q": "¿Quién es el máximo goleador histórico de la Copa Libertadores?",
+"o": [
+"Alberto Spencer",
+"Pelé",
+"Fernando Morena",
+"Daniel Onega"
+],
+"a": 0
+},
+{
+"q": "¿De qué nacionalidad era Alberto Spencer, ídolo de Peñarol?",
+"o": [
+"Uruguaya",
+"Ecuatoriana",
+"Colombiana",
+"Peruana"
+],
+"a": 1
+},
+{
+"q": "¿Qué club fue el primer ecuatoriano en ganar la Libertadores, en 2008?",
+"o": [
+"Barcelona SC",
+"Emelec",
+"Liga de Quito",
+"Deportivo Cuenca"
+],
+"a": 2
+},
+{
+"q": "¿Cuántos clubes uruguayos ganaron la Copa Libertadores?",
+"o": [
+"1",
+"3",
+"4",
+"2"
+],
+"a": 3
+},
+{
+"q": "¿Qué club paraguayo ganó la Libertadores en 1979, 1990 y 2002?",
+"o": [
+"Olimpia",
+"Cerro Porteño",
+"Libertad",
+"Guaraní"
+],
+"a": 0
+},
+{
+"q": "¿Qué club ganó la Libertadores de 1962 y 1963 con Pelé?",
+"o": [
+"Flamengo",
+"Santos",
+"Palmeiras",
+"Peñarol"
+],
+"a": 1
+},
+{
+"q": "¿Qué club colombiano ganó la Libertadores en 1989?",
+"o": [
+"América de Cali",
+"Millonarios",
+"Atlético Nacional",
+"Deportivo Cali"
+],
+"a": 2
+},
+{
+"q": "¿Qué selección ganó la Copa América 2011 venciendo a Paraguay en la final?",
+"o": [
+"Brasil",
+"Argentina",
+"Chile",
+"Uruguay"
+],
+"a": 3
+},
+{
+"q": "¿Qué selección ganó su único título de Copa América en 2001?",
+"o": [
+"Colombia",
+"Perú",
+"Venezuela",
+"Ecuador"
+],
+"a": 0
+},
+{
+"q": "¿Qué selección ganó la Copa América 1963 jugando de local?",
+"o": [
+"Perú",
+"Bolivia",
+"Ecuador",
+"Paraguay"
+],
+"a": 1
+},
+{
+"q": "¿Qué selección ganó las Copas América 2015 y 2016, ambas por penales?",
+"o": [
+"Brasil",
+"Uruguay",
+"Chile",
+"Colombia"
+],
+"a": 2
+},
+{
+"q": "¿Quién marcó el gol de la final de Copa América 2021 en el Maracaná?",
+"o": [
+"Lionel Messi",
+"Lautaro Martínez",
+"Rodrigo de Paul",
+"Ángel Di María"
+],
+"a": 3
+},
+{
+"q": "¿En qué país se jugó la Copa América 1987, ganada por Uruguay?",
+"o": [
+"Argentina",
+"Chile",
+"Paraguay",
+"Brasil"
+],
+"a": 0
+},
+{
+"q": "¿A quién le ganó Brasil la final de la Copa América 2019?",
+"o": [
+"Argentina",
+"Perú",
+"Chile",
+"Uruguay"
+],
+"a": 1
+},
+{
+"q": "¿A quién le ganó Argentina la final de la Copa América 1993?",
+"o": [
+"Colombia",
+"Brasil",
+"México",
+"Paraguay"
+],
+"a": 2
+},
+{
+"q": "¿Qué selección ganó las Copas América de 1939 y 1975?",
+"o": [
+"Paraguay",
+"Colombia",
+"Chile",
+"Perú"
+],
+"a": 3
+},
+{
+"q": "¿A quién le ganó Brasil la final de la Copa América 2007?",
+"o": [
+"Argentina",
+"México",
+"Uruguay",
+"Chile"
+],
+"a": 0
+},
+{
+"q": "¿Qué selección ganó la Eurocopa 1992 tras entrar como reemplazo de último momento?",
+"o": [
+"Suecia",
+"Dinamarca",
+"Alemania",
+"Países Bajos"
+],
+"a": 1
+},
+{
+"q": "¿Qué selección ganó la Eurocopa 2004 como gran sorpresa?",
+"o": [
+"Portugal",
+"República Checa",
+"Grecia",
+"Dinamarca"
+],
+"a": 2
+},
+{
+"q": "¿Quién marcó el gol del título de Portugal en la Eurocopa 2016?",
+"o": [
+"Cristiano Ronaldo",
+"Nani",
+"Renato Sanches",
+"Éder"
+],
+"a": 3
+},
+{
+"q": "¿Qué selección goleó 4-0 a Italia en la final de la Eurocopa 2012?",
+"o": [
+"España",
+"Alemania",
+"Inglaterra",
+"Francia"
+],
+"a": 0
+},
+{
+"q": "¿Qué francés marcó nueve goles en la Eurocopa 1984?",
+"o": [
+"Jean-Pierre Papin",
+"Michel Platini",
+"Zinedine Zidane",
+"Thierry Henry"
+],
+"a": 1
+},
+{
+"q": "¿En qué final de Eurocopa se vio el famoso penal de Panenka?",
+"o": [
+"1984",
+"1968",
+"1976",
+"1992"
+],
+"a": 2
+},
+{
+"q": "¿Quién marcó el gol de oro de Alemania en la final de la Eurocopa 1996?",
+"o": [
+"Jürgen Klinsmann",
+"Matthias Sammer",
+"Mehmet Scholl",
+"Oliver Bierhoff"
+],
+"a": 3
+},
+{
+"q": "¿Qué selección ganó la Eurocopa jugada en 2021 en Wembley?",
+"o": [
+"Italia",
+"Inglaterra",
+"España",
+"Francia"
+],
+"a": 0
+},
+{
+"q": "¿Qué selección ganó la Eurocopa 1988, con una volea de Van Basten en la final?",
+"o": [
+"Unión Soviética",
+"Países Bajos",
+"Alemania Federal",
+"Italia"
+],
+"a": 1
+},
+{
+"q": "¿Qué selección ganó la Eurocopa 2000 con gol de oro de Trezeguet?",
+"o": [
+"Italia",
+"Países Bajos",
+"Francia",
+"Portugal"
+],
+"a": 2
+},
+{
+"q": "¿Cómo se llama el trofeo al máximo goleador de LaLiga?",
+"o": [
+"Zamora",
+"Zarra",
+"Di Stéfano",
+"Pichichi"
+],
+"a": 3
+},
+{
+"q": "¿Cómo se llama el trofeo al arquero menos goleado de LaLiga?",
+"o": [
+"Zamora",
+"Pichichi",
+"Yashin",
+"Kahn"
+],
+"a": 0
+},
+{
+"q": "¿Cuántos goles de liga marcó Messi en la temporada 2011/12?",
+"o": [
+"46",
+"50",
+"73",
+"60"
+],
+"a": 1
+},
+{
+"q": "¿Qué club inglés ganó la Premier 2003/04 sin perder ningún partido?",
+"o": [
+"Chelsea",
+"Manchester United",
+"Arsenal",
+"Liverpool"
+],
+"a": 2
+},
+{
+"q": "¿Quién dirigía al Leicester cuando ganó la Premier 2015/16?",
+"o": [
+"Brendan Rodgers",
+"Nigel Pearson",
+"Roberto Mancini",
+"Claudio Ranieri"
+],
+"a": 3
+},
+{
+"q": "¿Quién es el máximo goleador histórico de la Premier League?",
+"o": [
+"Alan Shearer",
+"Wayne Rooney",
+"Harry Kane",
+"Thierry Henry"
+],
+"a": 0
+},
+{
+"q": "¿Quién marcó el gol del título del City al QPR en 2012, en el minuto 93?",
+"o": [
+"Edin Džeko",
+"Sergio Agüero",
+"Carlos Tévez",
+"Mario Balotelli"
+],
+"a": 1
+},
+{
+"q": "¿Cuántas Premier League ganó Alex Ferguson con el Manchester United?",
+"o": [
+"11",
+"9",
+"13",
+"15"
+],
+"a": 2
+},
+{
+"q": "¿En qué temporada ganó Liverpool su primera Premier League?",
+"o": [
+"2018/19",
+"2021/22",
+"2017/18",
+"2019/20"
+],
+"a": 3
+},
+{
+"q": "¿Cuántos puntos sumó el Manchester City en la Premier 2017/18?",
+"o": [
+"100",
+"98",
+"95",
+"102"
+],
+"a": 0
+},
+{
+"q": "¿Cuántos clubes juegan la Premier League desde 1995?",
+"o": [
+"18",
+"20",
+"22",
+"24"
+],
+"a": 1
+},
+{
+"q": "¿Qué club ganó su primer Scudetto en 1986/87 con Maradona?",
+"o": [
+"Roma",
+"Fiorentina",
+"Napoli",
+"Lazio"
+],
+"a": 2
+},
+{
+"q": "¿Cuántos Scudettos seguidos ganó la Juventus entre 2011/12 y 2019/20?",
+"o": [
+"7",
+"8",
+"10",
+"9"
+],
+"a": 3
+},
+{
+"q": "¿Qué club ganó el Scudetto 1984/85 sorprendiendo a todos?",
+"o": [
+"Hellas Verona",
+"Chievo",
+"Sampdoria",
+"Atalanta"
+],
+"a": 0
+},
+{
+"q": "¿Quién es el máximo goleador histórico de la Serie A?",
+"o": [
+"Francesco Totti",
+"Silvio Piola",
+"Gunnar Nordahl",
+"Giuseppe Meazza"
+],
+"a": 1
+},
+{
+"q": "¿Qué club ganó el Scudetto 2023/24 y logró su segunda estrella?",
+"o": [
+"Juventus",
+"Milan",
+"Inter",
+"Napoli"
+],
+"a": 2
+},
+{
+"q": "¿Qué club ganó el Scudetto 1969/70 con Gigi Riva?",
+"o": [
+"Fiorentina",
+"Bologna",
+"Sampdoria",
+"Cagliari"
+],
+"a": 3
+},
+{
+"q": "¿Cómo se llama el clásico entre Boca y River?",
+"o": [
+"Superclásico",
+"Clásico de Avellaneda",
+"Clásico Rosarino",
+"Clásico Platense"
+],
+"a": 0
+},
+{
+"q": "¿En qué club debutó Maradona como profesional?",
+"o": [
+"Boca Juniors",
+"Argentinos Juniors",
+"Newell's",
+"Racing"
+],
+"a": 1
+},
+{
+"q": "¿Qué apodo tiene Estudiantes de La Plata?",
+"o": [
+"Calamar",
+"Fortín",
+"Pincharrata",
+"Ciclón"
+],
+"a": 2
+},
+{
+"q": "¿Qué club argentino es apodado El Fortín?",
+"o": [
+"Huracán",
+"Banfield",
+"Lanús",
+"Vélez Sarsfield"
+],
+"a": 3
+},
+{
+"q": "¿Qué clubes juegan el clásico rosarino?",
+"o": [
+"Newell's y Rosario Central",
+"Talleres y Belgrano",
+"Racing e Independiente",
+"Gimnasia y Estudiantes"
+],
+"a": 0
+},
+{
+"q": "¿Quién es el máximo goleador histórico de River Plate?",
+"o": [
+"Enzo Francescoli",
+"Ángel Labruna",
+"Hernán Crespo",
+"Oscar Más"
+],
+"a": 1
+},
+{
+"q": "¿Qué clubes juegan el Fla-Flu?",
+"o": [
+"Flamengo y Botafogo",
+"Vasco y Fluminense",
+"Flamengo y Fluminense",
+"Santos y Palmeiras"
+],
+"a": 2
+},
+{
+"q": "¿Qué clubes juegan el Gre-Nal en Porto Alegre?",
+"o": [
+"Corinthians y Palmeiras",
+"Cruzeiro y Atlético Mineiro",
+"Bahia y Vitória",
+"Grêmio e Internacional"
+],
+"a": 3
+},
+{
+"q": "¿Qué club tiene más títulos de Brasileirão?",
+"o": [
+"Palmeiras",
+"Flamengo",
+"Santos",
+"São Paulo"
+],
+"a": 0
+},
+{
+"q": "¿En qué ciudad se juega el clásico Cruzeiro-Atlético Mineiro?",
+"o": [
+"Río de Janeiro",
+"Belo Horizonte",
+"Salvador",
+"Recife"
+],
+"a": 1
+},
+{
+"q": "¿Cómo se llama el clásico entre São Paulo y Corinthians?",
+"o": [
+"Choque-Rei",
+"Clássico dos Milhões",
+"Majestoso",
+"Fla-Flu"
+],
+"a": 2
+},
+{
+"q": "¿Qué club carioca lleva una estrella solitaria en su escudo?",
+"o": [
+"Vasco da Gama",
+"Fluminense",
+"Flamengo",
+"Botafogo"
+],
+"a": 3
+},
+{
+"q": "¿Qué clubes juegan el clásico del fútbol uruguayo?",
+"o": [
+"Nacional y Peñarol",
+"Danubio y Wanderers",
+"Defensor y Nacional",
+"Liverpool y Cerro"
+],
+"a": 0
+},
+{
+"q": "¿En qué año se fundó Nacional?",
+"o": [
+"1891",
+"1899",
+"1902",
+"1913"
+],
+"a": 1
+},
+{
+"q": "¿En qué año se fundó Peñarol, entonces CURCC?",
+"o": [
+"1899",
+"1900",
+"1891",
+"1888"
+],
+"a": 2
+},
+{
+"q": "¿Qué apodo tiene Danubio?",
+"o": [
+"El Bohemio",
+"El Decano",
+"Los Carboneros",
+"La Franja"
+],
+"a": 3
+},
+{
+"q": "¿Qué apodo tiene Montevideo Wanderers?",
+"o": [
+"Bohemio",
+"Gaucho",
+"Franjeado",
+"Violeta"
+],
+"a": 0
+},
+{
+"q": "¿Qué color identifica a Defensor Sporting?",
+"o": [
+"Verde",
+"Violeta",
+"Naranja",
+"Celeste"
+],
+"a": 1
+},
+{
+"q": "¿Cómo se llama el estadio de Nacional?",
+"o": [
+"Campeón del Siglo",
+"Parque Viera",
+"Gran Parque Central",
+"Luis Franzini"
+],
+"a": 2
+},
+{
+"q": "¿Cómo se llama el estadio de Peñarol, inaugurado en 2016?",
+"o": [
+"Gran Parque Central",
+"Centenario",
+"Parque Capurro",
+"Campeón del Siglo"
+],
+"a": 3
+},
+{
+"q": "¿En qué estadio juega de local Montevideo Wanderers?",
+"o": [
+"Parque Alfredo Víctor Viera",
+"Parque Capurro",
+"Gran Parque Central",
+"Luis Franzini"
+],
+"a": 0
+},
+{
+"q": "¿Qué apodo tiene Nacional por sus bolsillos en la camiseta?",
+"o": [
+"Carbonero",
+"Bolsilludo",
+"Franjeado",
+"Mirasol"
+],
+"a": 1
+},
+{
+"q": "¿Qué apodo tienen los hinchas de Peñarol?",
+"o": [
+"Bolsilludos",
+"Darseneros",
+"Carboneros",
+"Albos"
+],
+"a": 2
+},
+{
+"q": "¿Qué club uruguayo es conocido como Los Darseneros?",
+"o": [
+"Liverpool",
+"Rampla Juniors",
+"Cerro",
+"River Plate"
+],
+"a": 3
+},
+{
+"q": "¿En qué barrio de Montevideo está el estadio de Liverpool?",
+"o": [
+"Belvedere",
+"Peñarol",
+"La Blanqueada",
+"Malvín"
+],
+"a": 0
+},
+{
+"q": "¿Qué colores tiene el Liverpool de Montevideo?",
+"o": [
+"Rojo y blanco",
+"Azul y negro",
+"Amarillo y negro",
+"Verde y blanco"
+],
+"a": 1
+},
+{
+"q": "¿Qué club uruguayo tiene su estadio en Jardines del Hipódromo?",
+"o": [
+"Defensor Sporting",
+"Rentistas",
+"Danubio",
+"Fénix"
+],
+"a": 2
+},
+{
+"q": "¿Cuántos campeonatos uruguayos seguidos ganó Peñarol entre 1993 y 1997?",
+"o": [
+"3",
+"4",
+"6",
+"5"
+],
+"a": 3
+},
+{
+"q": "¿Quién es el máximo goleador histórico de Peñarol?",
+"o": [
+"Fernando Morena",
+"Alberto Spencer",
+"Pablo Bengoechea",
+"Diego Forlán"
+],
+"a": 0
+},
+{
+"q": "¿Quién es el máximo goleador histórico de Nacional?",
+"o": [
+"Héctor Scarone",
+"Atilio García",
+"Luis Artime",
+"Rubén Sosa"
+],
+"a": 1
+},
+{
+"q": "¿Qué colores tiene Rampla Juniors?",
+"o": [
+"Rojo y negro",
+"Verde y blanco",
+"Rojo y verde",
+"Amarillo y rojo"
+],
+"a": 2
+},
+{
+"q": "¿En qué club uruguayo debutó Luis Suárez como profesional?",
+"o": [
+"Peñarol",
+"Danubio",
+"Defensor Sporting",
+"Nacional"
+],
+"a": 3
+},
+{
+"q": "¿En qué club uruguayo debutó Edinson Cavani?",
+"o": [
+"Danubio",
+"Nacional",
+"Peñarol",
+"Wanderers"
+],
+"a": 0
+},
+{
+"q": "¿En qué ciudad está el estadio Maracaná?",
+"o": [
+"São Paulo",
+"Río de Janeiro",
+"Brasilia",
+"Belo Horizonte"
+],
+"a": 1
+},
+{
+"q": "¿Qué apodo tiene el estadio Old Trafford?",
+"o": [
+"La Caldera",
+"La Bombonera",
+"Teatro de los Sueños",
+"El Coliseo"
+],
+"a": 2
+},
+{
+"q": "¿Qué estadio comparten Milan e Inter?",
+"o": [
+"Allianz Stadium",
+"Olímpico",
+"Marassi",
+"San Siro"
+],
+"a": 3
+},
+{
+"q": "¿Cómo se llama el estadio del Real Madrid?",
+"o": [
+"Santiago Bernabéu",
+"Camp Nou",
+"Metropolitano",
+"San Mamés"
+],
+"a": 0
+},
+{
+"q": "¿Cómo se llama el estadio del Liverpool?",
+"o": [
+"Goodison Park",
+"Anfield",
+"Old Trafford",
+"Villa Park"
+],
+"a": 1
+},
+{
+"q": "¿A qué club pertenece el Estádio do Dragão?",
+"o": [
+"Benfica",
+"Sporting",
+"Porto",
+"Braga"
+],
+"a": 2
+},
+{
+"q": "¿Cómo se llama el estadio del Arsenal?",
+"o": [
+"Stamford Bridge",
+"London Stadium",
+"Selhurst Park",
+"Emirates Stadium"
+],
+"a": 3
+},
+{
+"q": "¿Cómo se llama la torre del Estadio Centenario?",
+"o": [
+"Torre de los Homenajes",
+"Torre del Reloj",
+"Torre Mayor",
+"Torre Olímpica"
+],
+"a": 0
+},
+{
+"q": "¿En qué barrio de Buenos Aires está el estadio de River?",
+"o": [
+"La Boca",
+"Núñez",
+"Parque Patricios",
+"Flores"
+],
+"a": 1
+},
+{
+"q": "¿A qué club pertenece el Allianz Arena?",
+"o": [
+"Borussia Dortmund",
+"Hamburgo",
+"Bayern Múnich",
+"Leipzig"
+],
+"a": 2
+},
+{
+"q": "¿En qué ciudad está el estadio Mineirão?",
+"o": [
+"Porto Alegre",
+"Curitiba",
+"Salvador",
+"Belo Horizonte"
+],
+"a": 3
+},
+{
+"q": "¿Cuántos Balones de Oro ganó Messi hasta 2023?",
+"o": [
+"8",
+"7",
+"6",
+"9"
+],
+"a": 0
+},
+{
+"q": "¿Cuántos goles marcó Messi en el año calendario 2012?",
+"o": [
+"85",
+"91",
+"79",
+"96"
+],
+"a": 1
+},
+{
+"q": "¿En qué club portugués debutó Cristiano Ronaldo?",
+"o": [
+"Benfica",
+"Porto",
+"Sporting",
+"Braga"
+],
+"a": 2
+},
+{
+"q": "¿Quién es el máximo goleador histórico de la Bundesliga?",
+"o": [
+"Robert Lewandowski",
+"Klaus Fischer",
+"Jupp Heynckes",
+"Gerd Müller"
+],
+"a": 3
+},
+{
+"q": "¿Qué jugador ganó el Balón de Oro 2007 jugando en el Milan?",
+"o": [
+"Kaká",
+"Ronaldinho",
+"Shevchenko",
+"Pirlo"
+],
+"a": 0
+},
+{
+"q": "¿Quién es el único africano que ganó el Balón de Oro?",
+"o": [
+"Samuel Eto'o",
+"George Weah",
+"Didier Drogba",
+"Sadio Mané"
+],
+"a": 1
+},
+{
+"q": "¿Qué mediocampista croata ganó el Balón de Oro 2018?",
+"o": [
+"Ivan Rakitić",
+"Mario Mandžukić",
+"Luka Modrić",
+"Ivan Perišić"
+],
+"a": 2
+},
+{
+"q": "¿Quién ganó el Balón de Oro 2022?",
+"o": [
+"Vinícius Júnior",
+"Luka Modrić",
+"Thibaut Courtois",
+"Karim Benzema"
+],
+"a": 3
+},
+{
+"q": "¿Cuántos goles marcó Luis Suárez en LaLiga 2015/16, ganando el Pichichi?",
+"o": [
+"40",
+"35",
+"46",
+"38"
+],
+"a": 0
+},
+{
+"q": "¿Con qué club ganó Forlán el Pichichi y la Bota de Oro 2008/09?",
+"o": [
+"Villarreal",
+"Atlético de Madrid",
+"Valencia",
+"Sevilla"
+],
+"a": 1
+},
+{
+"q": "¿Qué defensor jugó toda su carrera en el Milan con el dorsal 3?",
+"o": [
+"Franco Baresi",
+"Alessandro Nesta",
+"Paolo Maldini",
+"Mauro Tassotti"
+],
+"a": 2
+},
+{
+"q": "¿En qué club jugó toda su carrera Francesco Totti?",
+"o": [
+"Lazio",
+"Fiorentina",
+"Napoli",
+"Roma"
+],
+"a": 3
+},
+{
+"q": "¿Qué arquero hizo el famoso escorpión en Wembley en 1995?",
+"o": [
+"René Higuita",
+"Jorge Campos",
+"José Luis Chilavert",
+"Claudio Taffarel"
+],
+"a": 0
+},
+{
+"q": "¿Qué arquero paraguayo de Vélez marcó goles de tiro libre y de penal?",
+"o": [
+"Roberto Fernández",
+"José Luis Chilavert",
+"Justo Villar",
+"Carlos Gamarra"
+],
+"a": 1
+},
+{
+"q": "¿Cuántos años dirigió Arsène Wenger al Arsenal?",
+"o": [
+"15",
+"12",
+"22",
+"18"
+],
+"a": 2
+},
+{
+"q": "¿Qué técnico logró el sextete con el Barcelona en 2009?",
+"o": [
+"Frank Rijkaard",
+"Luis Enrique",
+"Tito Vilanova",
+"Pep Guardiola"
+],
+"a": 3
+},
+{
+"q": "¿Qué apodo tiene el técnico Marcelo Bielsa?",
+"o": [
+"El Loco",
+"El Cholo",
+"El Tigre",
+"El Maestro"
+],
+"a": 0
+},
+{
+"q": "¿Qué apodo tiene el técnico Óscar Washington Tabárez?",
+"o": [
+"El Loco",
+"El Maestro",
+"El Profe",
+"El Ingeniero"
+],
+"a": 1
+},
+{
+"q": "¿Qué técnico ganó tres Champions seguidas con el Real Madrid entre 2016 y 2018?",
+"o": [
+"Carlo Ancelotti",
+"Rafa Benítez",
+"Zinedine Zidane",
+"José Mourinho"
+],
+"a": 2
+},
+{
+"q": "¿Qué técnico ganó dos Copas de Europa seguidas con el Nottingham Forest?",
+"o": [
+"Bill Shankly",
+"Bobby Robson",
+"Don Revie",
+"Brian Clough"
+],
+"a": 3
+},
+{
+"q": "¿Qué técnico impulsó el Fútbol Total en el Ajax de los años 70?",
+"o": [
+"Rinus Michels",
+"Johan Cruyff",
+"Louis van Gaal",
+"Guus Hiddink"
+],
+"a": 0
+},
+{
+"q": "¿Qué técnico dirigía al Liverpool cuando ganó la Premier 2019/20?",
+"o": [
+"Brendan Rodgers",
+"Jürgen Klopp",
+"Rafa Benítez",
+"Roy Hodgson"
+],
+"a": 1
+},
+{
+"q": "¿Qué técnico ganó las Copas de Europa 1989 y 1990 con el Milan?",
+"o": [
+"Fabio Capello",
+"Carlo Ancelotti",
+"Arrigo Sacchi",
+"Nils Liedholm"
+],
+"a": 2
+},
+{
+"q": "¿Qué técnico dirigió a River en las Libertadores de 2015 y 2018?",
+"o": [
+"Ramón Díaz",
+"Gustavo Alfaro",
+"Ricardo Gareca",
+"Marcelo Gallardo"
+],
+"a": 3
+},
+{
+"q": "¿Qué apodo tenía Ronaldo Nazário?",
+"o": [
+"El Fenómeno",
+"El Tanque",
+"El Pibe",
+"La Pantera"
+],
+"a": 0
+},
+{
+"q": "¿Qué apodo tiene Edinson Cavani?",
+"o": [
+"El Loco",
+"El Matador",
+"El Tanque",
+"El Chino"
+],
+"a": 1
+},
+{
+"q": "¿Qué apodo tenía Franz Beckenbauer?",
+"o": [
+"El Bombardero",
+"El Tanque",
+"El Káiser",
+"La Pantera"
+],
+"a": 2
+},
+{
+"q": "¿Qué apodo tenía Eusébio, estrella del Benfica?",
+"o": [
+"La Araña Negra",
+"El Tigre Negro",
+"El Rey Negro",
+"La Pantera Negra"
+],
+"a": 3
+},
+{
+"q": "¿Qué apodo tiene Gabriel Batistuta?",
+"o": [
+"Batigol",
+"Bati-Bomba",
+"El Pistolero",
+"El Rey León"
+],
+"a": 0
+},
+{
+"q": "¿Qué apodo tiene Álvaro Recoba?",
+"o": [
+"El Loco",
+"El Chino",
+"El Pelado",
+"El Tuna"
+],
+"a": 1
+},
+{
+"q": "¿Qué apodo tiene Lionel Messi?",
+"o": [
+"El Pibe",
+"El Fideo",
+"La Pulga",
+"El Kun"
+],
+"a": 2
+},
+{
+"q": "¿Qué apodo tiene Sebastián Abreu?",
+"o": [
+"El Flaco",
+"El Chino",
+"El Mono",
+"El Loco"
+],
+"a": 3
+},
+{
+"q": "¿Qué dorsal retiró el Napoli en homenaje a Maradona?",
+"o": [
+"10",
+"9",
+"7",
+"11"
+],
+"a": 0
+},
+{
+"q": "¿Qué dorsal lleva tradicionalmente el arquero titular?",
+"o": [
+"12",
+"1",
+"5",
+"9"
+],
+"a": 1
+},
+{
+"q": "¿Qué dorsal lleva tradicionalmente el delantero centro clásico?",
+"o": [
+"6",
+"3",
+"9",
+"5"
+],
+"a": 2
+},
+{
+"q": "¿Qué color tiene la franja de la camiseta de Boca Juniors?",
+"o": [
+"Roja",
+"Blanca",
+"Celeste",
+"Amarilla"
+],
+"a": 3
+},
+{
+"q": "¿Cómo se llama el clásico entre Celtic y Rangers?",
+"o": [
+"Old Firm",
+"Derby de Merseyside",
+"Der Klassiker",
+"Derby della Madonnina"
+],
+"a": 0
+},
+{
+"q": "¿Cómo se llama el clásico alemán entre Bayern Múnich y Borussia Dortmund?",
+"o": [
+"Revierderby",
+"Der Klassiker",
+"Derby de la Capital",
+"Old Firm"
+],
+"a": 1
+},
+{
+"q": "¿Cómo se llama el clásico entre Milan e Inter?",
+"o": [
+"Derby d'Italia",
+"Derby della Capitale",
+"Derby della Madonnina",
+"Derby della Mole"
+],
+"a": 2
+},
+{
+"q": "¿Cómo se llama el clásico entre Roma y Lazio?",
+"o": [
+"Derby della Madonnina",
+"Derby della Mole",
+"Derby del Sole",
+"Derby della Capitale"
+],
+"a": 3
+},
+{
+"q": "¿Por qué se llama gol olímpico al gol directo de córner?",
+"o": [
+"El primero fue contra Uruguay, campeón olímpico",
+"Se inventó en los Juegos de 1900",
+"Lo hizo un atleta olímpico",
+"Se marcó en un estadio olímpico"
+],
+"a": 0
+},
+{
+"q": "¿Qué arquero de São Paulo marcó más de 100 goles en su carrera?",
+"o": [
+"Dida",
+"Rogério Ceni",
+"Taffarel",
+"Júlio César"
+],
+"a": 1
+},
+{
+"q": "¿Qué lema tiene el Barcelona?",
+"o": [
+"Hala Madrid",
+"Forza Juve",
+"Més que un club",
+"Siempre fuerte"
+],
+"a": 2
+},
+{
+"q": "¿Qué canción cantan los hinchas del Liverpool en Anfield?",
+"o": [
+"Hala Madrid",
+"Blue Moon",
+"Glory Glory",
+"You'll Never Walk Alone"
+],
+"a": 3
+}
+]

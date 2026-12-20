@@ -1,0 +1,2132 @@
+[
+{
+"q": "¿En qué año ganó Uruguay su primera Copa del Mundo?",
+"o": [
+"1928",
+"1934",
+"1930",
+"1950"
+],
+"a": 2
+},
+{
+"q": "¿Contra qué selección jugó Uruguay la final del Mundial 1930?",
+"o": [
+"Brasil",
+"Estados Unidos",
+"Yugoslavia",
+"Argentina"
+],
+"a": 3
+},
+{
+"q": "¿Cómo terminó la final del Mundial 1930?",
+"o": [
+"Uruguay 2, Argentina 1",
+"Uruguay 4, Argentina 2",
+"Uruguay 1, Argentina 0",
+"Uruguay 3, Argentina 0"
+],
+"a": 1
+},
+{
+"q": "¿En qué estadio se jugó la final del Mundial 1930?",
+"o": [
+"Parque Belvedere",
+"Estadio Pocitos",
+"Estadio Centenario",
+"Gran Parque Central"
+],
+"a": 2
+},
+{
+"q": "¿Por qué se llama así el Estadio Centenario?",
+"o": [
+"Por los 100 años de la AUF",
+"Por los 100 años de la primera Constitución",
+"Por los 100 años de Montevideo",
+"Por los 100 años de Artigas"
+],
+"a": 1
+},
+{
+"q": "¿En qué parque de Montevideo está el Estadio Centenario?",
+"o": [
+"Prado",
+"Parque Roosevelt",
+"Parque Batlle",
+"Parque Rodó"
+],
+"a": 2
+},
+{
+"q": "¿Cómo se llama la torre del Estadio Centenario?",
+"o": [
+"Torre del Centenario",
+"Torre de los Campeones",
+"Torre Celeste",
+"Torre de los Homenajes"
+],
+"a": 3
+},
+{
+"q": "¿Quién era el capitán de Uruguay en el Mundial 1930?",
+"o": [
+"Pedro Cea",
+"José Nasazzi",
+"Héctor Scarone",
+"Obdulio Varela"
+],
+"a": 1
+},
+{
+"q": "¿Qué apodo tenía José Nasazzi?",
+"o": [
+"El Negro Jefe",
+"El Mago",
+"El Gran Mariscal",
+"El Divino Manco"
+],
+"a": 2
+},
+{
+"q": "¿Quién hizo el primer gol de Uruguay en la final de 1930?",
+"o": [
+"Héctor Castro",
+"Santos Iriarte",
+"Pedro Cea",
+"Pablo Dorado"
+],
+"a": 3
+},
+{
+"q": "¿Qué jugador de 1930 era conocido como «El Divino Manco»?",
+"o": [
+"Lorenzo Fernández",
+"Héctor Castro",
+"Pedro Cea",
+"Héctor Scarone"
+],
+"a": 1
+},
+{
+"q": "¿Contra quién jugó Uruguay el partido que inauguró el Estadio Centenario?",
+"o": [
+"Yugoslavia",
+"Rumania",
+"Argentina",
+"Perú"
+],
+"a": 3
+},
+{
+"q": "¿Cómo se conoce la victoria de Uruguay sobre Brasil en la final del Mundial 1950?",
+"o": [
+"Milagro carioca",
+"Batalla de Río",
+"Maracanazo",
+"Centenariazo"
+],
+"a": 2
+},
+{
+"q": "¿Cómo terminó el partido decisivo del Mundial 1950 entre Uruguay y Brasil?",
+"o": [
+"1 a 0 para Uruguay",
+"1 a 1, y Uruguay campeón por diferencia de goles",
+"2 a 1 para Uruguay",
+"3 a 2 para Uruguay"
+],
+"a": 2
+},
+{
+"q": "¿Quién hizo el gol del triunfo en el Maracanazo?",
+"o": [
+"Juan Alberto Schiaffino",
+"Óscar Míguez",
+"Obdulio Varela",
+"Alcides Ghiggia"
+],
+"a": 3
+},
+{
+"q": "¿Quién empató el partido 1 a 1 en el Maracanazo?",
+"o": [
+"Juan Alberto Schiaffino",
+"Alcides Ghiggia",
+"Óscar Míguez",
+"Julio Pérez"
+],
+"a": 0
+},
+{
+"q": "¿Quién era el capitán de Uruguay en el Maracanazo?",
+"o": [
+"Obdulio Varela",
+"Víctor Rodríguez Andrade",
+"Roque Máspoli",
+"Schubert Gambetta"
+],
+"a": 0
+},
+{
+"q": "¿Qué apodo tenía Obdulio Varela?",
+"o": [
+"El Pepe",
+"El Negro Jefe",
+"El Gran Mariscal",
+"El Mago"
+],
+"a": 1
+},
+{
+"q": "¿Quién fue el arquero de Uruguay en el Maracanazo?",
+"o": [
+"Aníbal Paz",
+"Roque Máspoli",
+"Rodolfo Rodríguez",
+"Ladislao Mazurkiewicz"
+],
+"a": 1
+},
+{
+"q": "¿En qué Juegos Olímpicos ganó Uruguay su primera medalla de oro en fútbol?",
+"o": [
+"Los Ángeles 1932",
+"Ámsterdam 1928",
+"Amberes 1920",
+"París 1924"
+],
+"a": 3
+},
+{
+"q": "¿En qué Juegos Olímpicos ganó Uruguay su segunda medalla de oro en fútbol?",
+"o": [
+"Ámsterdam 1928",
+"Berlín 1936",
+"París 1924",
+"Los Ángeles 1932"
+],
+"a": 0
+},
+{
+"q": "¿Cuántas estrellas lleva la camiseta de la selección uruguaya?",
+"o": [
+"2",
+"4",
+"5",
+"3"
+],
+"a": 1
+},
+{
+"q": "¿Por qué la camiseta uruguaya tiene 4 estrellas?",
+"o": [
+"Por 2 Mundiales y 2 Copas América",
+"Por 4 Copas América",
+"Por 4 Mundiales",
+"Por 2 Mundiales y 2 oros olímpicos"
+],
+"a": 3
+},
+{
+"q": "¿Cuál es el apodo más conocido de la selección uruguaya?",
+"o": [
+"La Roja",
+"La Celeste",
+"La Verdeamarela",
+"La Albiceleste"
+],
+"a": 1
+},
+{
+"q": "¿Cómo se le dice al espíritu de lucha del fútbol uruguayo?",
+"o": [
+"Fuerza celeste",
+"Garra charrúa",
+"Garra oriental",
+"Corazón charrúa"
+],
+"a": 1
+},
+{
+"q": "¿En qué año se fundó la Asociación Uruguaya de Fútbol (AUF)?",
+"o": [
+"1930",
+"1891",
+"1916",
+"1900"
+],
+"a": 3
+},
+{
+"q": "¿Qué jugador uruguayo fue goleador del Sudamericano 1916?",
+"o": [
+"Isabelino Gradín",
+"José Piendibene",
+"Héctor Scarone",
+"Ángel Romano"
+],
+"a": 0
+},
+{
+"q": "¿Contra quién ganó Uruguay la final de la Copa América 2011?",
+"o": [
+"Paraguay",
+"Argentina",
+"Perú",
+"Venezuela"
+],
+"a": 0
+},
+{
+"q": "¿Cómo terminó la final de la Copa América 2011?",
+"o": [
+"Uruguay 2, Paraguay 1",
+"Uruguay 1, Paraguay 0",
+"0 a 0 y ganó por penales",
+"Uruguay 3, Paraguay 0"
+],
+"a": 3
+},
+{
+"q": "¿En qué país se jugó la Copa América 2011?",
+"o": [
+"Uruguay",
+"Argentina",
+"Venezuela",
+"Chile"
+],
+"a": 1
+},
+{
+"q": "¿Quién hizo dos goles en la final de la Copa América 2011?",
+"o": [
+"Sebastián Abreu",
+"Luis Suárez",
+"Edinson Cavani",
+"Diego Forlán"
+],
+"a": 3
+},
+{
+"q": "¿Quién fue elegido mejor jugador de la Copa América 2011?",
+"o": [
+"Luis Suárez",
+"Diego Lugano",
+"Diego Forlán",
+"Fernando Muslera"
+],
+"a": 0
+},
+{
+"q": "¿Quién era el técnico de Uruguay en la Copa América 2011?",
+"o": [
+"Juan Ramón Carrasco",
+"Jorge Fossati",
+"Óscar Washington Tabárez",
+"Daniel Passarella"
+],
+"a": 2
+},
+{
+"q": "¿Qué apodo tiene Óscar Washington Tabárez?",
+"o": [
+"El Profe",
+"El Mago",
+"El Maestro",
+"El Viejo"
+],
+"a": 2
+},
+{
+"q": "¿Qué apodo tiene Luis Suárez?",
+"o": [
+"El Matador",
+"El Cacha",
+"El Pistolero",
+"El Pájaro"
+],
+"a": 2
+},
+{
+"q": "¿Qué apodo tiene Edinson Cavani?",
+"o": [
+"El Pistolero",
+"El Toro",
+"El Matador",
+"El Tornado"
+],
+"a": 2
+},
+{
+"q": "¿En qué ciudad uruguaya nacieron Luis Suárez y Edinson Cavani?",
+"o": [
+"Salto",
+"Montevideo",
+"Paysandú",
+"Rivera"
+],
+"a": 0
+},
+{
+"q": "¿Quién ganó el Balón de Oro del Mundial 2010?",
+"o": [
+"Andrés Iniesta",
+"Luis Suárez",
+"Wesley Sneijder",
+"Diego Forlán"
+],
+"a": 3
+},
+{
+"q": "¿En qué puesto terminó Uruguay en el Mundial 2010?",
+"o": [
+"Cuarto",
+"Tercero",
+"Quinto",
+"Octavo"
+],
+"a": 0
+},
+{
+"q": "¿Contra quién jugó Uruguay los cuartos de final del Mundial 2010?",
+"o": [
+"Ghana",
+"Alemania",
+"Corea del Sur",
+"Holanda"
+],
+"a": 0
+},
+{
+"q": "¿Qué hizo Luis Suárez en el último minuto del alargue ante Ghana en 2010?",
+"o": [
+"Sacó una pelota con la mano en la línea",
+"Atajó un penal como arquero",
+"Hizo un gol de chilena",
+"Pidió el cambio"
+],
+"a": 0
+},
+{
+"q": "¿Quién definió de «picadita» el último penal ante Ghana en 2010?",
+"o": [
+"Andrés Scotti",
+"Maxi Pereira",
+"Sebastián Abreu",
+"Diego Forlán"
+],
+"a": 2
+},
+{
+"q": "¿Qué apodo tiene Sebastián Abreu?",
+"o": [
+"El Tano",
+"El Chino",
+"El Loco",
+"El Ruso"
+],
+"a": 2
+},
+{
+"q": "¿Qué selección eliminó a Uruguay en la semifinal del Mundial 2010?",
+"o": [
+"Alemania",
+"Brasil",
+"Holanda",
+"España"
+],
+"a": 2
+},
+{
+"q": "¿Contra quién perdió Uruguay el partido por el tercer puesto en 2010?",
+"o": [
+"Alemania",
+"España",
+"Ghana",
+"Holanda"
+],
+"a": 0
+},
+{
+"q": "¿Quién era el capitán de Uruguay en el Mundial 2010?",
+"o": [
+"Diego Godín",
+"Diego Forlán",
+"Fernando Muslera",
+"Diego Lugano"
+],
+"a": 3
+},
+{
+"q": "¿Contra qué selección ganó Uruguay los octavos de final del Mundial 2010?",
+"o": [
+"Corea del Sur",
+"Ghana",
+"Japón",
+"México"
+],
+"a": 0
+},
+{
+"q": "¿Qué jugador hizo los dos goles de Uruguay ante Corea del Sur en 2010?",
+"o": [
+"Sebastián Abreu",
+"Luis Suárez",
+"Edinson Cavani",
+"Diego Forlán"
+],
+"a": 1
+},
+{
+"q": "¿Qué jugador mordió a Giorgio Chiellini en el Mundial 2014?",
+"o": [
+"Luis Suárez",
+"Edinson Cavani",
+"Diego Godín",
+"Álvaro Pereira"
+],
+"a": 0
+},
+{
+"q": "¿Quién hizo el gol de Uruguay ante Italia en el Mundial 2014?",
+"o": [
+"Diego Godín",
+"Edinson Cavani",
+"Luis Suárez",
+"Martín Cáceres"
+],
+"a": 0
+},
+{
+"q": "¿Contra quién quedó eliminado Uruguay en octavos del Mundial 2014?",
+"o": [
+"Costa Rica",
+"Holanda",
+"Brasil",
+"Colombia"
+],
+"a": 3
+},
+{
+"q": "¿Qué jugador hizo dos goles ante Inglaterra en el Mundial 2014?",
+"o": [
+"Edinson Cavani",
+"Diego Forlán",
+"Cristian Rodríguez",
+"Luis Suárez"
+],
+"a": 3
+},
+{
+"q": "¿Contra quién ganó Uruguay los octavos del Mundial 2018?",
+"o": [
+"Rusia",
+"Portugal",
+"Egipto",
+"España"
+],
+"a": 1
+},
+{
+"q": "¿Quién hizo los dos goles de Uruguay ante Portugal en 2018?",
+"o": [
+"Diego Godín",
+"José María Giménez",
+"Luis Suárez",
+"Edinson Cavani"
+],
+"a": 3
+},
+{
+"q": "¿Contra quién quedó eliminado Uruguay en cuartos del Mundial 2018?",
+"o": [
+"Bélgica",
+"Brasil",
+"Croacia",
+"Francia"
+],
+"a": 3
+},
+{
+"q": "¿Quién era el técnico de Uruguay en el Mundial 2022?",
+"o": [
+"Marcelo Bielsa",
+"Gustavo Ferrín",
+"Óscar Tabárez",
+"Diego Alonso"
+],
+"a": 3
+},
+{
+"q": "¿Hasta qué instancia llegó Uruguay en el Mundial 2022?",
+"o": [
+"Cuartos de final",
+"Octavos de final",
+"Semifinales",
+"Fase de grupos"
+],
+"a": 3
+},
+{
+"q": "¿Contra qué selección ganó Uruguay 2 a 0 en su último partido del Mundial 2022?",
+"o": [
+"Ghana",
+"Camerún",
+"Corea del Sur",
+"Portugal"
+],
+"a": 0
+},
+{
+"q": "¿Qué técnico argentino asumió la selección uruguaya en 2023?",
+"o": [
+"Marcelo Bielsa",
+"Jorge Sampaoli",
+"Gerardo Martino",
+"Ricardo Gareca"
+],
+"a": 0
+},
+{
+"q": "¿Qué puesto logró Uruguay en la Copa América 2024?",
+"o": [
+"Campeón",
+"Segundo",
+"Tercero",
+"Cuarto"
+],
+"a": 2
+},
+{
+"q": "¿En qué año ganó Uruguay el Mundial Sub-20?",
+"o": [
+"2023",
+"2019",
+"2017",
+"2011"
+],
+"a": 0
+},
+{
+"q": "¿Contra quién ganó Uruguay la final del Mundial Sub-20 2023?",
+"o": [
+"Argentina",
+"Italia",
+"Brasil",
+"Corea del Sur"
+],
+"a": 1
+},
+{
+"q": "¿Quién hizo el gol en la final del Mundial Sub-20 2023?",
+"o": [
+"Álvaro Rodríguez",
+"Fabricio Díaz",
+"Luciano Rodríguez",
+"Anderson Duarte"
+],
+"a": 2
+},
+{
+"q": "¿Quién era el técnico de Uruguay en el título Sub-20 de 2023?",
+"o": [
+"Gustavo Ferreyra",
+"Marcelo Broli",
+"Fabián Coito",
+"Diego Alonso"
+],
+"a": 1
+},
+{
+"q": "¿Cuál de estos torneos ganó Uruguay en 1980-81 en el Centenario?",
+"o": [
+"La Copa Confederaciones",
+"La Copa América",
+"La Copa Kirin",
+"El Mundialito"
+],
+"a": 3
+},
+{
+"q": "¿A quién le ganó Uruguay la final del Mundialito 1980?",
+"o": [
+"Holanda",
+"Brasil",
+"Italia",
+"Argentina"
+],
+"a": 1
+},
+{
+"q": "¿En qué año ganó Uruguay la Copa América jugando de local, con Francescoli como figura?",
+"o": [
+"1987",
+"1995",
+"1999",
+"1983"
+],
+"a": 1
+},
+{
+"q": "¿A quién le ganó Uruguay la final de la Copa América 1995?",
+"o": [
+"Brasil",
+"Argentina",
+"México",
+"Colombia"
+],
+"a": 0
+},
+{
+"q": "¿Cómo se definió la final de la Copa América 1995?",
+"o": [
+"Con gol de oro",
+"Por penales",
+"Por sorteo",
+"En el tiempo reglamentario"
+],
+"a": 1
+},
+{
+"q": "¿Qué apodo tenía Enzo Francescoli?",
+"o": [
+"El Principito",
+"El Príncipe",
+"El Flaco",
+"El Mago"
+],
+"a": 1
+},
+{
+"q": "¿En qué club argentino es ídolo Enzo Francescoli?",
+"o": [
+"Independiente",
+"San Lorenzo",
+"River Plate",
+"Boca Juniors"
+],
+"a": 2
+},
+{
+"q": "¿En qué club uruguayo debutó Enzo Francescoli?",
+"o": [
+"Nacional",
+"Danubio",
+"Montevideo Wanderers",
+"Peñarol"
+],
+"a": 2
+},
+{
+"q": "¿Qué futbolista francés le puso Enzo a su hijo por Francescoli?",
+"o": [
+"Michel Platini",
+"Zinedine Zidane",
+"Didier Deschamps",
+"Thierry Henry"
+],
+"a": 1
+},
+{
+"q": "¿Qué apodo tenía Rubén Sosa?",
+"o": [
+"El Pato",
+"El Chino",
+"El Príncipe",
+"El Principito"
+],
+"a": 3
+},
+{
+"q": "¿Qué apodo tiene Álvaro Recoba?",
+"o": [
+"El Loco",
+"El Ruso",
+"El Chino",
+"El Turco"
+],
+"a": 2
+},
+{
+"q": "¿En qué club italiano brilló Álvaro Recoba?",
+"o": [
+"Inter de Milán",
+"Milan",
+"Juventus",
+"Roma"
+],
+"a": 0
+},
+{
+"q": "¿Qué apodo tiene Federico Valverde?",
+"o": [
+"Pistolero",
+"Faraón",
+"Pajarito",
+"Matador"
+],
+"a": 2
+},
+{
+"q": "¿A qué club español llegó Federico Valverde en 2016?",
+"o": [
+"Atlético de Madrid",
+"Barcelona",
+"Sevilla",
+"Real Madrid"
+],
+"a": 3
+},
+{
+"q": "¿En qué club uruguayo surgió Federico Valverde?",
+"o": [
+"Defensor Sporting",
+"Peñarol",
+"Danubio",
+"Nacional"
+],
+"a": 1
+},
+{
+"q": "¿En qué club uruguayo surgió Darwin Núñez?",
+"o": [
+"Nacional",
+"Peñarol",
+"Danubio",
+"Liverpool"
+],
+"a": 1
+},
+{
+"q": "¿En qué club portugués se destacó Darwin Núñez antes de ir a Inglaterra?",
+"o": [
+"Benfica",
+"Porto",
+"Sporting",
+"Braga"
+],
+"a": 0
+},
+{
+"q": "¿A qué club inglés pasó Darwin Núñez en 2022?",
+"o": [
+"Manchester United",
+"Arsenal",
+"Chelsea",
+"Liverpool"
+],
+"a": 3
+},
+{
+"q": "¿En qué club uruguayo surgió Luis Suárez?",
+"o": [
+"Peñarol",
+"Nacional",
+"Danubio",
+"Defensor Sporting"
+],
+"a": 1
+},
+{
+"q": "¿En qué club holandés fue goleador Luis Suárez antes de ir a Inglaterra?",
+"o": [
+"Feyenoord",
+"PSV",
+"Ajax",
+"AZ Alkmaar"
+],
+"a": 2
+},
+{
+"q": "¿En qué club inglés jugó Luis Suárez entre 2011 y 2014?",
+"o": [
+"Tottenham",
+"Arsenal",
+"Liverpool",
+"Chelsea"
+],
+"a": 2
+},
+{
+"q": "¿Con qué club ganó Luis Suárez la Champions League 2015?",
+"o": [
+"Liverpool",
+"Barcelona",
+"Real Madrid",
+"Atlético de Madrid"
+],
+"a": 1
+},
+{
+"q": "¿Con qué club ganó Luis Suárez la Liga española 2020-21?",
+"o": [
+"Sevilla",
+"Real Madrid",
+"Atlético de Madrid",
+"Barcelona"
+],
+"a": 2
+},
+{
+"q": "¿Quién es el máximo goleador histórico de la selección uruguaya?",
+"o": [
+"Diego Forlán",
+"Edinson Cavani",
+"Héctor Scarone",
+"Luis Suárez"
+],
+"a": 3
+},
+{
+"q": "¿En qué club uruguayo surgió Edinson Cavani?",
+"o": [
+"Danubio",
+"Salto Uruguay",
+"Peñarol",
+"Nacional"
+],
+"a": 0
+},
+{
+"q": "¿En qué club francés es uno de los máximos goleadores históricos Edinson Cavani?",
+"o": [
+"Olympique de Marsella",
+"Mónaco",
+"París Saint-Germain",
+"Lyon"
+],
+"a": 2
+},
+{
+"q": "¿En qué club italiano jugó Cavani antes de ir al PSG?",
+"o": [
+"Juventus",
+"Roma",
+"Inter de Milán",
+"Napoli"
+],
+"a": 3
+},
+{
+"q": "¿En qué club argentino jugó Edinson Cavani desde 2023?",
+"o": [
+"Racing",
+"Boca Juniors",
+"Independiente",
+"River Plate"
+],
+"a": 1
+},
+{
+"q": "¿En qué club inglés jugó Diego Forlán al llegar a Europa?",
+"o": [
+"Arsenal",
+"Chelsea",
+"Manchester United",
+"Liverpool"
+],
+"a": 2
+},
+{
+"q": "¿Con qué club ganó Diego Forlán la Europa League 2010?",
+"o": [
+"Inter de Milán",
+"Atlético de Madrid",
+"Fulham",
+"Villarreal"
+],
+"a": 1
+},
+{
+"q": "¿En qué club argentino debutó Diego Forlán?",
+"o": [
+"Independiente",
+"Racing",
+"River Plate",
+"Boca Juniors"
+],
+"a": 0
+},
+{
+"q": "¿Cuántas Botas de Oro europeas ganó Diego Forlán?",
+"o": [
+"3",
+"0",
+"2",
+"1"
+],
+"a": 2
+},
+{
+"q": "¿Quién es el jugador con más partidos en la historia de la selección uruguaya?",
+"o": [
+"Diego Godín",
+"Luis Suárez",
+"Fernando Muslera",
+"Edinson Cavani"
+],
+"a": 0
+},
+{
+"q": "¿En qué club español fue capitán Diego Godín?",
+"o": [
+"Sevilla",
+"Atlético de Madrid",
+"Valencia",
+"Villarreal"
+],
+"a": 1
+},
+{
+"q": "¿Con el gol de qué uruguayo ganó el Atlético la Liga 2014 en el Camp Nou?",
+"o": [
+"José María Giménez",
+"Diego Forlán",
+"Cristian Rodríguez",
+"Diego Godín"
+],
+"a": 3
+},
+{
+"q": "¿En qué club turco fue ídolo Fernando Muslera?",
+"o": [
+"Fenerbahçe",
+"Beşiktaş",
+"Trabzonspor",
+"Galatasaray"
+],
+"a": 3
+},
+{
+"q": "¿En qué club uruguayo surgió Fernando Muslera?",
+"o": [
+"Peñarol",
+"Montevideo Wanderers",
+"Danubio",
+"Nacional"
+],
+"a": 1
+},
+{
+"q": "¿A qué club español llegó el defensa Ronald Araujo en 2018?",
+"o": [
+"Real Madrid",
+"Atlético de Madrid",
+"Barcelona",
+"Villarreal"
+],
+"a": 2
+},
+{
+"q": "¿En qué club brasileño es ídolo Giorgian De Arrascaeta?",
+"o": [
+"Palmeiras",
+"Grêmio",
+"Cruzeiro",
+"Flamengo"
+],
+"a": 3
+},
+{
+"q": "¿En qué club uruguayo surgió Giorgian De Arrascaeta?",
+"o": [
+"Peñarol",
+"Danubio",
+"Defensor Sporting",
+"Nacional"
+],
+"a": 2
+},
+{
+"q": "¿En qué club argentino surgió Rodrigo Bentancur?",
+"o": [
+"Vélez",
+"River Plate",
+"Racing",
+"Boca Juniors"
+],
+"a": 3
+},
+{
+"q": "¿En qué club italiano jugó Rodrigo Bentancur antes del Tottenham?",
+"o": [
+"Milan",
+"Inter de Milán",
+"Napoli",
+"Juventus"
+],
+"a": 3
+},
+{
+"q": "¿En qué club francés jugó Manuel Ugarte antes del Manchester United?",
+"o": [
+"Lyon",
+"París Saint-Germain",
+"Lille",
+"Marsella"
+],
+"a": 1
+},
+{
+"q": "¿En qué club italiano fue ídolo el defensa Paolo Montero?",
+"o": [
+"Juventus",
+"Lazio",
+"Inter de Milán",
+"Milan"
+],
+"a": 0
+},
+{
+"q": "¿En qué club inglés jugó Gustavo Poyet?",
+"o": [
+"Chelsea",
+"Everton",
+"Liverpool",
+"Arsenal"
+],
+"a": 0
+},
+{
+"q": "¿Qué récord Guinness tiene Sebastián Abreu?",
+"o": [
+"Más penales picados",
+"Haber jugado en más clubes",
+"Más partidos sin tarjeta",
+"Más goles de cabeza"
+],
+"a": 1
+},
+{
+"q": "¿Qué arquero uruguayo fue burlado por el famoso amague de Pelé en 1970?",
+"o": [
+"Rodolfo Rodríguez",
+"Roque Máspoli",
+"Ladislao Mazurkiewicz",
+"Fernando Álvez"
+],
+"a": 2
+},
+{
+"q": "¿En qué puesto terminó Uruguay en el Mundial 1970?",
+"o": [
+"Segundo",
+"Cuarto",
+"Tercero",
+"Octavo"
+],
+"a": 1
+},
+{
+"q": "¿En qué puesto terminó Uruguay en el Mundial 1954?",
+"o": [
+"Campeón",
+"Cuarto",
+"Quinto",
+"Tercero"
+],
+"a": 1
+},
+{
+"q": "¿Por qué no jugó Uruguay el Mundial 1934?",
+"o": [
+"No quiso viajar a Italia",
+"Estaba en guerra",
+"Perdió la eliminatoria",
+"Fue descalificado"
+],
+"a": 0
+},
+{
+"q": "¿A qué país le ganó Uruguay el repechaje para el Mundial 2014?",
+"o": [
+"Australia",
+"Costa Rica",
+"Nueva Zelanda",
+"Jordania"
+],
+"a": 3
+},
+{
+"q": "¿A qué país le ganó Uruguay el repechaje para el Mundial 2010?",
+"o": [
+"Australia",
+"Costa Rica",
+"Honduras",
+"Jordania"
+],
+"a": 1
+},
+{
+"q": "¿Contra qué selección perdió Uruguay el repechaje y se quedó sin el Mundial 2006?",
+"o": [
+"Costa Rica",
+"Jordania",
+"Australia",
+"Trinidad y Tobago"
+],
+"a": 2
+},
+{
+"q": "¿En qué año se fundó Peñarol?",
+"o": [
+"1900",
+"1891",
+"1899",
+"1913"
+],
+"a": 1
+},
+{
+"q": "¿Cómo se llamaba originalmente Peñarol?",
+"o": [
+"Albion Football Club",
+"Uruguay Athletic Club",
+"Central Uruguay Railway Cricket Club",
+"Montevideo Rowing Club"
+],
+"a": 2
+},
+{
+"q": "¿En qué año se fundó Nacional?",
+"o": [
+"1899",
+"1900",
+"1891",
+"1905"
+],
+"a": 0
+},
+{
+"q": "¿Qué colores usa Peñarol?",
+"o": [
+"Amarillo y negro",
+"Violeta y blanco",
+"Rojo y blanco",
+"Blanco, azul y rojo"
+],
+"a": 0
+},
+{
+"q": "¿De dónde vienen los colores de Nacional?",
+"o": [
+"Del escudo de Montevideo",
+"De un club inglés",
+"De un ferrocarril",
+"De la bandera de Artigas"
+],
+"a": 3
+},
+{
+"q": "¿Cómo le dicen a los hinchas de Peñarol?",
+"o": [
+"Bohemios",
+"Violetas",
+"Bolsos",
+"Manyas"
+],
+"a": 3
+},
+{
+"q": "¿Cómo le dicen a los hinchas de Nacional?",
+"o": [
+"Manyas",
+"Bolsos",
+"Franjeados",
+"Picapiedras"
+],
+"a": 1
+},
+{
+"q": "¿Cómo se llama el estadio de Peñarol inaugurado en 2016?",
+"o": [
+"Campeón del Siglo",
+"Parque Viera",
+"Gran Parque Central",
+"Estadio Centenario"
+],
+"a": 0
+},
+{
+"q": "¿Cómo se llama el estadio de Nacional?",
+"o": [
+"Campeón del Siglo",
+"Parque Saroldi",
+"Estadio Belvedere",
+"Gran Parque Central"
+],
+"a": 3
+},
+{
+"q": "Además de Pocitos, ¿en qué cancha se jugaron los primeros partidos de la historia de los Mundiales?",
+"o": [
+"Parque Viera",
+"Estadio Centenario",
+"Estadio Belvedere",
+"Gran Parque Central"
+],
+"a": 3
+},
+{
+"q": "¿Cuántas Copas Libertadores ganó Peñarol?",
+"o": [
+"3",
+"6",
+"5",
+"4"
+],
+"a": 2
+},
+{
+"q": "¿Cuántas Copas Libertadores ganó Nacional?",
+"o": [
+"4",
+"5",
+"3",
+"2"
+],
+"a": 2
+},
+{
+"q": "¿Quién ganó la primera Copa Libertadores, en 1960?",
+"o": [
+"Santos",
+"Peñarol",
+"Nacional",
+"Independiente"
+],
+"a": 1
+},
+{
+"q": "¿Qué jugador de Peñarol es el máximo goleador histórico de la Copa Libertadores?",
+"o": [
+"Alberto Spencer",
+"Fernando Morena",
+"Pedro Rocha",
+"Juan Joya"
+],
+"a": 0
+},
+{
+"q": "¿De qué país era Alberto Spencer?",
+"o": [
+"Paraguay",
+"Colombia",
+"Perú",
+"Ecuador"
+],
+"a": 3
+},
+{
+"q": "¿Quién hizo el primer gol de la historia de la Copa Libertadores?",
+"o": [
+"Alfredo Di Stéfano",
+"Alberto Spencer",
+"Pedro Rocha",
+"Pelé"
+],
+"a": 1
+},
+{
+"q": "¿Contra quién ganó Peñarol la final de la Libertadores 1987?",
+"o": [
+"River Plate",
+"Olimpia",
+"América de Cali",
+"Cobreloa"
+],
+"a": 2
+},
+{
+"q": "¿Qué jugador hizo el gol del título de Peñarol en la Libertadores 1987, en el último minuto del alargue?",
+"o": [
+"Fernando Morena",
+"Jorge Cabrera",
+"Diego Aguirre",
+"José Perdomo"
+],
+"a": 2
+},
+{
+"q": "¿Contra quién ganó Peñarol la Copa Intercontinental 1966?",
+"o": [
+"Inter de Milán",
+"Celtic",
+"Benfica",
+"Real Madrid"
+],
+"a": 3
+},
+{
+"q": "¿Contra quién ganó Peñarol la Copa Intercontinental 1982?",
+"o": [
+"Hamburgo",
+"Liverpool",
+"Aston Villa",
+"Nottingham Forest"
+],
+"a": 2
+},
+{
+"q": "¿Contra quién ganó Peñarol la Copa Intercontinental 1961?",
+"o": [
+"Milan",
+"Benfica",
+"Real Madrid",
+"Santos"
+],
+"a": 1
+},
+{
+"q": "¿Contra quién ganó Nacional la final de la Libertadores 1980?",
+"o": [
+"Olimpia",
+"Flamengo",
+"Boca Juniors",
+"Internacional de Porto Alegre"
+],
+"a": 3
+},
+{
+"q": "¿Contra quién ganó Nacional la Copa Intercontinental 1980, en Tokio?",
+"o": [
+"Aston Villa",
+"Liverpool",
+"Hamburgo",
+"Nottingham Forest"
+],
+"a": 3
+},
+{
+"q": "¿Qué jugador de Nacional hizo el gol en la Intercontinental 1980?",
+"o": [
+"Hugo De León",
+"Rodolfo Rodríguez",
+"Arsenio Luzardo",
+"Waldemar Victorino"
+],
+"a": 3
+},
+{
+"q": "¿Contra quién ganó Nacional la Copa Intercontinental 1988?",
+"o": [
+"PSV Eindhoven",
+"Milan",
+"Porto",
+"Steaua Bucarest"
+],
+"a": 0
+},
+{
+"q": "¿Contra quién ganó Nacional la final de la Libertadores 1971?",
+"o": [
+"Estudiantes de La Plata",
+"Universitario",
+"Cruzeiro",
+"Palmeiras"
+],
+"a": 0
+},
+{
+"q": "¿Contra quién ganó Nacional la final de la Libertadores 1988?",
+"o": [
+"Newell's Old Boys",
+"Olimpia",
+"Cobreloa",
+"América de Cali"
+],
+"a": 0
+},
+{
+"q": "¿Contra quién perdió Peñarol la final de la Libertadores 2011?",
+"o": [
+"Inter",
+"Corinthians",
+"Vélez",
+"Santos"
+],
+"a": 3
+},
+{
+"q": "¿Qué jugador era la figura del Santos que le ganó a Peñarol en 2011?",
+"o": [
+"Pelé",
+"Robinho",
+"Ganso",
+"Neymar"
+],
+"a": 3
+},
+{
+"q": "¿Contra quién ganó Peñarol la final de la Libertadores 1982?",
+"o": [
+"River Plate",
+"Flamengo",
+"Cobreloa",
+"América de Cali"
+],
+"a": 2
+},
+{
+"q": "¿Quién es el máximo goleador histórico del Campeonato Uruguayo?",
+"o": [
+"Héctor Scarone",
+"Atilio García",
+"Alberto Spencer",
+"Fernando Morena"
+],
+"a": 3
+},
+{
+"q": "¿Quién es el máximo goleador histórico de Nacional?",
+"o": [
+"Atilio García",
+"Fernando Morena",
+"Luis Suárez",
+"Waldemar Victorino"
+],
+"a": 0
+},
+{
+"q": "¿De qué nacionalidad era Atilio García, goleador de Nacional?",
+"o": [
+"Uruguaya",
+"Argentina",
+"Brasileña",
+"Paraguaya"
+],
+"a": 1
+},
+{
+"q": "¿Qué club fue el primer campeón uruguayo de la era profesional que no era Peñarol ni Nacional?",
+"o": [
+"Central Español",
+"Defensor",
+"Bella Vista",
+"Danubio"
+],
+"a": 1
+},
+{
+"q": "¿En qué año ganó Defensor su primer título uruguayo?",
+"o": [
+"1976",
+"1966",
+"1991",
+"1987"
+],
+"a": 0
+},
+{
+"q": "¿Cómo se llama la famosa vuelta que dio Defensor al salir campeón en 1976?",
+"o": [
+"La vuelta del perro",
+"La vuelta violeta",
+"La vuelta larga",
+"La vuelta olímpica al revés"
+],
+"a": 3
+},
+{
+"q": "¿Qué color identifica a Defensor Sporting?",
+"o": [
+"Rojo",
+"Verde",
+"Amarillo",
+"Violeta"
+],
+"a": 3
+},
+{
+"q": "¿Cómo se llama el estadio de Defensor Sporting?",
+"o": [
+"Belvedere",
+"Parque Viera",
+"Luis Franzini",
+"Jardines del Hipódromo"
+],
+"a": 2
+},
+{
+"q": "¿Qué dos clubes se unieron en 1989 para formar Defensor Sporting?",
+"o": [
+"Defensor y Huracán Buceo",
+"Defensor y Racing",
+"Sporting y Rampla",
+"Defensor y Sporting"
+],
+"a": 3
+},
+{
+"q": "¿Cuál es el apodo de Danubio?",
+"o": [
+"Los Bohemios",
+"La Franja",
+"Los Papales",
+"Los Darseneros"
+],
+"a": 1
+},
+{
+"q": "¿Qué club uruguayo es conocido como «los Bohemios»?",
+"o": [
+"Fénix",
+"River Plate",
+"Montevideo Wanderers",
+"Racing"
+],
+"a": 2
+},
+{
+"q": "¿Qué club uruguayo es conocido como «los Darseneros»?",
+"o": [
+"Rampla Juniors",
+"Cerro",
+"River Plate",
+"Montevideo Wanderers"
+],
+"a": 2
+},
+{
+"q": "¿Qué club uruguayo es conocido como «los Picapiedras»?",
+"o": [
+"Fénix",
+"Cerro",
+"Rampla Juniors",
+"Liverpool"
+],
+"a": 2
+},
+{
+"q": "¿Qué club uruguayo es conocido como «los Villeros»?",
+"o": [
+"Cerro",
+"Cerro Largo",
+"Rampla Juniors",
+"Racing"
+],
+"a": 0
+},
+{
+"q": "¿Qué club uruguayo es conocido como «los Negriazules»?",
+"o": [
+"Wanderers",
+"Central Español",
+"Liverpool",
+"Danubio"
+],
+"a": 2
+},
+{
+"q": "¿Cómo se llama el estadio de Liverpool de Montevideo?",
+"o": [
+"Saroldi",
+"Belvedere",
+"Franzini",
+"Parque Viera"
+],
+"a": 1
+},
+{
+"q": "¿En qué año ganó Liverpool de Montevideo su primer Campeonato Uruguayo?",
+"o": [
+"2015",
+"2021",
+"2019",
+"2023"
+],
+"a": 3
+},
+{
+"q": "¿Qué técnico llevó a Liverpool al título uruguayo de 2023?",
+"o": [
+"Marcelo Méndez",
+"Leonardo Ramos",
+"Paulo Pezzolano",
+"Jorge Bava"
+],
+"a": 3
+},
+{
+"q": "¿Qué club del interior fue llamado «el Leicester uruguayo» al ganar el Clausura 2016?",
+"o": [
+"Deportivo Maldonado",
+"Cerro Largo",
+"Plaza Colonia",
+"Juventud de Las Piedras"
+],
+"a": 2
+},
+{
+"q": "¿De qué departamento es el club Plaza Colonia?",
+"o": [
+"Maldonado",
+"Soriano",
+"Canelones",
+"Colonia"
+],
+"a": 3
+},
+{
+"q": "¿De qué departamento es el club Cerro Largo FC?",
+"o": [
+"Treinta y Tres",
+"Cerro Largo",
+"Tacuarembó",
+"Rivera"
+],
+"a": 1
+},
+{
+"q": "¿Qué club uruguayo es parte del City Football Group, dueño del Manchester City?",
+"o": [
+"Deportivo Maldonado",
+"Boston River",
+"Montevideo City Torque",
+"Progreso"
+],
+"a": 2
+},
+{
+"q": "¿Qué club ganó el Campeonato Uruguayo de 1989 y tuvo de presidente a Tabaré Vázquez?",
+"o": [
+"Central Español",
+"Progreso",
+"Danubio",
+"Bella Vista"
+],
+"a": 1
+},
+{
+"q": "¿En qué barrio de Montevideo está el club Progreso?",
+"o": [
+"Pocitos",
+"Malvín",
+"Cerro",
+"La Teja"
+],
+"a": 3
+},
+{
+"q": "¿Qué club ganó el Campeonato Uruguayo de 1990?",
+"o": [
+"Bella Vista",
+"Defensor",
+"Progreso",
+"Danubio"
+],
+"a": 0
+},
+{
+"q": "¿Qué club ganó el Campeonato Uruguayo de 1984?",
+"o": [
+"Danubio",
+"Central Español",
+"Bella Vista",
+"Peñarol"
+],
+"a": 1
+},
+{
+"q": "¿Qué apodo tiene Central Español?",
+"o": [
+"Los Tricolores",
+"Los Papales",
+"Los Bohemios",
+"Los Palermitanos"
+],
+"a": 3
+},
+{
+"q": "¿Qué ganó Peñarol entre 1958 y 1962?",
+"o": [
+"Cinco Copas América",
+"Cinco Campeonatos Uruguayos seguidos",
+"Cinco Intercontinentales",
+"Cinco Copas Libertadores"
+],
+"a": 1
+},
+{
+"q": "¿Cuál era el apodo de Héctor Scarone?",
+"o": [
+"El Divino Manco",
+"El Negro Jefe",
+"El Mago",
+"El Gran Mariscal"
+],
+"a": 2
+},
+{
+"q": "¿Qué apodo tenía José Leandro Andrade?",
+"o": [
+"El Mago",
+"El Negro Jefe",
+"La Perla Negra",
+"La Maravilla Negra"
+],
+"a": 3
+},
+{
+"q": "¿Quién fue el técnico de Uruguay en el Maracanazo?",
+"o": [
+"Juan Carlos Corazzo",
+"Óscar Tabárez",
+"Alberto Suppici",
+"Juan López Fontana"
+],
+"a": 3
+},
+{
+"q": "¿Quién fue el técnico de Uruguay campeón del mundo en 1930?",
+"o": [
+"Juan López Fontana",
+"Hugo Bagnulo",
+"Ondino Viera",
+"Alberto Suppici"
+],
+"a": 3
+},
+{
+"q": "¿Qué uruguayo es abuelo de Diego Forlán y fue técnico de la selección?",
+"o": [
+"Juan Carlos Corazzo",
+"Hugo Bagnulo",
+"Roberto Fleitas",
+"Ondino Viera"
+],
+"a": 0
+},
+{
+"q": "¿Qué uruguayo, padre de Diego Forlán, también jugó en la selección?",
+"o": [
+"Juan Forlán",
+"Ricardo Forlán",
+"Pedro Forlán",
+"Pablo Forlán"
+],
+"a": 3
+},
+{
+"q": "¿Cuántas Copas América ganó Uruguay en total?",
+"o": [
+"14",
+"12",
+"16",
+"15"
+],
+"a": 3
+},
+{
+"q": "¿En qué año dejó Óscar Tabárez de ser técnico de Uruguay en su segundo ciclo?",
+"o": [
+"2019",
+"2021",
+"2018",
+"2022"
+],
+"a": 1
+},
+{
+"q": "¿En qué año empezó el segundo ciclo de Tabárez en la selección?",
+"o": [
+"2002",
+"1998",
+"2006",
+"2010"
+],
+"a": 2
+},
+{
+"q": "¿En qué club argentino fue campeón Antonio Alzamendi de la Intercontinental 1986?",
+"o": [
+"River Plate",
+"Independiente",
+"Argentinos Juniors",
+"Boca Juniors"
+],
+"a": 0
+},
+{
+"q": "¿Qué club uruguayo tiene su estadio en el Parque Viera?",
+"o": [
+"Danubio",
+"Montevideo Wanderers",
+"River Plate",
+"Liverpool"
+],
+"a": 1
+},
+{
+"q": "¿Qué club uruguayo juega en el Parque Saroldi?",
+"o": [
+"River Plate",
+"Montevideo Wanderers",
+"Fénix",
+"Racing"
+],
+"a": 0
+},
+{
+"q": "¿Qué club uruguayo juega en el Estadio Jardines del Hipódromo?",
+"o": [
+"Defensor Sporting",
+"Cerro",
+"Liverpool",
+"Danubio"
+],
+"a": 3
+},
+{
+"q": "¿Qué club uruguayo juega en el Estadio Luis Tróccoli?",
+"o": [
+"Rampla Juniors",
+"Progreso",
+"Racing",
+"Cerro"
+],
+"a": 3
+},
+{
+"q": "¿Qué club tiene el apodo de «los Papales»?",
+"o": [
+"Bella Vista",
+"Fénix",
+"Central Español",
+"Racing"
+],
+"a": 0
+},
+{
+"q": "¿En qué club uruguayo surgió Manuel Ugarte?",
+"o": [
+"Nacional",
+"Defensor Sporting",
+"Fénix",
+"Peñarol"
+],
+"a": 2
+},
+{
+"q": "¿En qué club uruguayo surgió José María Giménez?",
+"o": [
+"Defensor Sporting",
+"Peñarol",
+"Nacional",
+"Danubio"
+],
+"a": 3
+},
+{
+"q": "¿En qué club uruguayo surgió Álvaro Recoba?",
+"o": [
+"Nacional",
+"Liverpool",
+"Peñarol",
+"Danubio"
+],
+"a": 3
+},
+{
+"q": "¿En qué club uruguayo surgió Paolo Montero?",
+"o": [
+"Peñarol",
+"Danubio",
+"Nacional",
+"Wanderers"
+],
+"a": 0
+},
+{
+"q": "¿En qué club uruguayo surgió Diego Godín?",
+"o": [
+"Cerro",
+"Peñarol",
+"Nacional",
+"Defensor Sporting"
+],
+"a": 0
+},
+{
+"q": "¿Qué selección le ganó a Uruguay en la semifinal de la Copa América 2024?",
+"o": [
+"Argentina",
+"Canadá",
+"Brasil",
+"Colombia"
+],
+"a": 3
+},
+{
+"q": "¿A quién eliminó Uruguay en cuartos de la Copa América 2024, por penales?",
+"o": [
+"Ecuador",
+"Argentina",
+"Brasil",
+"Colombia"
+],
+"a": 2
+},
+{
+"q": "¿Qué club uruguayo debe su nombre a un barrio que a su vez viene de una ciudad italiana?",
+"o": [
+"Fénix",
+"Rampla Juniors",
+"Nacional",
+"Peñarol"
+],
+"a": 3
+},
+{
+"q": "¿De qué ciudad italiana viene el nombre «Peñarol»?",
+"o": [
+"Nápoles",
+"Génova",
+"Turín",
+"Pinerolo"
+],
+"a": 3
+},
+{
+"q": "¿Qué arquero atajó dos penales ante Ghana en la definición de 2010?",
+"o": [
+"Sebastián Viera",
+"Fernando Muslera",
+"Martín Silva",
+"Juan Castillo"
+],
+"a": 1
+},
+{
+"q": "¿Qué tribuna del Estadio Centenario recuerda el oro olímpico de 1924?",
+"o": [
+"América",
+"Olímpica",
+"Colombes",
+"Ámsterdam"
+],
+"a": 2
+},
+{
+"q": "¿En qué año se jugó el primer clásico entre Peñarol y Nacional?",
+"o": [
+"1900",
+"1930",
+"1910",
+"1891"
+],
+"a": 0
+},
+{
+"q": "¿Qué club fue el primer campeón uruguayo, en 1900?",
+"o": [
+"Wanderers",
+"Nacional",
+"CURCC (Peñarol)",
+"Albion"
+],
+"a": 2
+},
+{
+"q": "¿Qué selección fue la primera campeona del mundo de la historia?",
+"o": [
+"Brasil",
+"Italia",
+"Argentina",
+"Uruguay"
+],
+"a": 3
+},
+{
+"q": "¿En qué club de Brasil jugó Luis Suárez en 2023?",
+"o": [
+"Grêmio",
+"Palmeiras",
+"Santos",
+"Flamengo"
+],
+"a": 0
+},
+{
+"q": "¿En qué club de Estados Unidos jugó Luis Suárez junto a Messi?",
+"o": [
+"LA Galaxy",
+"New York City",
+"Inter Miami",
+"Orlando City"
+],
+"a": 2
+},
+{
+"q": "¿Hasta qué instancia llegó Uruguay en el Mundial 2026?",
+"o": [
+"Octavos de final",
+"Fase de grupos",
+"Dieciseisavos de final",
+"Cuartos de final"
+],
+"a": 1
+},
+{
+"q": "¿Qué selección venció a Uruguay en el Mundial 2026 y después salió campeona?",
+"o": [
+"España",
+"Francia",
+"Brasil",
+"Argentina"
+],
+"a": 0
+},
+{
+"q": "¿Quién era el técnico de Uruguay en el Mundial 2026?",
+"o": [
+"Gustavo Alfaro",
+"Óscar Tabárez",
+"Diego Alonso",
+"Marcelo Bielsa"
+],
+"a": 3
+},
+{
+"q": "¿Qué club ganó el Campeonato Uruguayo 2026?",
+"o": [
+"Liverpool",
+"Defensor Sporting",
+"Peñarol",
+"Nacional"
+],
+"a": 2
+},
+{
+"q": "¿A quién le ganó Peñarol la final del Campeonato Uruguayo 2026?",
+"o": [
+"Nacional",
+"Boston River",
+"Liverpool",
+"Racing"
+],
+"a": 2
+},
+{
+"q": "¿Quién hizo el gol del título de Peñarol en la final del Uruguayo 2026?",
+"o": [
+"Javier Cabrera",
+"Matías Arezo",
+"Maximiliano Silvera",
+"Leonardo Fernández"
+],
+"a": 1
+},
+{
+"q": "¿Qué estadio uruguayo fue sede de la final de la Copa Libertadores 2026?",
+"o": [
+"Campeón del Siglo",
+"Gran Parque Central",
+"Parque Viera",
+"Estadio Centenario"
+],
+"a": 3
+}
+]

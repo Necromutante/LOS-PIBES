@@ -1,0 +1,2202 @@
+[
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Sudáfrica",
+"Yibuti",
+"Letonia",
+"Panamá"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/dj.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Serbia",
+"Afganistán",
+"Alemania",
+"Etiopía"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/de.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Chipre",
+"Namibia",
+"Grecia",
+"Albania"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/gr.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Tailandia",
+"Irak",
+"Nueva Zelanda",
+"Burundi"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/iq.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Corea del Norte",
+"Italia",
+"Irak",
+"Malaui"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/it.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Somalia",
+"Ruanda",
+"México",
+"Kiribati"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/ki.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Ucrania",
+"Guinea Ecuatorial",
+"Túnez",
+"Vietnam"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/vn.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Marruecos",
+"Bahamas",
+"Liechtenstein",
+"Rumania"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/ma.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Egipto",
+"Corea del Sur",
+"Burundi",
+"Panamá"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/pa.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Jamaica",
+"Sudán",
+"Bután",
+"Israel"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/bt.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Francia",
+"Gabón",
+"Dominica",
+"Comoras"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/dm.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Irán",
+"Polonia",
+"Uruguay",
+"Kuwait"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/kw.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Francia",
+"Luxemburgo",
+"Ecuador",
+"Gales"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/ec.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Portugal",
+"Togo",
+"Fiyi",
+"Palestina"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/pt.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Samoa",
+"Líbano",
+"Esuatini",
+"Noruega"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/ws.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Brunéi",
+"Mauritania",
+"Alemania",
+"Andorra"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/ad.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Hungría",
+"Zimbabue",
+"Siria",
+"Cuba"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/hu.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Catar",
+"Timor Oriental",
+"Burundi",
+"Perú"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/tl.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Surinam",
+"Paraguay",
+"Argelia",
+"Filipinas"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/ph.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Benín",
+"México",
+"Brunéi",
+"Malí"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/bj.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Egipto",
+"Granada",
+"Sudáfrica",
+"Albania"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/za.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"España",
+"Antigua y Barbuda",
+"Finlandia",
+"Angola"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/fi.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Micronesia",
+"Túnez",
+"Somalia",
+"Jamaica"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/so.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Laos",
+"Inglaterra",
+"Israel",
+"Ciudad del Vaticano"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/gb-eng.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Eslovaquia",
+"Gambia",
+"Noruega",
+"Timor Oriental"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/gm.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Palestina",
+"Burundi",
+"Palaos",
+"Bielorrusia"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/pw.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Trinidad y Tobago",
+"Japón",
+"Israel",
+"Taiwán"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/jp.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Argentina",
+"Madagascar",
+"Micronesia",
+"Kazajistán"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/ar.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Dinamarca",
+"Granada",
+"India",
+"Nigeria"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/dk.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Austria",
+"Canadá",
+"Bahamas",
+"Inglaterra"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/at.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Sri Lanka",
+"Azerbaiyán",
+"Bosnia y Herzegovina",
+"Guinea"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/lk.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Austria",
+"Catar",
+"Costa de Marfil",
+"Sudán"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/qa.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Ucrania",
+"Bélgica",
+"Timor Oriental",
+"Canadá"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/ca.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Etiopía",
+"Macedonia del Norte",
+"Esuatini",
+"Gales"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/et.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Etiopía",
+"Turquía",
+"Moldavia",
+"Surinam"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/tr.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Tanzania",
+"Corea del Norte",
+"Liechtenstein",
+"Perú"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/kp.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Uzbekistán",
+"Tonga",
+"Chad",
+"Namibia"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/td.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Eslovaquia",
+"Luxemburgo",
+"Egipto",
+"Micronesia"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/lu.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Panamá",
+"Angola",
+"Guinea Ecuatorial",
+"Eritrea"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/gq.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Liberia",
+"Islandia",
+"Armenia",
+"Andorra"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/lr.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Maldivas",
+"Croacia",
+"Corea del Norte",
+"Botsuana"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/hr.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Bulgaria",
+"Irán",
+"Camboya",
+"Irlanda"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/ie.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Bosnia y Herzegovina",
+"Arabia Saudita",
+"Reino Unido",
+"Papúa Nueva Guinea"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/sa.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Portugal",
+"Kuwait",
+"Bolivia",
+"Suiza"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/ch.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Rumania",
+"Japón",
+"Camboya",
+"Esuatini"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/sz.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Nigeria",
+"Bahréin",
+"Botsuana",
+"Italia"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/ng.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Fiyi",
+"Luxemburgo",
+"India",
+"Gambia"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/fj.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Kenia",
+"Singapur",
+"Gambia",
+"Países Bajos"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/sg.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Bután",
+"Comoras",
+"Malta",
+"Pakistán"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/km.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Kirguistán",
+"Estonia",
+"Trinidad y Tobago",
+"Burundi"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/tt.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Eslovenia",
+"Guinea Ecuatorial",
+"Irlanda",
+"Túnez"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/si.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Estonia",
+"Albania",
+"Bosnia y Herzegovina",
+"República del Congo"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/cg.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"España",
+"Brasil",
+"República del Congo",
+"Yemen"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/ye.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Emiratos Árabes Unidos",
+"Malta",
+"Jordania",
+"Chipre"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/jo.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Antigua y Barbuda",
+"República Democrática del Congo",
+"Papúa Nueva Guinea",
+"Chipre"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/cd.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Kirguistán",
+"Japón",
+"México",
+"Ghana"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/gh.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Austria",
+"Ruanda",
+"Zimbabue",
+"Angola"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/rw.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Seychelles",
+"Burkina Faso",
+"Liberia",
+"Mauritania"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/sc.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Burkina Faso",
+"Comoras",
+"Estados Unidos",
+"Uzbekistán"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/us.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Indonesia",
+"Esuatini",
+"Uruguay",
+"Rusia"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/ru.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Corea del Sur",
+"Zimbabue",
+"Etiopía",
+"Nigeria"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/zw.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Guinea-Bisáu",
+"Letonia",
+"Papúa Nueva Guinea",
+"Kuwait"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/gw.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Corea del Norte",
+"Surinam",
+"República del Congo",
+"Estonia"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/sr.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Mongolia",
+"Lesoto",
+"Jordania",
+"Sudán del Sur"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/mn.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Tanzania",
+"Polonia",
+"Honduras",
+"Bahréin"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/bh.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Senegal",
+"Italia",
+"Omán",
+"San Vicente y las Granadinas"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/sn.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Armenia",
+"Sudáfrica",
+"Finlandia",
+"Maldivas"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/mv.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Emiratos Árabes Unidos",
+"Kenia",
+"Colombia",
+"Omán"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/om.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Costa de Marfil",
+"Francia",
+"Portugal",
+"Armenia"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/fr.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"República Centroafricana",
+"Costa de Marfil",
+"República Dominicana",
+"Palestina"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/ci.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Bielorrusia",
+"Venezuela",
+"Montenegro",
+"Madagascar"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/by.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Yemen",
+"Bahréin",
+"Japón",
+"Eslovaquia"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/sk.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Perú",
+"Brunéi",
+"Mongolia",
+"España"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/bn.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Irán",
+"Kazajistán",
+"Bután",
+"India"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/kz.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Mozambique",
+"Mauricio",
+"Serbia",
+"Bosnia y Herzegovina"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/mu.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Omán",
+"República del Congo",
+"Chile",
+"Catar"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/cl.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Rusia",
+"España",
+"Indonesia",
+"Antigua y Barbuda"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/es.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Irán",
+"Kenia",
+"Eritrea",
+"Guyana"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/ir.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Tanzania",
+"Angola",
+"Benín",
+"Islas Salomón"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/tz.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Escocia",
+"Madagascar",
+"Países Bajos",
+"Laos"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/gb-sct.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Hungría",
+"Granada",
+"Tayikistán",
+"Rumania"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/gd.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Emiratos Árabes Unidos",
+"Angola",
+"Líbano",
+"Fiyi"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/ao.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Ciudad del Vaticano",
+"Togo",
+"Nauru",
+"Croacia"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/nr.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"El Salvador",
+"Santo Tomé y Príncipe",
+"Mauritania",
+"India"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/sv.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Gabón",
+"Kuwait",
+"Islandia",
+"Serbia"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/is.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Reino Unido",
+"Países Bajos",
+"Paraguay",
+"Islas Salomón"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/gb.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Chad",
+"Montenegro",
+"Camerún",
+"Venezuela"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/me.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Argelia",
+"Papúa Nueva Guinea",
+"Polonia",
+"Chile"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/pg.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Ghana",
+"Maldivas",
+"Inglaterra",
+"Uzbekistán"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/uz.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Guinea-Bisáu",
+"Malasia",
+"Ciudad del Vaticano",
+"Corea del Norte"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/va.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Guinea",
+"Perú",
+"Gabón",
+"Vietnam"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/gn.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Yemen",
+"Haití",
+"Hungría",
+"Australia"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/ht.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Mauritania",
+"Tuvalu",
+"Países Bajos",
+"Japón"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/nl.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Palestina",
+"Nepal",
+"Timor Oriental",
+"Siria"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/ps.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Mónaco",
+"Malasia",
+"Suiza",
+"Surinam"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/my.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Sudáfrica",
+"Líbano",
+"Tailandia",
+"Granada"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/th.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Guatemala",
+"Corea del Sur",
+"Sri Lanka",
+"Armenia"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/gt.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"República Checa",
+"Australia",
+"Montenegro",
+"Macedonia del Norte"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/au.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"India",
+"Madagascar",
+"Escocia",
+"Japón"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/in.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Hungría",
+"Antigua y Barbuda",
+"Egipto",
+"Esuatini"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/eg.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Bután",
+"Nigeria",
+"Madagascar",
+"Armenia"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/am.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Kirguistán",
+"Escocia",
+"República Centroafricana",
+"Chad"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/kg.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Noruega",
+"Níger",
+"Uganda",
+"Chile"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/ne.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Burkina Faso",
+"Nigeria",
+"Lesoto",
+"Lituania"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/bf.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Santo Tomé y Príncipe",
+"Esuatini",
+"Omán",
+"Hungría"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/st.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Moldavia",
+"Madagascar",
+"Pakistán",
+"Noruega"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/md.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Liechtenstein",
+"Eslovenia",
+"Kosovo",
+"Tonga"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/xk.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Irak",
+"España",
+"Botsuana",
+"Uruguay"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/uy.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Rumania",
+"Senegal",
+"Sudáfrica",
+"Líbano"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/lb.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Timor Oriental",
+"Nepal",
+"Laos",
+"Inglaterra"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/la.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"San Cristóbal y Nieves",
+"Bielorrusia",
+"República Centroafricana",
+"Armenia"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/cf.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Cuba",
+"Chipre",
+"Israel",
+"Costa de Marfil"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/cy.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Siria",
+"Uganda",
+"Kiribati",
+"China"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/ug.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Santo Tomé y Príncipe",
+"Montenegro",
+"Pakistán",
+"República Centroafricana"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/pk.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Birmania",
+"Vietnam",
+"Chad",
+"Guyana"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/gy.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Belice",
+"Surinam",
+"Reino Unido",
+"Maldivas"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/bz.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Micronesia",
+"Bosnia y Herzegovina",
+"Paraguay",
+"Nicaragua"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/ni.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"República Dominicana",
+"Polonia",
+"Vietnam",
+"Albania"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/al.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Corea del Norte",
+"Brunéi",
+"Venezuela",
+"Hungría"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/ve.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Yibuti",
+"Argelia",
+"Gales",
+"Jamaica"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/gb-wls.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Tayikistán",
+"Mónaco",
+"Bahamas",
+"Uganda"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/bs.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"San Marino",
+"Santo Tomé y Príncipe",
+"Eslovaquia",
+"Emiratos Árabes Unidos"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/ae.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Angola",
+"Pakistán",
+"Montenegro",
+"San Vicente y las Granadinas"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/vc.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Alemania",
+"Bahréin",
+"Gabón",
+"Suiza"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/ga.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Georgia",
+"Ucrania",
+"Jordania",
+"Estados Unidos"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/ge.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Costa de Marfil",
+"Libia",
+"Jamaica",
+"Hungría"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/jm.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Camboya",
+"República Dominicana",
+"Nicaragua",
+"Moldavia"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/kh.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Gabón",
+"Túnez",
+"Namibia",
+"Bélgica"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/be.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Madagascar",
+"Georgia",
+"Austria",
+"Luxemburgo"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/mg.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Pakistán",
+"Argentina",
+"Venezuela",
+"Santa Lucía"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/lc.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Irak",
+"Gambia",
+"Libia",
+"Surinam"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/ly.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Mozambique",
+"Azerbaiyán",
+"Mónaco",
+"Chile"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/az.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Brunéi",
+"República Dominicana",
+"Bosnia y Herzegovina",
+"Lesoto"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/do.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Nepal",
+"Bolivia",
+"Israel",
+"Honduras"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/il.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Vietnam",
+"Armenia",
+"Taiwán",
+"San Cristóbal y Nieves"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/tw.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Vietnam",
+"Ghana",
+"Nueva Zelanda",
+"Malta"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/mt.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Guinea-Bisáu",
+"Georgia",
+"Bangladés",
+"Egipto"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/bd.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Perú",
+"Nepal",
+"Guinea-Bisáu",
+"Argelia"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/np.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Yibuti",
+"Vanuatu",
+"Rumania",
+"Islas Marshall"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/ro.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Etiopía",
+"Bolivia",
+"Suecia",
+"México"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/se.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"República Centroafricana",
+"Bulgaria",
+"Kuwait",
+"República Checa"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/cz.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Fiyi",
+"Taiwán",
+"Palaos",
+"México"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/mx.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Antigua y Barbuda",
+"Nueva Zelanda",
+"Sri Lanka",
+"Zambia"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/ag.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Bosnia y Herzegovina",
+"Birmania",
+"Rumania",
+"Perú"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/ba.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Sierra Leona",
+"Maldivas",
+"Islas Marshall",
+"Camerún"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/cm.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Macedonia del Norte",
+"Lituania",
+"Birmania",
+"República Democrática del Congo"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/mk.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Perú",
+"Mozambique",
+"Bulgaria",
+"Catar"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/pe.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Palaos",
+"Zimbabue",
+"Túnez",
+"Haití"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/tn.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Emiratos Árabes Unidos",
+"Argelia",
+"Santo Tomé y Príncipe",
+"Micronesia"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/fm.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Finlandia",
+"Jordania",
+"Mozambique",
+"Malí"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/ml.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Sudán",
+"Moldavia",
+"Belice",
+"Francia"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/sd.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Tayikistán",
+"Túnez",
+"Mónaco",
+"China"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/tj.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Corea del Sur",
+"Yemen",
+"Uganda",
+"Turkmenistán"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/tm.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Andorra",
+"Mauricio",
+"Bolivia",
+"China"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/bo.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Ucrania",
+"Finlandia",
+"Libia",
+"Chile"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/ua.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Tanzania",
+"Costa Rica",
+"República Checa",
+"Georgia"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/cr.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"San Marino",
+"Namibia",
+"San Cristóbal y Nieves",
+"Filipinas"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/kn.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Sudán del Sur",
+"Bahamas",
+"Nauru",
+"Papúa Nueva Guinea"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/ss.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Granada",
+"Costa de Marfil",
+"Mozambique",
+"Guinea-Bisáu"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/mz.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Polonia",
+"Mauricio",
+"Kirguistán",
+"Jamaica"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/pl.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Papúa Nueva Guinea",
+"Zambia",
+"Panamá",
+"Kirguistán"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/zm.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Tanzania",
+"Bulgaria",
+"Birmania",
+"Luxemburgo"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/bg.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Turkmenistán",
+"Nepal",
+"Singapur",
+"Togo"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/tg.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Ghana",
+"Liechtenstein",
+"Nueva Zelanda",
+"Sierra Leona"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/li.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Tonga",
+"Jamaica",
+"Birmania",
+"Noruega"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/to.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Tuvalu",
+"Bélgica",
+"Camboya",
+"Burkina Faso"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/tv.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"China",
+"Luxemburgo",
+"Panamá",
+"Madagascar"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/cn.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Mongolia",
+"Islas Marshall",
+"Nicaragua",
+"Italia"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/mh.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"México",
+"Suecia",
+"San Marino",
+"Barbados"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/bb.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Seychelles",
+"Austria",
+"Botsuana",
+"Ciudad del Vaticano"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/bw.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Níger",
+"Indonesia",
+"Afganistán",
+"Cabo Verde"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/af.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Honduras",
+"Paraguay",
+"Guinea Ecuatorial",
+"Guatemala"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/hn.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Indonesia",
+"Perú",
+"Costa de Marfil",
+"Hungría"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/id.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Estonia",
+"Países Bajos",
+"Camboya",
+"Jamaica"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/ee.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Alemania",
+"Inglaterra",
+"Lituania",
+"Papúa Nueva Guinea"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/lt.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Finlandia",
+"Yibuti",
+"Malta",
+"Vanuatu"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/vu.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Dominica",
+"Sierra Leona",
+"Etiopía",
+"Albania"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/sl.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Ecuador",
+"Nueva Zelanda",
+"Esuatini",
+"Corea del Norte"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/nz.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Tuvalu",
+"Siria",
+"Eritrea",
+"Armenia"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/sy.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Togo",
+"Islas Salomón",
+"Japón",
+"Mauritania"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/sb.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Inglaterra",
+"Burundi",
+"Rusia",
+"San Marino"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/sm.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Mauritania",
+"Japón",
+"Surinam",
+"Islandia"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/mr.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Haití",
+"Irán",
+"Togo",
+"Cabo Verde"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/cv.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Letonia",
+"Gambia",
+"Alemania",
+"República Centroafricana"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/lv.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Tonga",
+"Eritrea",
+"Kirguistán",
+"Níger"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/er.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Andorra",
+"Bulgaria",
+"Kiribati",
+"Burundi"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/bi.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Albania",
+"Colombia",
+"India",
+"Brasil"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/br.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Nicaragua",
+"Birmania",
+"Brasil",
+"Kenia"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/mm.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Letonia",
+"Mongolia",
+"Alemania",
+"Paraguay"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/py.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Argelia",
+"Sudán",
+"Chile",
+"Tuvalu"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/dz.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Kenia",
+"Perú",
+"Chile",
+"Singapur"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/ke.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Cuba",
+"Taiwán",
+"Uzbekistán",
+"Japón"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/cu.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Noruega",
+"Cuba",
+"Nicaragua",
+"Comoras"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/no.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"India",
+"Malaui",
+"Santo Tomé y Príncipe",
+"Montenegro"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/mw.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Luxemburgo",
+"Moldavia",
+"Colombia",
+"Guinea"
+],
+"a": 2,
+"i": "https://flagcdn.com/w320/co.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Georgia",
+"Mónaco",
+"Nepal",
+"Uzbekistán"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/mc.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Irán",
+"Sudán",
+"Bangladés",
+"Lesoto"
+],
+"a": 3,
+"i": "https://flagcdn.com/w320/ls.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Kazajistán",
+"Serbia",
+"Eritrea",
+"República Centroafricana"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/rs.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"Namibia",
+"Camboya",
+"Corea del Norte",
+"Mauritania"
+],
+"a": 0,
+"i": "https://flagcdn.com/w320/na.png"
+},
+{
+"q": "¿De qué país es esta bandera?",
+"o": [
+"República Centroafricana",
+"Corea del Sur",
+"Colombia",
+"Jamaica"
+],
+"a": 1,
+"i": "https://flagcdn.com/w320/kr.png"
+}
+]

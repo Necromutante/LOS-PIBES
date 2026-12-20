@@ -1,0 +1,2002 @@
+[
+{
+"q": "¿Cuál es el animal terrestre más rápido?",
+"o": [
+"Caballo",
+"Antílope",
+"León",
+"Guepardo"
+],
+"a": 3
+},
+{
+"q": "¿Cuál es el animal más grande del planeta?",
+"o": [
+"Tiburón ballena",
+"Ballena azul",
+"Elefante africano",
+"Cachalote"
+],
+"a": 1
+},
+{
+"q": "¿Cuál es el animal terrestre más grande?",
+"o": [
+"Elefante africano",
+"Hipopótamo",
+"Rinoceronte blanco",
+"Jirafa"
+],
+"a": 0
+},
+{
+"q": "¿Cuál es el animal más alto del mundo?",
+"o": [
+"Camello",
+"Elefante",
+"Jirafa",
+"Avestruz"
+],
+"a": 2
+},
+{
+"q": "¿Cuál es el ave más grande del mundo?",
+"o": [
+"Ñandú",
+"Cóndor andino",
+"Emú",
+"Avestruz"
+],
+"a": 3
+},
+{
+"q": "¿Cuál es el ave más pequeña del mundo?",
+"o": [
+"Gorrión",
+"Canario",
+"Colibrí zunzuncito",
+"Chingolo"
+],
+"a": 2
+},
+{
+"q": "¿Cuántas patas tiene una araña?",
+"o": [
+"12",
+"6",
+"10",
+"8"
+],
+"a": 3
+},
+{
+"q": "¿Cuántas patas tiene un insecto?",
+"o": [
+"10",
+"6",
+"8",
+"4"
+],
+"a": 1
+},
+{
+"q": "¿Cuántos brazos tiene un pulpo?",
+"o": [
+"10",
+"8",
+"6",
+"12"
+],
+"a": 1
+},
+{
+"q": "¿Cuántos corazones tiene un pulpo?",
+"o": [
+"3",
+"4",
+"1",
+"2"
+],
+"a": 0
+},
+{
+"q": "¿De qué color es la sangre del pulpo?",
+"o": [
+"Verde",
+"Transparente",
+"Roja",
+"Azul"
+],
+"a": 3
+},
+{
+"q": "¿Qué animal es el único mamífero capaz de volar?",
+"o": [
+"Petauro",
+"Ardilla voladora",
+"Colugo",
+"Murciélago"
+],
+"a": 3
+},
+{
+"q": "¿Qué come principalmente el panda gigante?",
+"o": [
+"Pescado",
+"Frutas",
+"Bambú",
+"Eucalipto"
+],
+"a": 2
+},
+{
+"q": "¿Qué come principalmente el koala?",
+"o": [
+"Hojas de eucalipto",
+"Bambú",
+"Insectos",
+"Frutas"
+],
+"a": 0
+},
+{
+"q": "¿De qué país es originario el koala?",
+"o": [
+"Australia",
+"Indonesia",
+"Sudáfrica",
+"Nueva Zelanda"
+],
+"a": 0
+},
+{
+"q": "¿De qué país es originario el canguro?",
+"o": [
+"India",
+"Sudáfrica",
+"Argentina",
+"Australia"
+],
+"a": 3
+},
+{
+"q": "¿Cómo se llama la bolsa donde la canguro lleva a su cría?",
+"o": [
+"Bolsa amniótica",
+"Marsupio",
+"Saco vitelino",
+"Buche"
+],
+"a": 1
+},
+{
+"q": "¿Cómo se llama la cría del canguro?",
+"o": [
+"Ternero",
+"Potrillo",
+"Cachorro",
+"Joey"
+],
+"a": 3
+},
+{
+"q": "¿Cómo se llama la cría del caballo?",
+"o": [
+"Ternero",
+"Potrillo",
+"Cordero",
+"Cabrito"
+],
+"a": 1
+},
+{
+"q": "¿Cómo se llama la cría de la vaca?",
+"o": [
+"Lechón",
+"Ternero",
+"Potrillo",
+"Cordero"
+],
+"a": 1
+},
+{
+"q": "¿Cómo se llama la cría de la oveja?",
+"o": [
+"Ternero",
+"Lechón",
+"Cordero",
+"Cabrito"
+],
+"a": 2
+},
+{
+"q": "¿Cómo se llama la cría del cerdo?",
+"o": [
+"Lechón",
+"Ternero",
+"Cordero",
+"Cabrito"
+],
+"a": 0
+},
+{
+"q": "¿Cómo se llama la cría de la cabra?",
+"o": [
+"Cabrito",
+"Lechón",
+"Cordero",
+"Potrillo"
+],
+"a": 0
+},
+{
+"q": "¿Cómo se llama la cría del león?",
+"o": [
+"Potrillo",
+"Cachorro",
+"Pichón",
+"Ternero"
+],
+"a": 1
+},
+{
+"q": "¿Cómo se llama la cría de la rana?",
+"o": [
+"Renacuajo",
+"Pichón",
+"Larva",
+"Alevín"
+],
+"a": 0
+},
+{
+"q": "¿Cómo se llama la cría de los peces?",
+"o": [
+"Renacuajo",
+"Larva",
+"Pollito",
+"Alevín"
+],
+"a": 3
+},
+{
+"q": "¿Cómo se llama el macho de la oveja?",
+"o": [
+"Toro",
+"Chivo",
+"Verraco",
+"Carnero"
+],
+"a": 3
+},
+{
+"q": "¿Cómo se llama la hembra del caballo?",
+"o": [
+"Yegua",
+"Burra",
+"Potra",
+"Mula"
+],
+"a": 0
+},
+{
+"q": "¿Qué animal es el cruce de un burro y una yegua?",
+"o": [
+"Poni",
+"Mula",
+"Cebra",
+"Asno"
+],
+"a": 1
+},
+{
+"q": "¿Cómo se llama el sonido que hace el león?",
+"o": [
+"Balido",
+"Relincho",
+"Rugido",
+"Bramido"
+],
+"a": 2
+},
+{
+"q": "¿Cómo se llama el sonido que hace el caballo?",
+"o": [
+"Mugido",
+"Relincho",
+"Balido",
+"Rebuzno"
+],
+"a": 1
+},
+{
+"q": "¿Cómo se llama el sonido que hace el burro?",
+"o": [
+"Mugido",
+"Relincho",
+"Rebuzno",
+"Gruñido"
+],
+"a": 2
+},
+{
+"q": "¿Cómo se llama el sonido que hace la oveja?",
+"o": [
+"Mugido",
+"Balido",
+"Cacareo",
+"Graznido"
+],
+"a": 1
+},
+{
+"q": "¿Cómo se llama el sonido que hace la vaca?",
+"o": [
+"Bramido",
+"Balido",
+"Rebuzno",
+"Mugido"
+],
+"a": 3
+},
+{
+"q": "¿Cómo se llama el sonido que hace la serpiente?",
+"o": [
+"Zumbido",
+"Siseo",
+"Croar",
+"Graznido"
+],
+"a": 1
+},
+{
+"q": "¿Cómo se llama el sonido que hace la rana?",
+"o": [
+"Croar",
+"Ulular",
+"Siseo",
+"Cacarear"
+],
+"a": 0
+},
+{
+"q": "¿Cómo se llama el sonido que hace el búho?",
+"o": [
+"Croar",
+"Piar",
+"Graznar",
+"Ulular"
+],
+"a": 3
+},
+{
+"q": "¿Cuál es el ave nacional de Argentina, que también es muy común en Uruguay?",
+"o": [
+"Teru teru",
+"Cardenal",
+"Hornero",
+"Benteveo"
+],
+"a": 2
+},
+{
+"q": "¿Con qué construye su nido el hornero?",
+"o": [
+"Plumas",
+"Piedras",
+"Ramas",
+"Barro"
+],
+"a": 3
+},
+{
+"q": "¿Qué ave uruguaya grita y defiende su nido en el suelo?",
+"o": [
+"Teru teru",
+"Gorrión",
+"Hornero",
+"Cotorra"
+],
+"a": 0
+},
+{
+"q": "¿Cuál es el ave más grande de América del Sur que no vuela?",
+"o": [
+"Emú",
+"Ñandú",
+"Avestruz",
+"Cóndor"
+],
+"a": 1
+},
+{
+"q": "¿Qué hace el macho del ñandú con los huevos?",
+"o": [
+"Se los come",
+"Los entierra",
+"Los empolla y cuida a las crías",
+"Los abandona"
+],
+"a": 2
+},
+{
+"q": "¿Cuál es el roedor más grande del mundo?",
+"o": [
+"Carpincho",
+"Castor",
+"Puercoespín",
+"Nutria"
+],
+"a": 0
+},
+{
+"q": "¿En qué ambiente vive el carpincho?",
+"o": [
+"En la montaña nevada",
+"En el desierto",
+"En el mar abierto",
+"Cerca de ríos y bañados"
+],
+"a": 3
+},
+{
+"q": "¿Qué mamífero marino descansa en la Isla de Lobos, en Maldonado?",
+"o": [
+"Orca",
+"Lobo marino",
+"Ballena franca",
+"Delfín nariz de botella"
+],
+"a": 1
+},
+{
+"q": "¿Qué ballena se avista en las costas de Rocha en invierno y primavera?",
+"o": [
+"Ballena azul",
+"Cachalote",
+"Ballena jorobada",
+"Ballena franca austral"
+],
+"a": 3
+},
+{
+"q": "¿Qué tortuga marina llega a las costas uruguayas y es la más grande del mundo?",
+"o": [
+"Tortuga boba",
+"Tortuga laúd",
+"Tortuga carey",
+"Tortuga verde"
+],
+"a": 1
+},
+{
+"q": "¿Qué serpiente venenosa de Uruguay tiene un dibujo con forma de cruz en la cabeza?",
+"o": [
+"Coral",
+"Culebra verde",
+"Yarará",
+"Cascabel"
+],
+"a": 2
+},
+{
+"q": "¿Qué animal uruguayo tiene caparazón y cava cuevas en el campo?",
+"o": [
+"Carpincho",
+"Zorrillo",
+"Comadreja",
+"Mulita"
+],
+"a": 3
+},
+{
+"q": "¿Qué animal es famoso por lanzar un líquido muy oloroso para defenderse?",
+"o": [
+"Hurón",
+"Mulita",
+"Comadreja",
+"Zorrillo"
+],
+"a": 3
+},
+{
+"q": "¿Qué marsupial vive en Uruguay?",
+"o": [
+"Comadreja overa",
+"Wombat",
+"Koala",
+"Canguro"
+],
+"a": 0
+},
+{
+"q": "¿Qué ciervo autóctono de Uruguay es monumento natural?",
+"o": [
+"Ciervo axis",
+"Venado de campo",
+"Ciervo rojo",
+"Reno"
+],
+"a": 1
+},
+{
+"q": "¿Cuántas jorobas tiene un dromedario?",
+"o": [
+"3",
+"2",
+"0",
+"1"
+],
+"a": 3
+},
+{
+"q": "¿Cuántas jorobas tiene un camello bactriano?",
+"o": [
+"2",
+"3",
+"0",
+"1"
+],
+"a": 0
+},
+{
+"q": "¿Qué guardan los camellos en la joroba?",
+"o": [
+"Sangre",
+"Grasa",
+"Aire",
+"Agua"
+],
+"a": 1
+},
+{
+"q": "¿Qué animal tiene la lengua más larga en relación con su cuerpo?",
+"o": [
+"Rana",
+"Jirafa",
+"Oso hormiguero",
+"Camaleón"
+],
+"a": 3
+},
+{
+"q": "¿Qué animal puede cambiar de color para camuflarse?",
+"o": [
+"Camaleón",
+"Gecko",
+"Iguana",
+"Tortuga"
+],
+"a": 0
+},
+{
+"q": "¿Qué animal duerme colgado cabeza abajo?",
+"o": [
+"Mono",
+"Murciélago",
+"Lechuza",
+"Perezoso"
+],
+"a": 1
+},
+{
+"q": "¿Qué animal es famoso por moverse muy lento y vivir en los árboles?",
+"o": [
+"Tortuga",
+"Caracol",
+"Perezoso",
+"Koala"
+],
+"a": 2
+},
+{
+"q": "¿Qué animal produce la seda?",
+"o": [
+"Araña tejedora",
+"Abeja",
+"Gusano de seda",
+"Polilla común"
+],
+"a": 2
+},
+{
+"q": "¿Qué producen las abejas?",
+"o": [
+"Miel",
+"Leche",
+"Cera de carnauba",
+"Seda"
+],
+"a": 0
+},
+{
+"q": "¿Cómo se llama la abeja que pone los huevos en la colmena?",
+"o": [
+"Zángano",
+"Princesa",
+"Obrera",
+"Reina"
+],
+"a": 3
+},
+{
+"q": "¿Cómo se llama el macho de la abeja?",
+"o": [
+"Rey",
+"Zángano",
+"Obrero",
+"Abejorro"
+],
+"a": 1
+},
+{
+"q": "¿Qué insecto se transforma de oruga en mariposa?",
+"o": [
+"Libélula",
+"Escarabajo",
+"Mariposa",
+"Mosca"
+],
+"a": 2
+},
+{
+"q": "¿Cómo se llama la etapa en la que la oruga se encierra para transformarse?",
+"o": [
+"Crisálida",
+"Ninfa",
+"Larva",
+"Huevo"
+],
+"a": 0
+},
+{
+"q": "¿Qué insecto produce luz en su abdomen?",
+"o": [
+"Cigarra",
+"Mariquita",
+"Luciérnaga",
+"Grillo"
+],
+"a": 2
+},
+{
+"q": "¿Qué insecto canta en verano frotando sus alas o con un órgano especial?",
+"o": [
+"Mosca",
+"Hormiga",
+"Mariposa",
+"Cigarra"
+],
+"a": 3
+},
+{
+"q": "¿Qué insecto pequeño, rojo con puntos negros, come pulgones?",
+"o": [
+"Escarabajo pelotero",
+"Mariquita (vaquita de San Antonio)",
+"Chinche",
+"Luciérnaga"
+],
+"a": 1
+},
+{
+"q": "¿Qué animal transmite el dengue?",
+"o": [
+"Garrapata",
+"Mosquito Aedes aegypti",
+"Pulga",
+"Mosca común"
+],
+"a": 1
+},
+{
+"q": "¿Qué animal transmite la enfermedad de Chagas?",
+"o": [
+"Pulga",
+"Vinchuca",
+"Mosquito",
+"Garrapata"
+],
+"a": 1
+},
+{
+"q": "¿Qué tipo de animal es la ballena?",
+"o": [
+"Pez",
+"Mamífero",
+"Reptil",
+"Anfibio"
+],
+"a": 1
+},
+{
+"q": "¿Qué tipo de animal es el delfín?",
+"o": [
+"Mamífero",
+"Anfibio",
+"Reptil",
+"Pez"
+],
+"a": 0
+},
+{
+"q": "¿Qué tipo de animal es la rana?",
+"o": [
+"Reptil",
+"Pez",
+"Mamífero",
+"Anfibio"
+],
+"a": 3
+},
+{
+"q": "¿Qué tipo de animal es el cocodrilo?",
+"o": [
+"Anfibio",
+"Mamífero",
+"Reptil",
+"Pez"
+],
+"a": 2
+},
+{
+"q": "¿Qué tipo de animal es el tiburón?",
+"o": [
+"Mamífero",
+"Anfibio",
+"Reptil",
+"Pez"
+],
+"a": 3
+},
+{
+"q": "¿Qué tipo de animal es el pingüino?",
+"o": [
+"Mamífero",
+"Pez",
+"Ave",
+"Reptil"
+],
+"a": 2
+},
+{
+"q": "¿Qué tipo de animal es el murciélago?",
+"o": [
+"Mamífero",
+"Reptil",
+"Insecto",
+"Ave"
+],
+"a": 0
+},
+{
+"q": "¿Qué tipo de animal es la salamandra?",
+"o": [
+"Reptil",
+"Anfibio",
+"Pez",
+"Insecto"
+],
+"a": 1
+},
+{
+"q": "¿Qué tipo de animal es la araña?",
+"o": [
+"Crustáceo",
+"Insecto",
+"Molusco",
+"Arácnido"
+],
+"a": 3
+},
+{
+"q": "¿Qué tipo de animal es el cangrejo?",
+"o": [
+"Molusco",
+"Insecto",
+"Crustáceo",
+"Arácnido"
+],
+"a": 2
+},
+{
+"q": "¿Qué tipo de animal es el caracol?",
+"o": [
+"Gusano",
+"Crustáceo",
+"Insecto",
+"Molusco"
+],
+"a": 3
+},
+{
+"q": "¿Qué tipo de animal es el pulpo?",
+"o": [
+"Molusco",
+"Medusa",
+"Pez",
+"Crustáceo"
+],
+"a": 0
+},
+{
+"q": "¿Qué mamífero pone huevos?",
+"o": [
+"Canguro",
+"Murciélago",
+"Ornitorrinco",
+"Delfín"
+],
+"a": 2
+},
+{
+"q": "¿Qué animal tiene pico de pato, cola de castor y pone huevos?",
+"o": [
+"Nutria",
+"Castor",
+"Equidna",
+"Ornitorrinco"
+],
+"a": 3
+},
+{
+"q": "¿Por dónde respiran los peces?",
+"o": [
+"Por la boca y nariz",
+"Por las branquias",
+"Por los pulmones",
+"Por la piel solamente"
+],
+"a": 1
+},
+{
+"q": "¿Por dónde respira la ballena?",
+"o": [
+"Por el espiráculo en la cabeza",
+"Por la boca",
+"Por la piel",
+"Por branquias"
+],
+"a": 0
+},
+{
+"q": "¿Qué animal es conocido como «el rey de la selva»?",
+"o": [
+"Elefante",
+"León",
+"Tigre",
+"Gorila"
+],
+"a": 1
+},
+{
+"q": "¿En qué continente viven los leones salvajes, casi todos?",
+"o": [
+"Oceanía",
+"Asia",
+"América",
+"África"
+],
+"a": 3
+},
+{
+"q": "¿En qué continente viven los tigres salvajes?",
+"o": [
+"Asia",
+"América",
+"Europa",
+"África"
+],
+"a": 0
+},
+{
+"q": "¿Cuál es el felino más grande del mundo?",
+"o": [
+"Tigre",
+"Jaguar",
+"Leopardo",
+"León"
+],
+"a": 0
+},
+{
+"q": "¿Cuál es el felino más grande de América?",
+"o": [
+"Ocelote",
+"Puma",
+"Jaguar",
+"Gato montés"
+],
+"a": 2
+},
+{
+"q": "¿Qué animal tiene rayas blancas y negras y vive en África?",
+"o": [
+"Cebra",
+"Tigre",
+"Tapir",
+"Okapi"
+],
+"a": 0
+},
+{
+"q": "¿Cómo se llama el grupo de lobos?",
+"o": [
+"Enjambre",
+"Bandada",
+"Banco",
+"Manada"
+],
+"a": 3
+},
+{
+"q": "¿Cómo se llama el grupo de peces?",
+"o": [
+"Manada",
+"Bandada",
+"Banco (o cardumen)",
+"Jauría"
+],
+"a": 2
+},
+{
+"q": "¿Cómo se llama el grupo de abejas?",
+"o": [
+"Rebaño",
+"Piara",
+"Enjambre",
+"Bandada"
+],
+"a": 2
+},
+{
+"q": "¿Cómo se llama el grupo de aves que vuelan juntas?",
+"o": [
+"Bandada",
+"Enjambre",
+"Manada",
+"Cardumen"
+],
+"a": 0
+},
+{
+"q": "¿Cómo se llama el grupo de ovejas?",
+"o": [
+"Bandada",
+"Rebaño",
+"Enjambre",
+"Piara"
+],
+"a": 1
+},
+{
+"q": "¿Cómo se llama el grupo de cerdos?",
+"o": [
+"Piara",
+"Rebaño",
+"Manada",
+"Jauría"
+],
+"a": 0
+},
+{
+"q": "¿Cómo se llama el grupo de perros de caza?",
+"o": [
+"Cardumen",
+"Jauría",
+"Piara",
+"Bandada"
+],
+"a": 1
+},
+{
+"q": "¿Qué animal es el mejor amigo del hombre según el dicho?",
+"o": [
+"Gato",
+"Caballo",
+"Loro",
+"Perro"
+],
+"a": 3
+},
+{
+"q": "¿Cuál es el ave que repite palabras humanas?",
+"o": [
+"Gorrión",
+"Gaviota",
+"Paloma",
+"Loro"
+],
+"a": 3
+},
+{
+"q": "¿Qué ave es símbolo de la paz?",
+"o": [
+"Paloma blanca",
+"Golondrina",
+"Cigüeña",
+"Águila"
+],
+"a": 0
+},
+{
+"q": "¿Qué ave caza de noche y puede girar mucho la cabeza?",
+"o": [
+"Águila",
+"Halcón",
+"Búho",
+"Gaviota"
+],
+"a": 2
+},
+{
+"q": "¿Cuál es el ave más rápida en picada?",
+"o": [
+"Colibrí",
+"Golondrina",
+"Halcón peregrino",
+"Águila real"
+],
+"a": 2
+},
+{
+"q": "¿Qué ave vuela hacia atrás?",
+"o": [
+"Paloma",
+"Colibrí",
+"Gorrión",
+"Golondrina"
+],
+"a": 1
+},
+{
+"q": "¿Qué ave grande de los Andes es una de las voladoras más grandes del mundo?",
+"o": [
+"Cóndor andino",
+"Albatros",
+"Águila harpía",
+"Buitre negro"
+],
+"a": 0
+},
+{
+"q": "¿Qué ave tiene la mayor envergadura de alas del mundo?",
+"o": [
+"Cóndor andino",
+"Albatros viajero",
+"Águila real",
+"Pelícano"
+],
+"a": 1
+},
+{
+"q": "¿Qué ave rosada se para en una pata y filtra su comida?",
+"o": [
+"Cigüeña",
+"Flamenco",
+"Ibis",
+"Garza"
+],
+"a": 1
+},
+{
+"q": "¿Por qué los flamencos son rosados?",
+"o": [
+"Por su sangre",
+"Por lo que comen",
+"Por la edad",
+"Por el sol"
+],
+"a": 1
+},
+{
+"q": "¿Dónde viven la mayoría de los pingüinos?",
+"o": [
+"En el Ártico",
+"En Europa",
+"En el Polo Norte",
+"En el hemisferio sur"
+],
+"a": 3
+},
+{
+"q": "¿Cuál es el pingüino más grande?",
+"o": [
+"Pingüino de Magallanes",
+"Pingüino emperador",
+"Pingüino de Humboldt",
+"Pingüino rey"
+],
+"a": 1
+},
+{
+"q": "¿Qué pingüino suele aparecer en las playas uruguayas en invierno?",
+"o": [
+"Pingüino rey",
+"Pingüino de Adelia",
+"Pingüino emperador",
+"Pingüino de Magallanes"
+],
+"a": 3
+},
+{
+"q": "¿Qué oso vive en el Ártico?",
+"o": [
+"Oso panda",
+"Oso de anteojos",
+"Oso polar",
+"Oso pardo"
+],
+"a": 2
+},
+{
+"q": "¿De qué color es la piel del oso polar debajo del pelo?",
+"o": [
+"Negra",
+"Blanca",
+"Rosada",
+"Gris"
+],
+"a": 0
+},
+{
+"q": "¿Qué oso vive en Sudamérica?",
+"o": [
+"Oso negro americano",
+"Oso pardo",
+"Oso de anteojos",
+"Oso polar"
+],
+"a": 2
+},
+{
+"q": "¿Qué hacen muchos osos durante el invierno?",
+"o": [
+"Cambian de pelo a blanco",
+"Hibernan",
+"Migran al sur",
+"Viven en el agua"
+],
+"a": 1
+},
+{
+"q": "¿Qué animal es conocido por construir diques en los ríos?",
+"o": [
+"Rata almizclera",
+"Carpincho",
+"Nutria",
+"Castor"
+],
+"a": 3
+},
+{
+"q": "¿Qué animal tiene el cuello más largo?",
+"o": [
+"Jirafa",
+"Avestruz",
+"Cisne",
+"Flamenco"
+],
+"a": 0
+},
+{
+"q": "¿Cuántas vértebras tiene el cuello de una jirafa?",
+"o": [
+"7",
+"30",
+"14",
+"20"
+],
+"a": 0
+},
+{
+"q": "¿Qué animal tiene la mordida más fuerte?",
+"o": [
+"Tiburón blanco",
+"Cocodrilo de agua salada",
+"Hiena",
+"León"
+],
+"a": 1
+},
+{
+"q": "¿Qué animal vive más años?",
+"o": [
+"Perro",
+"Loro",
+"Tortuga gigante",
+"Elefante"
+],
+"a": 2
+},
+{
+"q": "¿De qué islas es famosa la tortuga gigante que estudió Darwin?",
+"o": [
+"Malvinas",
+"Galápagos",
+"Hawái",
+"Canarias"
+],
+"a": 1
+},
+{
+"q": "¿Qué científico propuso la teoría de la evolución por selección natural?",
+"o": [
+"Gregor Mendel",
+"Isaac Newton",
+"Charles Darwin",
+"Louis Pasteur"
+],
+"a": 2
+},
+{
+"q": "¿Cuál de estos animales está extinguido?",
+"o": [
+"Ornitorrinco",
+"Ajolote",
+"Dodo",
+"Okapi"
+],
+"a": 2
+},
+{
+"q": "¿En qué isla vivía el dodo?",
+"o": [
+"Tasmania",
+"Madagascar",
+"Galápagos",
+"Mauricio"
+],
+"a": 3
+},
+{
+"q": "¿Qué animal prehistórico se parecía a un elefante peludo?",
+"o": [
+"Dinosaurio",
+"Megaterio",
+"Gliptodonte",
+"Mamut"
+],
+"a": 3
+},
+{
+"q": "¿Qué animal prehistórico gigante parecido a una mulita vivió en Uruguay?",
+"o": [
+"Tiranosaurio",
+"Mamut",
+"Gliptodonte",
+"Diplodocus"
+],
+"a": 2
+},
+{
+"q": "¿Cuál era el carnívoro más famoso del período Cretácico?",
+"o": [
+"Estegosaurio",
+"Triceratops",
+"Tiranosaurio rex",
+"Diplodocus"
+],
+"a": 2
+},
+{
+"q": "¿Qué dinosaurio tenía tres cuernos en la cabeza?",
+"o": [
+"Braquiosaurio",
+"Velocirraptor",
+"Triceratops",
+"Estegosaurio"
+],
+"a": 2
+},
+{
+"q": "¿Cuál es el pez más grande del mundo?",
+"o": [
+"Manta raya",
+"Tiburón ballena",
+"Pez luna",
+"Tiburón blanco"
+],
+"a": 1
+},
+{
+"q": "¿Qué come principalmente el tiburón ballena?",
+"o": [
+"Atunes",
+"Delfines",
+"Focas",
+"Plancton"
+],
+"a": 3
+},
+{
+"q": "¿Qué animal marino tiene tentáculos que pican y casi todo su cuerpo es agua?",
+"o": [
+"Medusa",
+"Pulpo",
+"Calamar",
+"Estrella de mar"
+],
+"a": 0
+},
+{
+"q": "¿Qué animal puede regenerar un brazo perdido?",
+"o": [
+"Medusa",
+"Cangrejo ermitaño",
+"Caballito de mar",
+"Estrella de mar"
+],
+"a": 3
+},
+{
+"q": "¿En qué especie es el macho el que lleva y da a luz a las crías?",
+"o": [
+"Pulpo",
+"Tiburón",
+"Caballito de mar",
+"Pingüino"
+],
+"a": 2
+},
+{
+"q": "¿Qué animal usa una concha ajena como casa?",
+"o": [
+"Caracol",
+"Almeja",
+"Cangrejo ermitaño",
+"Langosta"
+],
+"a": 2
+},
+{
+"q": "¿Qué pez tiene «nariz» en forma de espada?",
+"o": [
+"Pez martillo",
+"Pez espada",
+"Pez aguja",
+"Pez sierra"
+],
+"a": 1
+},
+{
+"q": "¿Qué pez se infla como una pelota cuando se siente amenazado?",
+"o": [
+"Pez luna",
+"Pez loro",
+"Pez globo",
+"Pez payaso"
+],
+"a": 2
+},
+{
+"q": "¿Qué pez vive entre los tentáculos de las anémonas?",
+"o": [
+"Pez payaso",
+"Pez cirujano",
+"Pez globo",
+"Pez ángel"
+],
+"a": 0
+},
+{
+"q": "¿Qué tiburón tiene la cabeza en forma de martillo?",
+"o": [
+"Tiburón martillo",
+"Tiburón toro",
+"Tiburón blanco",
+"Tiburón tigre"
+],
+"a": 0
+},
+{
+"q": "¿Qué pez de río es famoso por sus dientes afilados y vive en el Amazonas?",
+"o": [
+"Dorado",
+"Tararira",
+"Surubí",
+"Piraña"
+],
+"a": 3
+},
+{
+"q": "¿Qué pez de río muy buscado por los pescadores uruguayos es de color amarillo dorado?",
+"o": [
+"Dorado",
+"Pejerrey",
+"Corvina",
+"Lisa"
+],
+"a": 0
+},
+{
+"q": "¿Qué pez es muy común en la costa de Montevideo y se pesca desde la rambla?",
+"o": [
+"Atún",
+"Bacalao",
+"Salmón",
+"Corvina"
+],
+"a": 3
+},
+{
+"q": "¿Qué ave marina es muy común en las playas uruguayas?",
+"o": [
+"Albatros",
+"Gaviota",
+"Pelícano",
+"Frailecillo"
+],
+"a": 1
+},
+{
+"q": "¿Con qué animal compartimos cerca del 98% del ADN?",
+"o": [
+"Gorila",
+"Macaco",
+"Orangután",
+"Chimpancé"
+],
+"a": 3
+},
+{
+"q": "¿Cuál es el primate más grande?",
+"o": [
+"Gorila",
+"Chimpancé",
+"Orangután",
+"Babuino"
+],
+"a": 0
+},
+{
+"q": "¿En qué islas vive el orangután?",
+"o": [
+"Borneo y Sumatra",
+"Java y Bali",
+"Madagascar",
+"Filipinas"
+],
+"a": 0
+},
+{
+"q": "¿Qué animal aparece en el logo de Ferrari?",
+"o": [
+"León",
+"Toro",
+"Caballo",
+"Jaguar"
+],
+"a": 2
+},
+{
+"q": "¿Qué animal aparece en el logo de Lamborghini?",
+"o": [
+"Toro",
+"Águila",
+"Caballo",
+"León"
+],
+"a": 0
+},
+{
+"q": "¿Qué animal es la mascota del sistema operativo Linux?",
+"o": [
+"Elefante",
+"Pájaro",
+"Zorro",
+"Pingüino"
+],
+"a": 3
+},
+{
+"q": "¿Qué animal es el símbolo de la WWF?",
+"o": [
+"Oso panda",
+"Tigre",
+"Ballena",
+"Elefante"
+],
+"a": 0
+},
+{
+"q": "¿Qué animal salió en la película «Nemo»?",
+"o": [
+"Pez espada",
+"Tiburón ballena",
+"Pez payaso",
+"Pez globo"
+],
+"a": 2
+},
+{
+"q": "¿Qué animal es Simba en «El Rey León»?",
+"o": [
+"Leopardo",
+"León",
+"Guepardo",
+"Tigre"
+],
+"a": 1
+},
+{
+"q": "¿Qué tipo de animal es Dumbo?",
+"o": [
+"Cerdo",
+"Burro",
+"Ratón",
+"Elefante"
+],
+"a": 3
+},
+{
+"q": "¿Qué animal es el que más horas duerme al día, entre estos?",
+"o": [
+"Perro",
+"Caballo",
+"Koala",
+"Elefante"
+],
+"a": 2
+},
+{
+"q": "¿Cuál de estos animales duerme muy poco, unas 2 horas por día?",
+"o": [
+"Gato",
+"Koala",
+"Murciélago",
+"Elefante"
+],
+"a": 3
+},
+{
+"q": "¿Qué animal tiene la gestación más larga, casi 22 meses?",
+"o": [
+"Jirafa",
+"Ballena azul",
+"Elefante",
+"Rinoceronte"
+],
+"a": 2
+},
+{
+"q": "¿Cuántos estómagos o cavidades tiene el estómago de una vaca?",
+"o": [
+"2",
+"6",
+"4",
+"1"
+],
+"a": 2
+},
+{
+"q": "¿Qué hacen las vacas al volver a masticar la comida?",
+"o": [
+"Hibernar",
+"Incubar",
+"Rumiar",
+"Mudar"
+],
+"a": 2
+},
+{
+"q": "¿Qué animal cambia la piel completa varias veces en su vida?",
+"o": [
+"Rana",
+"Tortuga",
+"Cocodrilo",
+"Serpiente"
+],
+"a": 3
+},
+{
+"q": "¿Cuál es la serpiente más larga del mundo?",
+"o": [
+"Cobra real",
+"Anaconda verde",
+"Pitón reticulada",
+"Boa constrictora"
+],
+"a": 2
+},
+{
+"q": "¿Cuál es la serpiente más pesada del mundo?",
+"o": [
+"Cobra real",
+"Mamba negra",
+"Anaconda verde",
+"Pitón reticulada"
+],
+"a": 2
+},
+{
+"q": "¿Qué serpiente abre una «capucha» alrededor del cuello?",
+"o": [
+"Anaconda",
+"Boa",
+"Cobra",
+"Yarará"
+],
+"a": 2
+},
+{
+"q": "¿Qué hace la boa para cazar?",
+"o": [
+"Inyecta veneno",
+"Usa electricidad",
+"Escupe ácido",
+"Aprieta a su presa"
+],
+"a": 3
+},
+{
+"q": "¿Qué pez puede dar descargas eléctricas?",
+"o": [
+"Anguila eléctrica",
+"Piraña",
+"Pez espada",
+"Pez globo"
+],
+"a": 0
+},
+{
+"q": "¿Qué animal anfibio de México puede regenerar partes del cuerpo y nunca deja su forma de larva?",
+"o": [
+"Tritón",
+"Ajolote",
+"Rana toro",
+"Salamandra"
+],
+"a": 1
+},
+{
+"q": "¿Cuál de estos mamíferos es el más pequeño?",
+"o": [
+"Hámster",
+"Ardilla",
+"Musaraña etrusca",
+"Ratón doméstico"
+],
+"a": 2
+},
+{
+"q": "¿Qué animal es conocido por reírse?",
+"o": [
+"Hiena",
+"Delfín",
+"Loro",
+"Mono"
+],
+"a": 0
+},
+{
+"q": "¿Qué animal africano es el más peligroso para los humanos entre estos?",
+"o": [
+"Jirafa",
+"Cebra",
+"Avestruz",
+"Hipopótamo"
+],
+"a": 3
+},
+{
+"q": "¿Qué usa el murciélago para orientarse en la oscuridad?",
+"o": [
+"Campo magnético",
+"El olfato",
+"Ecolocalización",
+"Visión nocturna"
+],
+"a": 2
+},
+{
+"q": "¿Qué animal usa ecolocalización bajo el agua?",
+"o": [
+"Tortuga",
+"Tiburón",
+"Delfín",
+"Pulpo"
+],
+"a": 2
+},
+{
+"q": "¿Qué animal tiene el ojo más grande del reino animal?",
+"o": [
+"Calamar gigante",
+"Ballena azul",
+"Avestruz",
+"Elefante"
+],
+"a": 0
+},
+{
+"q": "¿Qué animal tiene los ojos más grandes que su cerebro?",
+"o": [
+"Gato",
+"Avestruz",
+"Búho",
+"Caballo"
+],
+"a": 1
+},
+{
+"q": "¿Cuál de estos animales no tiene huesos?",
+"o": [
+"Medusa",
+"Rana",
+"Tiburón",
+"Serpiente"
+],
+"a": 0
+},
+{
+"q": "¿De qué está hecho el esqueleto del tiburón?",
+"o": [
+"Cartílago",
+"Hueso",
+"Calcio puro",
+"Escamas"
+],
+"a": 0
+},
+{
+"q": "¿Qué hacen las golondrinas en otoño?",
+"o": [
+"Construyen nidos nuevos",
+"Cambian de plumas a blanco",
+"Migran a zonas más cálidas",
+"Hibernan"
+],
+"a": 2
+},
+{
+"q": "¿Qué animal hace la migración más larga del mundo?",
+"o": [
+"Golondrina",
+"Charrán ártico",
+"Ballena gris",
+"Mariposa monarca"
+],
+"a": 1
+},
+{
+"q": "¿Qué mariposa migra miles de kilómetros entre Canadá y México?",
+"o": [
+"Mariposa monarca",
+"Mariposa morpho",
+"Mariposa blanca",
+"Polilla esfinge"
+],
+"a": 0
+},
+{
+"q": "¿Cuántas alas tiene una mosca?",
+"o": [
+"2",
+"6",
+"0",
+"4"
+],
+"a": 0
+},
+{
+"q": "¿Cuántas alas tiene una abeja?",
+"o": [
+"2",
+"6",
+"8",
+"4"
+],
+"a": 3
+},
+{
+"q": "¿Qué animal es el más rápido nadando?",
+"o": [
+"Pez vela",
+"Atún",
+"Delfín",
+"Tiburón blanco"
+],
+"a": 0
+},
+{
+"q": "¿Qué tipo de alimentación tiene un animal herbívoro?",
+"o": [
+"Come de todo",
+"Come insectos",
+"Come carne",
+"Come plantas"
+],
+"a": 3
+},
+{
+"q": "¿Qué tipo de alimentación tiene un animal omnívoro?",
+"o": [
+"Solo plantas",
+"Solo frutas",
+"Solo carne",
+"Come de todo"
+],
+"a": 3
+},
+{
+"q": "¿Qué animal de granja da lana?",
+"o": [
+"Gallina",
+"Vaca",
+"Cerdo",
+"Oveja"
+],
+"a": 3
+},
+{
+"q": "¿Qué animal sudamericano da una lana muy fina y vive en los Andes?",
+"o": [
+"Cabra",
+"Oveja",
+"Yak",
+"Vicuña"
+],
+"a": 3
+},
+{
+"q": "¿Qué animal fue domesticado por los incas para cargar peso?",
+"o": [
+"Buey",
+"Burro",
+"Llama",
+"Caballo"
+],
+"a": 2
+},
+{
+"q": "¿De qué está hecho el cuerno del rinoceronte?",
+"o": [
+"Hueso",
+"Marfil",
+"Cartílago",
+"Queratina, como las uñas"
+],
+"a": 3
+},
+{
+"q": "¿De qué están hechos los colmillos de elefante?",
+"o": [
+"Cartílago",
+"Marfil",
+"Queratina",
+"Madera fosilizada"
+],
+"a": 1
+},
+{
+"q": "¿Qué animal ayuda a polinizar las flores, además de las abejas?",
+"o": [
+"Rana",
+"Caracol",
+"Colibrí",
+"Lombriz"
+],
+"a": 2
+},
+{
+"q": "¿Qué animal mejora la tierra cavando túneles y comiendo restos de plantas?",
+"o": [
+"Babosa",
+"Hormiga",
+"Lombriz de tierra",
+"Topo"
+],
+"a": 2
+},
+{
+"q": "¿Qué animal es el símbolo de Australia junto con el emú en su escudo?",
+"o": [
+"Wombat",
+"Canguro",
+"Koala",
+"Dingo"
+],
+"a": 1
+},
+{
+"q": "¿Qué animal es conocido como «el barco del desierto»?",
+"o": [
+"Camello",
+"Caballo",
+"Avestruz",
+"Elefante"
+],
+"a": 0
+},
+{
+"q": "¿Qué animal tiene trompa?",
+"o": [
+"Elefante",
+"Tapir de las sabanas",
+"Hipopótamo",
+"Rinoceronte"
+],
+"a": 0
+},
+{
+"q": "¿Qué ave pone los huevos más grandes?",
+"o": [
+"Avestruz",
+"Pato",
+"Cóndor",
+"Gallina"
+],
+"a": 0
+},
+{
+"q": "¿Qué animal de granja pone los huevos que más comemos?",
+"o": [
+"Pata",
+"Codorniz",
+"Gansa",
+"Gallina"
+],
+"a": 3
+},
+{
+"q": "¿Cómo se llama el macho de la gallina?",
+"o": [
+"Capón",
+"Pollo",
+"Gallo",
+"Pavo"
+],
+"a": 2
+},
+{
+"q": "¿Cómo se llama la casa de las abejas?",
+"o": [
+"Madriguera",
+"Colmena",
+"Hormiguero",
+"Nido"
+],
+"a": 1
+},
+{
+"q": "¿Cómo se llama la casa del conejo bajo tierra?",
+"o": [
+"Colmena",
+"Pocilga",
+"Madriguera",
+"Establo"
+],
+"a": 2
+},
+{
+"q": "¿Qué animal hace telarañas?",
+"o": [
+"Hormiga",
+"Araña",
+"Escorpión",
+"Ciempiés"
+],
+"a": 1
+},
+{
+"q": "¿Qué animal tiene un aguijón en la cola y es pariente de las arañas?",
+"o": [
+"Escorpión",
+"Avispa",
+"Ciempiés",
+"Abeja"
+],
+"a": 0
+},
+{
+"q": "¿Cuál de estos animales es nocturno?",
+"o": [
+"Lechuza",
+"Gorrión",
+"Gallina",
+"Paloma"
+],
+"a": 0
+}
+]

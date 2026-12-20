@@ -1,0 +1,2212 @@
+[
+{
+"q": "¿Quién ganó el primer Mundial de la historia, en 1930?",
+"o": [
+"Uruguay",
+"Argentina",
+"Brasil",
+"Italia"
+],
+"a": 0
+},
+{
+"q": "¿En qué ciudad se jugó la final del Mundial de 1930?",
+"o": [
+"Buenos Aires",
+"Montevideo",
+"Río de Janeiro",
+"Roma"
+],
+"a": 1
+},
+{
+"q": "¿Contra quién jugó Uruguay la final del Mundial 1930?",
+"o": [
+"Brasil",
+"Yugoslavia",
+"Argentina",
+"Estados Unidos"
+],
+"a": 2
+},
+{
+"q": "¿Cómo terminó la final de 1930 entre Uruguay y Argentina?",
+"o": [
+"3-2",
+"2-1",
+"3-1",
+"4-2"
+],
+"a": 3
+},
+{
+"q": "¿Qué estadio fue sede de la final del Mundial 1930?",
+"o": [
+"Estadio Centenario",
+"Gran Parque Central",
+"Estadio Pocitos",
+"Estadio Franzini"
+],
+"a": 0
+},
+{
+"q": "¿Quién era el capitán de Uruguay campeón en 1930?",
+"o": [
+"Obdulio Varela",
+"José Nasazzi",
+"José Andrade",
+"Héctor Scarone"
+],
+"a": 1
+},
+{
+"q": "¿Quién dirigía a Uruguay en el Mundial de 1930?",
+"o": [
+"Juan López",
+"Ondino Viera",
+"Alberto Suppici",
+"Óscar Tabárez"
+],
+"a": 2
+},
+{
+"q": "¿Quién fue el goleador del Mundial de 1930, con 8 goles?",
+"o": [
+"Pedro Cea",
+"Héctor Castro",
+"Pablo Dorado",
+"Guillermo Stábile"
+],
+"a": 3
+},
+{
+"q": "¿Quién abrió el marcador para Uruguay en la final de 1930?",
+"o": [
+"Pablo Dorado",
+"Pedro Cea",
+"Héctor Castro",
+"Santos Iriarte"
+],
+"a": 0
+},
+{
+"q": "¿Cuántas selecciones participaron en el Mundial de 1930?",
+"o": [
+"16",
+"13",
+"12",
+"8"
+],
+"a": 1
+},
+{
+"q": "¿Quién hizo el primer gol de la historia de los Mundiales?",
+"o": [
+"Guillermo Stábile",
+"Bert Patenaude",
+"Lucien Laurent",
+"Pedro Cea"
+],
+"a": 2
+},
+{
+"q": "¿Qué campeón vigente no participó del Mundial de 1934?",
+"o": [
+"Italia",
+"Argentina",
+"Brasil",
+"Uruguay"
+],
+"a": 3
+},
+{
+"q": "¿Quién fue campeón del Mundial de 1934, jugado en su país?",
+"o": [
+"Italia",
+"Checoslovaquia",
+"Alemania",
+"Austria"
+],
+"a": 0
+},
+{
+"q": "¿A quién venció Italia en la final del Mundial 1934?",
+"o": [
+"Hungría",
+"Checoslovaquia",
+"España",
+"Austria"
+],
+"a": 1
+},
+{
+"q": "¿Qué entrenador ganó los Mundiales de 1934 y 1938 con Italia?",
+"o": [
+"Enzo Bearzot",
+"Marcello Lippi",
+"Vittorio Pozzo",
+"Arrigo Sacchi"
+],
+"a": 2
+},
+{
+"q": "¿Qué selección ganó el Mundial de 1938 en Francia?",
+"o": [
+"Hungría",
+"Brasil",
+"Francia",
+"Italia"
+],
+"a": 3
+},
+{
+"q": "¿A quién derrotó Italia en la final del Mundial de 1938?",
+"o": [
+"Hungría",
+"Brasil",
+"Suecia",
+"Checoslovaquia"
+],
+"a": 0
+},
+{
+"q": "¿Por qué no hubo Mundiales en 1942 y 1946?",
+"o": [
+"Por una crisis económica",
+"Por la Segunda Guerra Mundial",
+"Por un boicot sudamericano",
+"Por falta de sede"
+],
+"a": 1
+},
+{
+"q": "¿Qué país organizó el Mundial de 1950?",
+"o": [
+"Uruguay",
+"Argentina",
+"Brasil",
+"Chile"
+],
+"a": 2
+},
+{
+"q": "¿Cómo se definió el campeón del Mundial de 1950?",
+"o": [
+"Con una final única",
+"Con dos semifinales",
+"Con una final a doble partido",
+"Con un cuadrangular final"
+],
+"a": 3
+},
+{
+"q": "¿Cómo terminó el partido decisivo Uruguay-Brasil de 1950?",
+"o": [
+"Uruguay 2-1",
+"Uruguay 3-1",
+"Uruguay 1-0",
+"Uruguay 3-2"
+],
+"a": 0
+},
+{
+"q": "¿Quién marcó el gol del triunfo uruguayo en el Maracanazo?",
+"o": [
+"Juan Schiaffino",
+"Alcides Ghiggia",
+"Julio Pérez",
+"Óscar Míguez"
+],
+"a": 1
+},
+{
+"q": "¿Quién empató 1-1 para Uruguay en el Maracanazo?",
+"o": [
+"Alcides Ghiggia",
+"Obdulio Varela",
+"Juan Alberto Schiaffino",
+"Javier Ambrois"
+],
+"a": 2
+},
+{
+"q": "¿Quién abrió el marcador para Brasil en el Maracanazo?",
+"o": [
+"Zizinho",
+"Ademir",
+"Jair",
+"Friaça"
+],
+"a": 3
+},
+{
+"q": "¿Quién era el capitán de Uruguay en el Mundial de 1950?",
+"o": [
+"Obdulio Varela",
+"Schubert Gambetta",
+"Roque Máspoli",
+"José Nasazzi"
+],
+"a": 0
+},
+{
+"q": "¿Quién dirigía a Uruguay en el Maracanazo?",
+"o": [
+"Alberto Suppici",
+"Juan López Fontana",
+"Ondino Viera",
+"Óscar Tabárez"
+],
+"a": 1
+},
+{
+"q": "¿Qué resultado le alcanzaba a Brasil para ser campeón en 1950?",
+"o": [
+"Ganar por dos goles",
+"Ganar por tres goles",
+"Un empate",
+"Ganar en la prórroga"
+],
+"a": 2
+},
+{
+"q": "Ghiggia dijo que solo tres personas callaron al Maracaná: él, el Papa y...",
+"o": [
+"Pelé",
+"Elvis Presley",
+"Mick Jagger",
+"Frank Sinatra"
+],
+"a": 3
+},
+{
+"q": "¿Cuántos Mundiales ganó Uruguay?",
+"o": [
+"2",
+"3",
+"1",
+"4"
+],
+"a": 0
+},
+{
+"q": "¿En qué año ganó Uruguay su segunda Copa del Mundo?",
+"o": [
+"1934",
+"1950",
+"1954",
+"1958"
+],
+"a": 1
+},
+{
+"q": "¿En qué puesto terminó Uruguay el Mundial de 1954?",
+"o": [
+"Tercero",
+"Subcampeón",
+"Cuarto",
+"Cuartos de final"
+],
+"a": 2
+},
+{
+"q": "¿Qué selección ganó el Mundial 1954 al vencer a la gran Hungría?",
+"o": [
+"Austria",
+"Brasil",
+"Uruguay",
+"Alemania Occidental"
+],
+"a": 3
+},
+{
+"q": "¿Quién era el capitán de Alemania campeona en 1954?",
+"o": [
+"Fritz Walter",
+"Franz Beckenbauer",
+"Uwe Seeler",
+"Helmut Rahn"
+],
+"a": 0
+},
+{
+"q": "¿Qué estrella de Hungría perdió la final del Mundial 1954?",
+"o": [
+"Ladislao Kubala",
+"Ferenc Puskás",
+"Alfredo Di Stéfano",
+"Raymond Kopa"
+],
+"a": 1
+},
+{
+"q": "¿Qué país organizó el Mundial de 1958?",
+"o": [
+"Noruega",
+"Dinamarca",
+"Suecia",
+"Suiza"
+],
+"a": 2
+},
+{
+"q": "¿Qué joven de 17 años brilló con Brasil en el Mundial 1958?",
+"o": [
+"Garrincha",
+"Vavá",
+"Zagallo",
+"Pelé"
+],
+"a": 3
+},
+{
+"q": "¿Cuántos goles hizo Just Fontaine en 1958, récord en un Mundial?",
+"o": [
+"13",
+"11",
+"10",
+"15"
+],
+"a": 0
+},
+{
+"q": "¿Contra quién ganó Brasil la final de 1958?",
+"o": [
+"Francia",
+"Suecia",
+"Alemania Occidental",
+"Hungría"
+],
+"a": 1
+},
+{
+"q": "¿Qué país organizó el Mundial de 1962?",
+"o": [
+"Perú",
+"Argentina",
+"Chile",
+"México"
+],
+"a": 2
+},
+{
+"q": "¿Qué crack brilló en Brasil 1962 tras lesionarse Pelé?",
+"o": [
+"Vavá",
+"Didi",
+"Zito",
+"Garrincha"
+],
+"a": 3
+},
+{
+"q": "¿A quién venció Brasil en la final de 1962?",
+"o": [
+"Checoslovaquia",
+"Chile",
+"Yugoslavia",
+"Hungría"
+],
+"a": 0
+},
+{
+"q": "¿Cuántos Mundiales ganó Brasil?",
+"o": [
+"4",
+"5",
+"6",
+"3"
+],
+"a": 1
+},
+{
+"q": "¿Quién ganó el Mundial de 1966?",
+"o": [
+"Alemania Occidental",
+"Portugal",
+"Inglaterra",
+"Brasil"
+],
+"a": 2
+},
+{
+"q": "¿En qué estadio se jugó la final del Mundial 1966?",
+"o": [
+"Old Trafford",
+"Anfield",
+"Hampden Park",
+"Wembley"
+],
+"a": 3
+},
+{
+"q": "¿Quién hizo tres goles en la final de 1966?",
+"o": [
+"Geoff Hurst",
+"Bobby Charlton",
+"Martin Peters",
+"Roger Hunt"
+],
+"a": 0
+},
+{
+"q": "¿Quién era el capitán de Inglaterra campeona en 1966?",
+"o": [
+"Bobby Charlton",
+"Bobby Moore",
+"Nobby Stiles",
+"Gordon Banks"
+],
+"a": 1
+},
+{
+"q": "¿A quién venció Inglaterra en la final de 1966?",
+"o": [
+"Portugal",
+"Brasil",
+"Alemania Occidental",
+"Argentina"
+],
+"a": 2
+},
+{
+"q": "¿Qué crack portugués fue el goleador del Mundial 1966?",
+"o": [
+"Mário Coluna",
+"José Torres",
+"Jaime Graça",
+"Eusébio"
+],
+"a": 3
+},
+{
+"q": "¿En qué ciudad ganó Uruguay el oro olímpico de 1928?",
+"o": [
+"Ámsterdam",
+"París",
+"Amberes",
+"Berlín"
+],
+"a": 0
+},
+{
+"q": "¿Cómo se llamaba el perro que encontró la Copa Jules Rimet robada en 1966?",
+"o": [
+"Rex",
+"Pickles",
+"Laika",
+"Bobby"
+],
+"a": 1
+},
+{
+"q": "¿Qué país organizó el Mundial de 1970?",
+"o": [
+"Argentina",
+"España",
+"México",
+"Brasil"
+],
+"a": 2
+},
+{
+"q": "¿Quién capitaneó a Brasil campeón en 1970?",
+"o": [
+"Pelé",
+"Gérson",
+"Tostão",
+"Carlos Alberto Torres"
+],
+"a": 3
+},
+{
+"q": "¿A quién venció Brasil 4-1 en la final de 1970?",
+"o": [
+"Italia",
+"Alemania Occidental",
+"Uruguay",
+"Perú"
+],
+"a": 0
+},
+{
+"q": "¿En qué puesto terminó Uruguay el Mundial de México 1970?",
+"o": [
+"Tercero",
+"Cuarto",
+"Subcampeón",
+"Quinto"
+],
+"a": 1
+},
+{
+"q": "¿Quién fue el goleador del Mundial 1970 con 10 goles?",
+"o": [
+"Pelé",
+"Jairzinho",
+"Gerd Müller",
+"Teófilo Cubillas"
+],
+"a": 2
+},
+{
+"q": "¿Quién ganó el Mundial de 1974 jugando de local?",
+"o": [
+"Países Bajos",
+"Polonia",
+"Brasil",
+"Alemania Occidental"
+],
+"a": 3
+},
+{
+"q": "¿Qué selección era conocida como la Naranja Mecánica?",
+"o": [
+"Países Bajos",
+"Bélgica",
+"Dinamarca",
+"Suecia"
+],
+"a": 0
+},
+{
+"q": "¿Qué estrella holandesa perdió la final de 1974?",
+"o": [
+"Johan Neeskens",
+"Johan Cruyff",
+"Ruud Krol",
+"Rob Rensenbrink"
+],
+"a": 1
+},
+{
+"q": "¿Quién capitaneó a Alemania Occidental campeona en 1974?",
+"o": [
+"Gerd Müller",
+"Sepp Maier",
+"Franz Beckenbauer",
+"Paul Breitner"
+],
+"a": 2
+},
+{
+"q": "¿Quién marcó el gol del triunfo alemán en la final de 1974?",
+"o": [
+"Paul Breitner",
+"Uli Hoeness",
+"Berti Vogts",
+"Gerd Müller"
+],
+"a": 3
+},
+{
+"q": "¿Qué selección ganó el Mundial de 1978?",
+"o": [
+"Argentina",
+"Brasil",
+"Países Bajos",
+"Perú"
+],
+"a": 0
+},
+{
+"q": "¿A quién venció Argentina en la final de 1978?",
+"o": [
+"Brasil",
+"Países Bajos",
+"Italia",
+"Polonia"
+],
+"a": 1
+},
+{
+"q": "¿Cómo terminó la final de 1978, tras la prórroga?",
+"o": [
+"Argentina 2-1",
+"Argentina 3-0",
+"Argentina 3-1",
+"Argentina 4-2"
+],
+"a": 2
+},
+{
+"q": "¿Quién fue el goleador del Mundial 1978?",
+"o": [
+"Rob Rensenbrink",
+"Teófilo Cubillas",
+"Paolo Rossi",
+"Mario Kempes"
+],
+"a": 3
+},
+{
+"q": "¿Quién dirigía a Argentina campeona en 1978?",
+"o": [
+"César Luis Menotti",
+"Carlos Bilardo",
+"Alfio Basile",
+"Juan Carlos Lorenzo"
+],
+"a": 0
+},
+{
+"q": "¿Quién era el capitán de Argentina en 1978?",
+"o": [
+"Ubaldo Fillol",
+"Daniel Passarella",
+"Osvaldo Ardiles",
+"Mario Kempes"
+],
+"a": 1
+},
+{
+"q": "¿Qué estadio fue sede de la final de 1978?",
+"o": [
+"La Bombonera",
+"Gigante de Arroyito",
+"Monumental de River",
+"Minella de Mar del Plata"
+],
+"a": 2
+},
+{
+"q": "¿Qué selección ganó el Mundial de España 1982?",
+"o": [
+"Brasil",
+"Alemania Occidental",
+"Polonia",
+"Italia"
+],
+"a": 3
+},
+{
+"q": "¿Quién fue goleador y figura de Italia en el Mundial 1982?",
+"o": [
+"Paolo Rossi",
+"Karl-Heinz Rummenigge",
+"Zico",
+"Zbigniew Boniek"
+],
+"a": 0
+},
+{
+"q": "¿Quién era el capitán y arquero de Italia en 1982?",
+"o": [
+"Gaetano Scirea",
+"Dino Zoff",
+"Claudio Gentile",
+"Marco Tardelli"
+],
+"a": 1
+},
+{
+"q": "¿Quién festejó con un grito histórico su gol en la final de 1982?",
+"o": [
+"Paolo Rossi",
+"Alessandro Altobelli",
+"Marco Tardelli",
+"Bruno Conti"
+],
+"a": 2
+},
+{
+"q": "¿Qué país organizó el Mundial de 1986 tras renunciar Colombia?",
+"o": [
+"Estados Unidos",
+"Brasil",
+"Canadá",
+"México"
+],
+"a": 3
+},
+{
+"q": "¿Quién marcó el gol del triunfo argentino en la final de 1986?",
+"o": [
+"Jorge Burruchaga",
+"Diego Maradona",
+"Jorge Valdano",
+"José Luis Brown"
+],
+"a": 0
+},
+{
+"q": "¿Quién abrió el marcador en la final de 1986?",
+"o": [
+"Jorge Valdano",
+"José Luis Brown",
+"Jorge Burruchaga",
+"Óscar Ruggeri"
+],
+"a": 1
+},
+{
+"q": "¿Quién dirigía a Argentina campeona en 1986?",
+"o": [
+"César Menotti",
+"Alfio Basile",
+"Carlos Bilardo",
+"Marcelo Bielsa"
+],
+"a": 2
+},
+{
+"q": "¿A quién le hizo Maradona la Mano de Dios y el gol del siglo?",
+"o": [
+"Bélgica",
+"Uruguay",
+"Italia",
+"Inglaterra"
+],
+"a": 3
+},
+{
+"q": "¿Cómo terminó Argentina-Inglaterra en los cuartos de 1986?",
+"o": [
+"2-1",
+"3-2",
+"1-0",
+"2-0"
+],
+"a": 0
+},
+{
+"q": "¿Quién ganó el Mundial de Italia 1990?",
+"o": [
+"Argentina",
+"Alemania Occidental",
+"Italia",
+"Inglaterra"
+],
+"a": 1
+},
+{
+"q": "¿Quién convirtió el penal de la final de 1990?",
+"o": [
+"Lothar Matthäus",
+"Rudi Völler",
+"Andreas Brehme",
+"Jürgen Klinsmann"
+],
+"a": 2
+},
+{
+"q": "¿En qué estadio se jugó la final de 1990?",
+"o": [
+"San Siro",
+"San Paolo",
+"Delle Alpi",
+"Olímpico de Roma"
+],
+"a": 3
+},
+{
+"q": "¿Qué italiano fue goleador y Balón de Oro del Mundial 1990?",
+"o": [
+"Salvatore Schillaci",
+"Roberto Baggio",
+"Gianluca Vialli",
+"Walter Zenga"
+],
+"a": 0
+},
+{
+"q": "¿Quién dirigía a Alemania Occidental campeona en 1990?",
+"o": [
+"Helmut Schön",
+"Franz Beckenbauer",
+"Berti Vogts",
+"Jupp Derwall"
+],
+"a": 1
+},
+{
+"q": "¿Qué selección ganó el Mundial de Estados Unidos 1994?",
+"o": [
+"Italia",
+"Argentina",
+"Brasil",
+"Alemania"
+],
+"a": 2
+},
+{
+"q": "¿Cómo se resolvió la final de 1994 entre Brasil e Italia?",
+"o": [
+"Por gol de oro",
+"2-1 en 90 minutos",
+"1-0 en la prórroga",
+"Por penales tras 0-0"
+],
+"a": 3
+},
+{
+"q": "¿Quién erró el último penal de Italia en la final de 1994?",
+"o": [
+"Roberto Baggio",
+"Franco Baresi",
+"Daniele Massaro",
+"Paolo Maldini"
+],
+"a": 0
+},
+{
+"q": "¿Quién fue elegido mejor jugador del Mundial 1994?",
+"o": [
+"Hristo Stoichkov",
+"Romário",
+"Roberto Baggio",
+"Dunga"
+],
+"a": 1
+},
+{
+"q": "¿Quién capitaneó a Brasil campeón en 1994?",
+"o": [
+"Romário",
+"Taffarel",
+"Dunga",
+"Bebeto"
+],
+"a": 2
+},
+{
+"q": "¿En qué estadio se jugó la final de 1994?",
+"o": [
+"Giants Stadium",
+"Soldier Field",
+"Silverdome",
+"Rose Bowl"
+],
+"a": 3
+},
+{
+"q": "¿Qué selección ganó el Mundial de 1998?",
+"o": [
+"Francia",
+"Brasil",
+"Croacia",
+"Italia"
+],
+"a": 0
+},
+{
+"q": "¿Con qué marcador ganó Francia la final de 1998?",
+"o": [
+"2-0",
+"3-0",
+"3-1",
+"2-1"
+],
+"a": 1
+},
+{
+"q": "¿Quién marcó dos goles de cabeza en la final de 1998?",
+"o": [
+"Emmanuel Petit",
+"Thierry Henry",
+"Zinedine Zidane",
+"Youri Djorkaeff"
+],
+"a": 2
+},
+{
+"q": "¿Quién dirigía a Francia campeona en 1998?",
+"o": [
+"Roger Lemerre",
+"Raymond Domenech",
+"Didier Deschamps",
+"Aimé Jacquet"
+],
+"a": 3
+},
+{
+"q": "¿Quién fue campeón como capitán en 1998 y como DT en 2018?",
+"o": [
+"Didier Deschamps",
+"Zinedine Zidane",
+"Laurent Blanc",
+"Marcel Desailly"
+],
+"a": 0
+},
+{
+"q": "¿Qué países organizaron juntos el Mundial 2002?",
+"o": [
+"Japón y China",
+"Corea del Sur y Japón",
+"Corea del Sur y China",
+"Australia y Japón"
+],
+"a": 1
+},
+{
+"q": "¿Quién hizo los dos goles de la final de 2002?",
+"o": [
+"Rivaldo",
+"Ronaldinho",
+"Ronaldo",
+"Kleberson"
+],
+"a": 2
+},
+{
+"q": "¿En qué año Brasil se consagró pentacampeón del mundo?",
+"o": [
+"1998",
+"2006",
+"1994",
+"2002"
+],
+"a": 3
+},
+{
+"q": "¿Quién dirigía a Brasil campeón en 2002?",
+"o": [
+"Luiz Felipe Scolari",
+"Carlos Alberto Parreira",
+"Mario Zagallo",
+"Vanderlei Luxemburgo"
+],
+"a": 0
+},
+{
+"q": "¿Qué arquero ganó el Balón de Oro del Mundial 2002?",
+"o": [
+"Gianluigi Buffon",
+"Oliver Kahn",
+"Iker Casillas",
+"Edwin van der Sar"
+],
+"a": 1
+},
+{
+"q": "¿A quién venció Italia por penales en la final de 2006?",
+"o": [
+"Alemania",
+"Portugal",
+"Francia",
+"Brasil"
+],
+"a": 2
+},
+{
+"q": "¿Cuántos Mundiales ganó Italia?",
+"o": [
+"3",
+"5",
+"2",
+"4"
+],
+"a": 3
+},
+{
+"q": "¿Qué crack fue expulsado de la final de 2006 por un cabezazo a Materazzi?",
+"o": [
+"Zinedine Zidane",
+"Thierry Henry",
+"Patrick Vieira",
+"Lilian Thuram"
+],
+"a": 0
+},
+{
+"q": "¿Qué selección ganó el Mundial de Sudáfrica 2010?",
+"o": [
+"Países Bajos",
+"España",
+"Alemania",
+"Uruguay"
+],
+"a": 1
+},
+{
+"q": "¿Quién marcó el gol de la final de 2010 en el minuto 116?",
+"o": [
+"David Villa",
+"Xavi Hernández",
+"Andrés Iniesta",
+"Fernando Torres"
+],
+"a": 2
+},
+{
+"q": "¿Qué uruguayo ganó el Balón de Oro del Mundial 2010?",
+"o": [
+"Luis Suárez",
+"Edinson Cavani",
+"Diego Lugano",
+"Diego Forlán"
+],
+"a": 3
+},
+{
+"q": "¿Quién erró el penal de Ghana en la prórroga ante Uruguay en 2010?",
+"o": [
+"Asamoah Gyan",
+"Kevin-Prince Boateng",
+"John Mensah",
+"Sulley Muntari"
+],
+"a": 0
+},
+{
+"q": "¿Quién ganó el Mundial de 2014 en el Maracaná?",
+"o": [
+"Argentina",
+"Alemania",
+"Países Bajos",
+"Brasil"
+],
+"a": 1
+},
+{
+"q": "¿Quién marcó el gol de la final de 2014 en la prórroga?",
+"o": [
+"Thomas Müller",
+"Miroslav Klose",
+"Mario Götze",
+"André Schürrle"
+],
+"a": 2
+},
+{
+"q": "¿Con qué marcador venció Alemania a Brasil en la semifinal de 2014?",
+"o": [
+"5-0",
+"6-1",
+"4-0",
+"7-1"
+],
+"a": 3
+},
+{
+"q": "¿Quién ganó el Balón de Oro del Mundial 2014?",
+"o": [
+"Lionel Messi",
+"Thomas Müller",
+"Arjen Robben",
+"James Rodríguez"
+],
+"a": 0
+},
+{
+"q": "¿Quién pasó a ser el máximo goleador histórico de los Mundiales en 2026?",
+"o": [
+"Lionel Messi",
+"Ronaldo",
+"Kylian Mbappé",
+"Miroslav Klose"
+],
+"a": 2
+},
+{
+"q": "¿Qué selección ganó el Mundial de Rusia 2018?",
+"o": [
+"Croacia",
+"Bélgica",
+"Francia",
+"Inglaterra"
+],
+"a": 2
+},
+{
+"q": "¿Cómo terminó la final de Rusia 2018 entre Francia y Croacia?",
+"o": [
+"3-2",
+"2-0",
+"3-1",
+"4-2"
+],
+"a": 3
+},
+{
+"q": "¿Quién ganó el Balón de Oro del Mundial 2018?",
+"o": [
+"Luka Modrić",
+"Eden Hazard",
+"Kylian Mbappé",
+"Antoine Griezmann"
+],
+"a": 0
+},
+{
+"q": "¿Qué país fue sede del Mundial de 2022?",
+"o": [
+"Emiratos Árabes",
+"Catar",
+"Arabia Saudita",
+"Rusia"
+],
+"a": 1
+},
+{
+"q": "¿Cómo ganó Argentina la final de Catar 2022?",
+"o": [
+"3-2 en la prórroga",
+"2-1 en 90 minutos",
+"En penales, tras 3-3",
+"1-0 en 90 minutos"
+],
+"a": 2
+},
+{
+"q": "¿Qué arquero fue héroe argentino en los penales de 2022?",
+"o": [
+"Franco Armani",
+"Sergio Romero",
+"Gerónimo Rulli",
+"Emiliano Martínez"
+],
+"a": 3
+},
+{
+"q": "¿Quién fue el goleador del Mundial 2022, con 8 goles?",
+"o": [
+"Kylian Mbappé",
+"Lionel Messi",
+"Julián Álvarez",
+"Olivier Giroud"
+],
+"a": 0
+},
+{
+"q": "¿Quién dirigía a Argentina campeona del mundo en 2022?",
+"o": [
+"Gerardo Martino",
+"Lionel Scaloni",
+"Jorge Sampaoli",
+"Marcelo Bielsa"
+],
+"a": 1
+},
+{
+"q": "¿Cuántos Mundiales tiene Argentina?",
+"o": [
+"2",
+"4",
+"3",
+"5"
+],
+"a": 2
+},
+{
+"q": "¿Qué selección pasó de ronda por goles a favor sobre Uruguay en Catar 2022?",
+"o": [
+"Ghana",
+"Portugal",
+"Serbia",
+"Corea del Sur"
+],
+"a": 3
+},
+{
+"q": "¿Qué selección fue la primera en ganar un Mundial fuera de su continente?",
+"o": [
+"Brasil",
+"Uruguay",
+"Argentina",
+"Italia"
+],
+"a": 0
+},
+{
+"q": "¿Quién ganó la primera Copa Intercontinental, en 1960?",
+"o": [
+"Peñarol",
+"Real Madrid",
+"Benfica",
+"Santos"
+],
+"a": 1
+},
+{
+"q": "¿A qué club europeo venció Peñarol en la Intercontinental de 1961?",
+"o": [
+"Real Madrid",
+"Milan",
+"Benfica",
+"Inter"
+],
+"a": 2
+},
+{
+"q": "¿A qué club venció Peñarol en la Intercontinental de 1966?",
+"o": [
+"Inter",
+"Celtic",
+"Benfica",
+"Real Madrid"
+],
+"a": 3
+},
+{
+"q": "¿A qué club griego venció Nacional en la Intercontinental de 1971?",
+"o": [
+"Panathinaikos",
+"Olympiacos",
+"AEK Atenas",
+"PAOK"
+],
+"a": 0
+},
+{
+"q": "¿A qué club inglés venció Nacional en Tokio 1980?",
+"o": [
+"Liverpool",
+"Nottingham Forest",
+"Aston Villa",
+"Manchester United"
+],
+"a": 1
+},
+{
+"q": "¿Quién marcó el gol del 1-0 de Nacional en Tokio 1980?",
+"o": [
+"Hugo de León",
+"Julio César Morales",
+"Waldemar Victorino",
+"Eduardo Luzardo"
+],
+"a": 2
+},
+{
+"q": "¿Contra quién empató 2-2 Nacional y ganó por penales en 1988?",
+"o": [
+"Milan",
+"Ajax",
+"Barcelona",
+"PSV Eindhoven"
+],
+"a": 3
+},
+{
+"q": "¿A qué club inglés venció Peñarol en la Intercontinental de 1982?",
+"o": [
+"Aston Villa",
+"Liverpool",
+"Nottingham Forest",
+"Tottenham"
+],
+"a": 0
+},
+{
+"q": "¿Cuántas Copas Intercontinentales ganó Peñarol?",
+"o": [
+"2",
+"3",
+"4",
+"5"
+],
+"a": 1
+},
+{
+"q": "¿Qué uruguayo marcó el gol de River en la Intercontinental 1986?",
+"o": [
+"Enzo Francescoli",
+"Nelson Gutiérrez",
+"Antonio Alzamendi",
+"Rubén Paz"
+],
+"a": 2
+},
+{
+"q": "¿Qué club venció a Peñarol en la Intercontinental de 1987?",
+"o": [
+"Milan",
+"Juventus",
+"PSV",
+"Porto"
+],
+"a": 3
+},
+{
+"q": "¿A quién venció Flamengo 3-0 en Tokio 1981?",
+"o": [
+"Liverpool",
+"Nottingham Forest",
+"Manchester United",
+"Aston Villa"
+],
+"a": 0
+},
+{
+"q": "¿En qué ciudad se jugó el tercer partido Racing-Celtic de 1967?",
+"o": [
+"Buenos Aires",
+"Montevideo",
+"Glasgow",
+"Santiago"
+],
+"a": 1
+},
+{
+"q": "¿A qué club inglés venció Estudiantes en la Intercontinental de 1968?",
+"o": [
+"Liverpool",
+"Leeds United",
+"Manchester United",
+"Tottenham"
+],
+"a": 2
+},
+{
+"q": "¿Qué club argentino ganó la Intercontinental en 1977, 2000 y 2003?",
+"o": [
+"River Plate",
+"Independiente",
+"Racing",
+"Boca Juniors"
+],
+"a": 3
+},
+{
+"q": "¿Quién hizo los dos goles de Boca ante Real Madrid en 2000?",
+"o": [
+"Martín Palermo",
+"Juan Román Riquelme",
+"Guillermo Barros Schelotto",
+"Marcelo Delgado"
+],
+"a": 0
+},
+{
+"q": "¿Qué club ganó la última Copa Intercontinental, en 2004?",
+"o": [
+"Once Caldas",
+"Porto",
+"Boca Juniors",
+"Milan"
+],
+"a": 1
+},
+{
+"q": "¿Qué club brasileño ganó la Intercontinental de 1992 y 1993?",
+"o": [
+"Santos",
+"Grêmio",
+"São Paulo",
+"Flamengo"
+],
+"a": 2
+},
+{
+"q": "¿Qué club ganó el primer Mundial de Clubes FIFA, en Brasil 2000?",
+"o": [
+"Vasco da Gama",
+"Real Madrid",
+"Manchester United",
+"Corinthians"
+],
+"a": 3
+},
+{
+"q": "¿Qué club brasileño ganó el Mundial de Clubes 2005 en Japón?",
+"o": [
+"São Paulo",
+"Internacional",
+"Corinthians",
+"Flamengo"
+],
+"a": 0
+},
+{
+"q": "¿Qué club argentino perdió la final del Mundial de Clubes 2007 con Milan?",
+"o": [
+"River Plate",
+"Boca Juniors",
+"Estudiantes",
+"Independiente"
+],
+"a": 1
+},
+{
+"q": "¿Con qué parte del cuerpo marcó Messi el gol decisivo en la final de 2009?",
+"o": [
+"De cabeza",
+"De rodilla",
+"Con el pecho",
+"Con la mano"
+],
+"a": 2
+},
+{
+"q": "¿Quién marcó el gol del título de Corinthians en el Mundial de Clubes 2012?",
+"o": [
+"Emerson Sheik",
+"Romarinho",
+"Danilo",
+"Paolo Guerrero"
+],
+"a": 3
+},
+{
+"q": "¿A qué club venció Barcelona en la final del Mundial de Clubes 2015?",
+"o": [
+"River Plate",
+"Boca Juniors",
+"Santos",
+"Atlético Mineiro"
+],
+"a": 0
+},
+{
+"q": "¿Quién hizo tres goles en la final del Mundial de Clubes 2016?",
+"o": [
+"Karim Benzema",
+"Cristiano Ronaldo",
+"Gareth Bale",
+"Sergio Ramos"
+],
+"a": 1
+},
+{
+"q": "¿Qué club brasileño perdió la final 2019 ante Liverpool en Doha?",
+"o": [
+"Palmeiras",
+"Grêmio",
+"Flamengo",
+"Santos"
+],
+"a": 2
+},
+{
+"q": "¿Qué club tiene más títulos de Mundial de Clubes FIFA?",
+"o": [
+"Barcelona",
+"Chelsea",
+"Real Madrid",
+"Bayern Múnich"
+],
+"a": 2
+},
+{
+"q": "¿A qué club brasileño venció Manchester City en la final de 2023?",
+"o": [
+"Fluminense",
+"Flamengo",
+"Palmeiras",
+"Botafogo"
+],
+"a": 0
+},
+{
+"q": "¿Qué club argentino venció a Milan en la Intercontinental de 1994?",
+"o": [
+"Boca Juniors",
+"Vélez Sarsfield",
+"River Plate",
+"Independiente"
+],
+"a": 1
+},
+{
+"q": "¿Qué club ganó la primera Copa Libertadores, en 1960?",
+"o": [
+"Olimpia",
+"Boca Juniors",
+"Peñarol",
+"Santos"
+],
+"a": 2
+},
+{
+"q": "¿Cuántas Copas Libertadores ganó Peñarol?",
+"o": [
+"3",
+"4",
+"6",
+"5"
+],
+"a": 3
+},
+{
+"q": "¿Cuántas Copas Libertadores ganó Nacional?",
+"o": [
+"3",
+"2",
+"4",
+"5"
+],
+"a": 0
+},
+{
+"q": "¿Qué club tiene más Copas Libertadores, con siete?",
+"o": [
+"Boca Juniors",
+"Independiente",
+"Peñarol",
+"River Plate"
+],
+"a": 1
+},
+{
+"q": "¿En qué ciudad se jugó la vuelta de la final River-Boca de 2018?",
+"o": [
+"Lima",
+"Buenos Aires",
+"Madrid",
+"Montevideo"
+],
+"a": 2
+},
+{
+"q": "¿Qué club ganó la Libertadores 2019 con dos goles de Gabigol?",
+"o": [
+"River Plate",
+"Palmeiras",
+"Grêmio",
+"Flamengo"
+],
+"a": 3
+},
+{
+"q": "¿Qué club ganó la Libertadores 2023 al vencer a Boca en el Maracaná?",
+"o": [
+"Fluminense",
+"Flamengo",
+"Palmeiras",
+"Botafogo"
+],
+"a": 0
+},
+{
+"q": "¿Qué club paraguayo ganó tres Libertadores (1979, 1990 y 2002)?",
+"o": [
+"Cerro Porteño",
+"Olimpia",
+"Libertad",
+"Guaraní"
+],
+"a": 1
+},
+{
+"q": "¿Qué club fue el primer colombiano campeón de la Libertadores, en 1989?",
+"o": [
+"Once Caldas",
+"América de Cali",
+"Atlético Nacional",
+"Millonarios"
+],
+"a": 2
+},
+{
+"q": "¿Qué club ecuatoriano ganó la Libertadores 2008?",
+"o": [
+"Barcelona SC",
+"Emelec",
+"Deportivo Quito",
+"LDU Quito"
+],
+"a": 3
+},
+{
+"q": "¿Qué club ganó la Libertadores 2013 con Ronaldinho?",
+"o": [
+"Atlético Mineiro",
+"Olimpia",
+"Flamengo",
+"Corinthians"
+],
+"a": 0
+},
+{
+"q": "¿A qué club mexicano venció River en la final de la Libertadores 2015?",
+"o": [
+"Chivas",
+"Tigres",
+"América",
+"Cruz Azul"
+],
+"a": 1
+},
+{
+"q": "¿Qué club argentino ganó tres Libertadores seguidas entre 1968 y 1970?",
+"o": [
+"Racing",
+"Boca Juniors",
+"Estudiantes",
+"Independiente"
+],
+"a": 2
+},
+{
+"q": "¿A qué club colombiano venció Peñarol en la final de 1987?",
+"o": [
+"Atlético Nacional",
+"Millonarios",
+"Deportivo Cali",
+"América de Cali"
+],
+"a": 3
+},
+{
+"q": "¿Qué club fue el primer brasileño campeón de la Libertadores, en 1962?",
+"o": [
+"Santos",
+"Palmeiras",
+"Flamengo",
+"Cruzeiro"
+],
+"a": 0
+},
+{
+"q": "¿A qué club argentino venció Nacional en la final de la Libertadores 1971?",
+"o": [
+"Boca Juniors",
+"Estudiantes",
+"Independiente",
+"Racing"
+],
+"a": 1
+},
+{
+"q": "¿Qué club ganó la primera Copa de Campeones de Europa, en 1956?",
+"o": [
+"Stade de Reims",
+"Milan",
+"Real Madrid",
+"Benfica"
+],
+"a": 2
+},
+{
+"q": "¿Cuántas Champions League tiene el Real Madrid, con la última ganada en 2024?",
+"o": [
+"14",
+"15",
+"13",
+"16"
+],
+"a": 1
+},
+{
+"q": "¿Cuántas Copas de Europa seguidas ganó Real Madrid desde 1956?",
+"o": [
+"5",
+"3",
+"4",
+"6"
+],
+"a": 0
+},
+{
+"q": "¿Qué club remontó un 0-3 ante Milan en la final de Estambul 2005?",
+"o": [
+"Chelsea",
+"Liverpool",
+"Arsenal",
+"Manchester United"
+],
+"a": 1
+},
+{
+"q": "¿Quién empató en el minuto 93 la final de 2014 Real Madrid-Atlético?",
+"o": [
+"Gareth Bale",
+"Cristiano Ronaldo",
+"Sergio Ramos",
+"Pepe"
+],
+"a": 2
+},
+{
+"q": "¿Qué DT ganó la Champions con Porto en 2004 y con Inter en 2010?",
+"o": [
+"Pep Guardiola",
+"Carlo Ancelotti",
+"Alex Ferguson",
+"José Mourinho"
+],
+"a": 3
+},
+{
+"q": "¿Qué club ganó la final de 1999 con dos goles en el descuento ante Bayern?",
+"o": [
+"Manchester United",
+"Liverpool",
+"Barcelona",
+"Arsenal"
+],
+"a": 0
+},
+{
+"q": "¿Qué club fue el primer británico campeón de Europa, en 1967?",
+"o": [
+"Manchester United",
+"Celtic",
+"Liverpool",
+"Rangers"
+],
+"a": 1
+},
+{
+"q": "¿Qué club francés ganó la Champions League en 2025 y en 2026?",
+"o": [
+"París Saint-Germain",
+"Olympique de Marsella",
+"Lyon",
+"Mónaco"
+],
+"a": 0
+},
+{
+"q": "¿Quién marcó el gol del primer título europeo del Barcelona en 1992?",
+"o": [
+"Hristo Stoichkov",
+"Michael Laudrup",
+"Pep Guardiola",
+"Ronald Koeman"
+],
+"a": 3
+},
+{
+"q": "¿Quién hizo los dos goles del Inter en la final de 2010?",
+"o": [
+"Diego Milito",
+"Samuel Eto'o",
+"Wesley Sneijder",
+"Goran Pandev"
+],
+"a": 0
+},
+{
+"q": "¿A qué club venció Chelsea en su campaña de 2012, jugando en Múnich?",
+"o": [
+"Barcelona",
+"Bayern Múnich",
+"Real Madrid",
+"Atlético Madrid"
+],
+"a": 1
+},
+{
+"q": "¿Qué jugador marcó el gol del Bayern en la final 2020 ante PSG?",
+"o": [
+"Robert Lewandowski",
+"Serge Gnabry",
+"Kingsley Coman",
+"Thomas Müller"
+],
+"a": 2
+},
+{
+"q": "¿Quién marcó el único gol de la final 2022 en París?",
+"o": [
+"Karim Benzema",
+"Rodrygo",
+"Federico Valverde",
+"Vinícius Júnior"
+],
+"a": 3
+},
+{
+"q": "¿A quién venció Manchester City 1-0 en la final de 2023?",
+"o": [
+"Inter",
+"Real Madrid",
+"Bayern Múnich",
+"Milan"
+],
+"a": 0
+},
+{
+"q": "¿En qué ciudad se jugó la final de 2009 Barcelona-Manchester United?",
+"o": [
+"Madrid",
+"Roma",
+"Londres",
+"Moscú"
+],
+"a": 1
+},
+{
+"q": "¿Quién metió una volea histórica en la final de 2002 con Real Madrid?",
+"o": [
+"Raúl",
+"Roberto Carlos",
+"Zinedine Zidane",
+"Luis Figo"
+],
+"a": 2
+},
+{
+"q": "¿A qué club venció Real Madrid por penales en la final de 2016?",
+"o": [
+"Juventus",
+"Bayern Múnich",
+"Manchester City",
+"Atlético Madrid"
+],
+"a": 3
+},
+{
+"q": "¿Qué club italiano ganó siete Copas de Europa?",
+"o": [
+"Milan",
+"Inter",
+"Juventus",
+"Roma"
+],
+"a": 0
+},
+{
+"q": "¿Qué club ganó la Copa de Campeones 1987 con un taco de Madjer?",
+"o": [
+"Benfica",
+"Porto",
+"Barcelona",
+"Ajax"
+],
+"a": 1
+},
+{
+"q": "¿Qué selección ganó la Eurocopa 2020, jugada en 2021?",
+"o": [
+"Inglaterra",
+"España",
+"Italia",
+"Francia"
+],
+"a": 2
+},
+{
+"q": "¿Qué selección ganó la Eurocopa de 1992 reemplazando a Yugoslavia?",
+"o": [
+"Alemania",
+"Países Bajos",
+"Suecia",
+"Dinamarca"
+],
+"a": 3
+},
+{
+"q": "¿Qué selección sorprendió ganando la Eurocopa 2004?",
+"o": [
+"Grecia",
+"Portugal",
+"República Checa",
+"Dinamarca"
+],
+"a": 0
+},
+{
+"q": "¿Cómo terminó la final de la Eurocopa 2012 entre España e Italia?",
+"o": [
+"2-0",
+"4-0",
+"3-1",
+"1-0"
+],
+"a": 1
+},
+{
+"q": "¿Qué selección ganó la Eurocopa 2016 venciendo a Francia?",
+"o": [
+"Alemania",
+"Gales",
+"Portugal",
+"Italia"
+],
+"a": 2
+},
+{
+"q": "¿Qué selección ganó la Eurocopa de 1964 jugando de local?",
+"o": [
+"Italia",
+"URSS",
+"Francia",
+"España"
+],
+"a": 3
+},
+{
+"q": "¿Qué crack lideró a Francia campeona de la Eurocopa 1984?",
+"o": [
+"Michel Platini",
+"Jean Tigana",
+"Alain Giresse",
+"Dominique Rocheteau"
+],
+"a": 0
+},
+{
+"q": "¿Qué selección ganó la Eurocopa 1976 con el penal de Panenka?",
+"o": [
+"Alemania Occidental",
+"Checoslovaquia",
+"Países Bajos",
+"Yugoslavia"
+],
+"a": 1
+},
+{
+"q": "¿Qué selección tiene el récord de 16 Copas América, tras ganar la de 2024?",
+"o": [
+"Argentina",
+"Chile",
+"Brasil",
+"Uruguay"
+],
+"a": 0
+},
+{
+"q": "¿Qué selección ganó la primera Copa América, en 1916?",
+"o": [
+"Argentina",
+"Brasil",
+"Chile",
+"Uruguay"
+],
+"a": 3
+},
+{
+"q": "¿A qué selección venció Uruguay en la final de la Copa América 2011?",
+"o": [
+"Paraguay",
+"Argentina",
+"Venezuela",
+"Perú"
+],
+"a": 0
+},
+{
+"q": "¿A quién venció Uruguay por penales en la Copa América 1995?",
+"o": [
+"Argentina",
+"Brasil",
+"Colombia",
+"México"
+],
+"a": 1
+},
+{
+"q": "¿Qué selección ganó la Copa América 2019 en el Maracaná?",
+"o": [
+"Perú",
+"Argentina",
+"Brasil",
+"Chile"
+],
+"a": 2
+},
+{
+"q": "¿Quién marcó el gol de la final de la Copa América 2021?",
+"o": [
+"Lionel Messi",
+"Lautaro Martínez",
+"Rodrigo De Paul",
+"Ángel Di María"
+],
+"a": 3
+},
+{
+"q": "¿Qué selección ganó el Mundial 2026?",
+"o": [
+"Brasil",
+"Argentina",
+"Francia",
+"España"
+],
+"a": 3
+},
+{
+"q": "¿A quién le ganó España la final del Mundial 2026?",
+"o": [
+"Francia",
+"Argentina",
+"Inglaterra",
+"Brasil"
+],
+"a": 1
+},
+{
+"q": "¿Cómo terminó la final del Mundial 2026?",
+"o": [
+"España 2, Argentina 1",
+"España 3, Argentina 1",
+"0 a 0, y España ganó por penales",
+"España 1, Argentina 0, en el alargue"
+],
+"a": 3
+},
+{
+"q": "¿Quién hizo el gol de España en la final del Mundial 2026?",
+"o": [
+"Lamine Yamal",
+"Nico Williams",
+"Mikel Oyarzabal",
+"Ferran Torres"
+],
+"a": 3
+},
+{
+"q": "¿Quién ganó el Balón de Oro del Mundial 2026?",
+"o": [
+"Lionel Messi",
+"Rodri",
+"Kylian Mbappé",
+"Lamine Yamal"
+],
+"a": 1
+},
+{
+"q": "¿Quién fue el goleador del Mundial 2026, con 10 goles?",
+"o": [
+"Kylian Mbappé",
+"Lionel Messi",
+"Erling Haaland",
+"Harry Kane"
+],
+"a": 0
+},
+{
+"q": "¿Cuántos Mundiales tiene España después de 2026?",
+"o": [
+"4",
+"2",
+"3",
+"1"
+],
+"a": 1
+},
+{
+"q": "¿Qué técnico llevó a España al título mundial de 2026?",
+"o": [
+"Julen Lopetegui",
+"Luis de la Fuente",
+"Vicente del Bosque",
+"Luis Enrique"
+],
+"a": 1
+},
+{
+"q": "¿En qué estadio se jugó la final del Mundial 2026?",
+"o": [
+"AT&T Stadium (Dallas)",
+"SoFi Stadium (Los Ángeles)",
+"Estadio Azteca",
+"MetLife Stadium (Nueva York/Nueva Jersey)"
+],
+"a": 3
+},
+{
+"q": "¿Cuántas selecciones jugaron el Mundial 2026?",
+"o": [
+"32",
+"48",
+"40",
+"64"
+],
+"a": 1
+},
+{
+"q": "¿Qué países organizaron juntos el Mundial 2026?",
+"o": [
+"Canadá y Estados Unidos",
+"Estados Unidos, México y Canadá",
+"Estados Unidos y México",
+"España, Portugal y Marruecos"
+],
+"a": 1
+},
+{
+"q": "¿A quién le ganó el PSG la final de la Champions 2026?",
+"o": [
+"Inter",
+"Bayern Múnich",
+"Arsenal",
+"Real Madrid"
+],
+"a": 2
+},
+{
+"q": "¿Cómo se definió la final de la Champions 2026 entre PSG y Arsenal?",
+"o": [
+"2 a 1 en el alargue",
+"3 a 0",
+"1 a 0 en el tiempo normal",
+"Por penales, tras 1 a 1"
+],
+"a": 3
+},
+{
+"q": "¿A quién goleó 5 a 0 el PSG en la final de la Champions 2025?",
+"o": [
+"Barcelona",
+"Inter",
+"Arsenal",
+"Real Madrid"
+],
+"a": 1
+},
+{
+"q": "¿Quién ganó el Balón de Oro 2025?",
+"o": [
+"Lamine Yamal",
+"Vinícius Júnior",
+"Kylian Mbappé",
+"Ousmane Dembélé"
+],
+"a": 3
+},
+{
+"q": "¿Quién ganó el Balón de Oro 2024?",
+"o": [
+"Lionel Messi",
+"Jude Bellingham",
+"Rodri",
+"Vinícius Júnior"
+],
+"a": 2
+},
+{
+"q": "¿Qué club ganó el primer Mundial de Clubes de 32 equipos, en 2025?",
+"o": [
+"Chelsea",
+"Real Madrid",
+"PSG",
+"Flamengo"
+],
+"a": 0
+},
+{
+"q": "¿Qué club ganó la Copa Libertadores 2026, con la final en el Centenario?",
+"o": [
+"Estudiantes",
+"Flamengo",
+"Palmeiras",
+"Fluminense"
+],
+"a": 2
+},
+{
+"q": "¿A quién le ganó Palmeiras la final de la Libertadores 2026?",
+"o": [
+"River Plate",
+"Estudiantes de La Plata",
+"Flamengo",
+"Boca Juniors"
+],
+"a": 1
+},
+{
+"q": "¿Qué club ganó la Copa Libertadores 2025 en Lima?",
+"o": [
+"River Plate",
+"Flamengo",
+"Palmeiras",
+"Botafogo"
+],
+"a": 1
+},
+{
+"q": "¿Qué club ganó la Copa Libertadores 2024, su primera?",
+"o": [
+"Atlético Mineiro",
+"Fluminense",
+"Botafogo",
+"Racing"
+],
+"a": 2
+}
+]

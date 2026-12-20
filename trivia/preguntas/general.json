@@ -1,0 +1,2002 @@
+[
+{
+"q": "¿Cuál es la capital de Australia?",
+"o": [
+"Canberra",
+"Sídney",
+"Melbourne",
+"Brisbane"
+],
+"a": 0
+},
+{
+"q": "¿Cuál es el océano más grande del planeta?",
+"o": [
+"Pacífico",
+"Atlántico",
+"Índico",
+"Ártico"
+],
+"a": 0
+},
+{
+"q": "¿Qué desierto ocupa gran parte del norte de África?",
+"o": [
+"Kalahari",
+"Sahara",
+"Atacama",
+"Gobi"
+],
+"a": 1
+},
+{
+"q": "¿Cuál es la capital de Canadá?",
+"o": [
+"Ottawa",
+"Vancouver",
+"Toronto",
+"Montreal"
+],
+"a": 0
+},
+{
+"q": "¿Cuál es la montaña más alta del mundo sobre el nivel del mar?",
+"o": [
+"K2",
+"Everest",
+"Kilimanjaro",
+"Mont Blanc"
+],
+"a": 1
+},
+{
+"q": "¿Qué río atraviesa Egipto de sur a norte?",
+"o": [
+"Congo",
+"Níger",
+"Nilo",
+"Zambeze"
+],
+"a": 2
+},
+{
+"q": "¿Cuál es la capital de Turquía?",
+"o": [
+"Ankara",
+"Estambul",
+"Esmirna",
+"Antalya"
+],
+"a": 0
+},
+{
+"q": "¿Qué estrecho separa España de Marruecos?",
+"o": [
+"Magallanes",
+"Gibraltar",
+"Mesina",
+"Bósforo"
+],
+"a": 1
+},
+{
+"q": "¿Cuál es el país más grande del mundo por superficie?",
+"o": [
+"Canadá",
+"Rusia",
+"China",
+"Estados Unidos"
+],
+"a": 1
+},
+{
+"q": "¿Cuál es el lago más profundo del mundo?",
+"o": [
+"Baikal",
+"Titicaca",
+"Victoria",
+"Superior"
+],
+"a": 0
+},
+{
+"q": "¿Cuál es la capital de Nueva Zelanda?",
+"o": [
+"Auckland",
+"Wellington",
+"Christchurch",
+"Queenstown"
+],
+"a": 1
+},
+{
+"q": "¿Cuál es la capital de Noruega?",
+"o": [
+"Helsinki",
+"Estocolmo",
+"Oslo",
+"Copenhague"
+],
+"a": 2
+},
+{
+"q": "¿Qué río atraviesa las ciudades de Viena y Budapest?",
+"o": [
+"Rin",
+"Elba",
+"Danubio",
+"Volga"
+],
+"a": 2
+},
+{
+"q": "¿Cuál es la isla más grande del mundo?",
+"o": [
+"Madagascar",
+"Borneo",
+"Nueva Guinea",
+"Groenlandia"
+],
+"a": 3
+},
+{
+"q": "¿Qué mar tiene la orilla más baja de la Tierra firme?",
+"o": [
+"Mar Rojo",
+"Mar Negro",
+"Mar Caspio",
+"Mar Muerto"
+],
+"a": 3
+},
+{
+"q": "¿En qué año cayó el Muro de Berlín?",
+"o": [
+"1991",
+"1985",
+"1979",
+"1989"
+],
+"a": 3
+},
+{
+"q": "¿En qué año llegó Colón a América?",
+"o": [
+"1453",
+"1519",
+"1492",
+"1500"
+],
+"a": 2
+},
+{
+"q": "¿Quién fue el primer emperador de Roma?",
+"o": [
+"Calígula",
+"Augusto",
+"Julio César",
+"Nerón"
+],
+"a": 1
+},
+{
+"q": "¿Qué civilización construyó Machu Picchu?",
+"o": [
+"Maya",
+"Inca",
+"Azteca",
+"Olmeca"
+],
+"a": 1
+},
+{
+"q": "¿Qué general cruzó los Alpes con elefantes para atacar Roma?",
+"o": [
+"Aníbal",
+"Escipión",
+"Alejandro Magno",
+"Julio César"
+],
+"a": 0
+},
+{
+"q": "¿En qué año comenzó la Primera Guerra Mundial?",
+"o": [
+"1905",
+"1918",
+"1914",
+"1939"
+],
+"a": 2
+},
+{
+"q": "¿En qué batalla de 1815 fue derrotado Napoleón definitivamente?",
+"o": [
+"Austerlitz",
+"Waterloo",
+"Trafalgar",
+"Borodinó"
+],
+"a": 1
+},
+{
+"q": "¿Qué ciudad romana quedó sepultada por el Vesubio en el año 79?",
+"o": [
+"Pompeya",
+"Atenas",
+"Cartago",
+"Troya"
+],
+"a": 0
+},
+{
+"q": "¿Quién lideró la independencia de la India con resistencia pacífica?",
+"o": [
+"Nehru",
+"Gandhi",
+"Jinnah",
+"Bose"
+],
+"a": 1
+},
+{
+"q": "¿Qué famoso barco se hundió en 1912?",
+"o": [
+"Lusitania",
+"Titanic",
+"Bismarck",
+"Britannic"
+],
+"a": 1
+},
+{
+"q": "¿En qué año cayó el Imperio romano de Occidente?",
+"o": [
+"395",
+"800",
+"476",
+"1453"
+],
+"a": 2
+},
+{
+"q": "¿Qué reina inglesa gobernaba cuando fue derrotada la Armada Invencible?",
+"o": [
+"Isabel I",
+"María Estuardo",
+"Victoria",
+"Ana"
+],
+"a": 0
+},
+{
+"q": "¿Qué tratado de 1494 repartió el Nuevo Mundo entre España y Portugal?",
+"o": [
+"Utrecht",
+"Versalles",
+"Westfalia",
+"Tordesillas"
+],
+"a": 3
+},
+{
+"q": "¿Quién fue el primer presidente de Estados Unidos?",
+"o": [
+"Thomas Jefferson",
+"Abraham Lincoln",
+"George Washington",
+"John Adams"
+],
+"a": 2
+},
+{
+"q": "¿Qué rey de Macedonia conquistó el Imperio persa?",
+"o": [
+"Pericles",
+"Leónidas",
+"Alejandro Magno",
+"Ciro"
+],
+"a": 2
+},
+{
+"q": "¿Cuál es el símbolo químico del oro?",
+"o": [
+"Ag",
+"Au",
+"Or",
+"Fe"
+],
+"a": 1
+},
+{
+"q": "¿Cuál es el planeta más cercano al Sol?",
+"o": [
+"Venus",
+"Mercurio",
+"Marte",
+"Tierra"
+],
+"a": 1
+},
+{
+"q": "¿Cuál es el gas más abundante de la atmósfera terrestre?",
+"o": [
+"Oxígeno",
+"Dióxido de carbono",
+"Nitrógeno",
+"Argón"
+],
+"a": 2
+},
+{
+"q": "¿Quién formuló la teoría de la relatividad?",
+"o": [
+"Albert Einstein",
+"Isaac Newton",
+"Niels Bohr",
+"Galileo Galilei"
+],
+"a": 0
+},
+{
+"q": "¿En qué unidad se mide la fuerza en el Sistema Internacional?",
+"o": [
+"Watt",
+"Pascal",
+"Joule",
+"Newton"
+],
+"a": 3
+},
+{
+"q": "¿Quién propuso la evolución por selección natural?",
+"o": [
+"Charles Darwin",
+"Alexander Fleming",
+"Gregor Mendel",
+"Louis Pasteur"
+],
+"a": 0
+},
+{
+"q": "¿Cuál es el símbolo químico del sodio?",
+"o": [
+"So",
+"Sd",
+"N",
+"Na"
+],
+"a": 3
+},
+{
+"q": "¿Qué partícula del átomo tiene carga negativa?",
+"o": [
+"Protón",
+"Neutrón",
+"Electrón",
+"Positrón"
+],
+"a": 2
+},
+{
+"q": "¿Quién descubrió la penicilina?",
+"o": [
+"Alexander Fleming",
+"Louis Pasteur",
+"Robert Koch",
+"Marie Curie"
+],
+"a": 0
+},
+{
+"q": "¿Cuántos planetas tiene el Sistema Solar?",
+"o": [
+"9",
+"7",
+"10",
+"8"
+],
+"a": 3
+},
+{
+"q": "¿Cómo se llama la galaxia donde está el Sistema Solar?",
+"o": [
+"Andrómeda",
+"Vía Láctea",
+"Triángulo",
+"Remolino"
+],
+"a": 1
+},
+{
+"q": "¿Qué escala mide la dureza de los minerales?",
+"o": [
+"Richter",
+"Kelvin",
+"Mohs",
+"Beaufort"
+],
+"a": 2
+},
+{
+"q": "¿Cuál es el símbolo químico del hierro?",
+"o": [
+"Fe",
+"Fr",
+"Fi",
+"Hi"
+],
+"a": 0
+},
+{
+"q": "¿Quién propuso que la Tierra gira alrededor del Sol?",
+"o": [
+"Aristóteles",
+"Tycho Brahe",
+"Ptolomeo",
+"Copérnico"
+],
+"a": 3
+},
+{
+"q": "¿A qué temperatura hierve el agua a nivel del mar?",
+"o": [
+"110 °C",
+"120 °C",
+"100 °C",
+"90 °C"
+],
+"a": 2
+},
+{
+"q": "¿Cuál es el mamífero más grande del mundo?",
+"o": [
+"Elefante africano",
+"Ballena azul",
+"Cachalote",
+"Ballena jorobada"
+],
+"a": 1
+},
+{
+"q": "¿Cuál es el animal terrestre más veloz?",
+"o": [
+"León",
+"Antílope",
+"Caballo",
+"Guepardo"
+],
+"a": 3
+},
+{
+"q": "¿Cuántas patas tiene una araña?",
+"o": [
+"6",
+"10",
+"4",
+"8"
+],
+"a": 3
+},
+{
+"q": "¿Qué mamífero pone huevos?",
+"o": [
+"Ornitorrinco",
+"Murciélago",
+"Delfín",
+"Canguro"
+],
+"a": 0
+},
+{
+"q": "¿Cuántos corazones tiene un pulpo?",
+"o": [
+"1",
+"2",
+"3",
+"4"
+],
+"a": 2
+},
+{
+"q": "¿Qué ave no voladora de Nueva Zelanda es su símbolo nacional?",
+"o": [
+"Cormorán",
+"Dodo",
+"Pingüino",
+"Kiwi"
+],
+"a": 3
+},
+{
+"q": "¿Cómo se llama el proceso por el que las plantas fabrican su alimento con luz?",
+"o": [
+"Fermentación",
+"Fotosíntesis",
+"Respiración",
+"Digestión"
+],
+"a": 1
+},
+{
+"q": "¿Qué animal se alimenta casi exclusivamente de bambú?",
+"o": [
+"Koala",
+"Perezoso",
+"Orangután",
+"Panda gigante"
+],
+"a": 3
+},
+{
+"q": "¿De qué se alimentan principalmente los koalas?",
+"o": [
+"Bambú",
+"Eucalipto",
+"Acacia",
+"Bananas"
+],
+"a": 1
+},
+{
+"q": "¿Qué ave es capaz de volar hacia atrás?",
+"o": [
+"Colibrí",
+"Gorrión",
+"Halcón",
+"Golondrina"
+],
+"a": 0
+},
+{
+"q": "¿Cuál es el animal más alto del mundo?",
+"o": [
+"Elefante",
+"Avestruz",
+"Alce",
+"Jirafa"
+],
+"a": 3
+},
+{
+"q": "¿Qué tipo de animales son las ballenas?",
+"o": [
+"Anfibios",
+"Peces",
+"Mamíferos",
+"Reptiles"
+],
+"a": 2
+},
+{
+"q": "¿Qué planta carnívora atrapa insectos cerrando sus hojas?",
+"o": [
+"Dionea atrapamoscas",
+"Orquídea",
+"Girasol",
+"Helecho"
+],
+"a": 0
+},
+{
+"q": "¿Cuál es el ave más grande del mundo?",
+"o": [
+"Cóndor",
+"Albatros",
+"Emú",
+"Avestruz"
+],
+"a": 3
+},
+{
+"q": "¿En qué continente vive el pingüino emperador?",
+"o": [
+"Ártico",
+"Patagonia",
+"Antártida",
+"Groenlandia"
+],
+"a": 2
+},
+{
+"q": "¿Cuántos huesos tiene el cuerpo de un adulto?",
+"o": [
+"226",
+"300",
+"186",
+"206"
+],
+"a": 3
+},
+{
+"q": "¿Cuál es el hueso más largo del cuerpo humano?",
+"o": [
+"Peroné",
+"Tibia",
+"Fémur",
+"Húmero"
+],
+"a": 2
+},
+{
+"q": "¿Cuál es el órgano más grande del cuerpo humano?",
+"o": [
+"Pulmón",
+"Piel",
+"Intestino",
+"Hígado"
+],
+"a": 1
+},
+{
+"q": "¿Qué células de la sangre transportan el oxígeno?",
+"o": [
+"Plaquetas",
+"Neuronas",
+"Glóbulos blancos",
+"Glóbulos rojos"
+],
+"a": 3
+},
+{
+"q": "¿Qué vitamina produce el cuerpo con la luz del sol?",
+"o": [
+"Vitamina C",
+"Vitamina A",
+"Vitamina B12",
+"Vitamina D"
+],
+"a": 3
+},
+{
+"q": "¿Qué órgano produce la insulina?",
+"o": [
+"Hígado",
+"Riñón",
+"Estómago",
+"Páncreas"
+],
+"a": 3
+},
+{
+"q": "¿Cuántos dientes tiene un adulto con dentadura completa?",
+"o": [
+"36",
+"28",
+"30",
+"32"
+],
+"a": 3
+},
+{
+"q": "¿Cuál es el hueso más pequeño del cuerpo humano?",
+"o": [
+"Falange",
+"Rótula",
+"Estribo",
+"Cóccix"
+],
+"a": 2
+},
+{
+"q": "¿Cuántas cavidades tiene el corazón humano?",
+"o": [
+"4",
+"2",
+"3",
+"5"
+],
+"a": 0
+},
+{
+"q": "¿Cómo se llama la parte coloreada del ojo?",
+"o": [
+"Pupila",
+"Córnea",
+"Iris",
+"Retina"
+],
+"a": 2
+},
+{
+"q": "¿La falta de qué vitamina causaba el escorbuto?",
+"o": [
+"Vitamina D",
+"Vitamina A",
+"Vitamina C",
+"Vitamina K"
+],
+"a": 2
+},
+{
+"q": "¿Cuántas vértebras cervicales tiene una persona?",
+"o": [
+"5",
+"9",
+"12",
+"7"
+],
+"a": 3
+},
+{
+"q": "¿De qué se encarga principalmente el cerebelo?",
+"o": [
+"Visión",
+"Equilibrio y coordinación",
+"Respiración",
+"Memoria"
+],
+"a": 1
+},
+{
+"q": "¿Qué pigmento da color a la piel?",
+"o": [
+"Melanina",
+"Queratina",
+"Hemoglobina",
+"Colágeno"
+],
+"a": 0
+},
+{
+"q": "¿Quién pintó la Mona Lisa?",
+"o": [
+"Botticelli",
+"Miguel Ángel",
+"Rafael",
+"Leonardo da Vinci"
+],
+"a": 3
+},
+{
+"q": "¿Quién escribió Don Quijote de la Mancha?",
+"o": [
+"Lope de Vega",
+"Quevedo",
+"Calderón de la Barca",
+"Miguel de Cervantes"
+],
+"a": 3
+},
+{
+"q": "¿Quién pintó La noche estrellada?",
+"o": [
+"Claude Monet",
+"Paul Gauguin",
+"Edvard Munch",
+"Vincent van Gogh"
+],
+"a": 3
+},
+{
+"q": "¿Quién escribió Cien años de soledad?",
+"o": [
+"Mario Vargas Llosa",
+"Gabriel García Márquez",
+"Julio Cortázar",
+"Carlos Fuentes"
+],
+"a": 1
+},
+{
+"q": "¿Quién escribió Romeo y Julieta?",
+"o": [
+"Charles Dickens",
+"Molière",
+"William Shakespeare",
+"Christopher Marlowe"
+],
+"a": 2
+},
+{
+"q": "¿Quién pintó el Guernica?",
+"o": [
+"Francisco de Goya",
+"Pablo Picasso",
+"Salvador Dalí",
+"Joan Miró"
+],
+"a": 1
+},
+{
+"q": "¿Quién escribió El Principito?",
+"o": [
+"Albert Camus",
+"Julio Verne",
+"Victor Hugo",
+"Antoine de Saint-Exupéry"
+],
+"a": 3
+},
+{
+"q": "¿Quién escribió La Divina Comedia?",
+"o": [
+"Boccaccio",
+"Virgilio",
+"Dante Alighieri",
+"Petrarca"
+],
+"a": 2
+},
+{
+"q": "¿Quién escribió la novela 1984?",
+"o": [
+"Aldous Huxley",
+"Ray Bradbury",
+"George Orwell",
+"H. G. Wells"
+],
+"a": 2
+},
+{
+"q": "¿Quién pintó La persistencia de la memoria, con relojes derretidos?",
+"o": [
+"René Magritte",
+"Salvador Dalí",
+"Joan Miró",
+"Max Ernst"
+],
+"a": 1
+},
+{
+"q": "¿Quién escribió La metamorfosis?",
+"o": [
+"Franz Kafka",
+"Thomas Mann",
+"Hermann Hesse",
+"Stefan Zweig"
+],
+"a": 0
+},
+{
+"q": "¿Quién escribió el libro de cuentos Ficciones?",
+"o": [
+"Adolfo Bioy Casares",
+"Jorge Luis Borges",
+"Roberto Arlt",
+"Ernesto Sabato"
+],
+"a": 1
+},
+{
+"q": "¿Quién esculpió el David que está en Florencia?",
+"o": [
+"Miguel Ángel",
+"Donatello",
+"Bernini",
+"Rodin"
+],
+"a": 0
+},
+{
+"q": "¿A qué movimiento artístico pertenece Claude Monet?",
+"o": [
+"Cubismo",
+"Surrealismo",
+"Barroco",
+"Impresionismo"
+],
+"a": 3
+},
+{
+"q": "¿Cuántas cuerdas tiene una guitarra clásica?",
+"o": [
+"4",
+"5",
+"7",
+"6"
+],
+"a": 3
+},
+{
+"q": "¿Qué compositor siguió creando música aun estando sordo?",
+"o": [
+"Mozart",
+"Bach",
+"Haydn",
+"Beethoven"
+],
+"a": 3
+},
+{
+"q": "¿De qué ciudad inglesa es originaria la banda The Beatles?",
+"o": [
+"Londres",
+"Liverpool",
+"Manchester",
+"Birmingham"
+],
+"a": 1
+},
+{
+"q": "¿Quién compuso Las cuatro estaciones?",
+"o": [
+"Antonio Vivaldi",
+"Georg Friedrich Händel",
+"Arcangelo Corelli",
+"Johann Sebastian Bach"
+],
+"a": 0
+},
+{
+"q": "¿Qué artista cantaba Thriller?",
+"o": [
+"Stevie Wonder",
+"Michael Jackson",
+"Elton John",
+"Prince"
+],
+"a": 1
+},
+{
+"q": "¿Quién fue el cantante principal de Queen?",
+"o": [
+"Freddie Mercury",
+"David Bowie",
+"Robert Plant",
+"Mick Jagger"
+],
+"a": 0
+},
+{
+"q": "¿Quién compuso la ópera La flauta mágica?",
+"o": [
+"Rossini",
+"Wagner",
+"Mozart",
+"Verdi"
+],
+"a": 2
+},
+{
+"q": "¿Cuántas teclas tiene un piano estándar?",
+"o": [
+"88",
+"76",
+"92",
+"100"
+],
+"a": 0
+},
+{
+"q": "¿Qué banda grabó Stairway to Heaven?",
+"o": [
+"Led Zeppelin",
+"Deep Purple",
+"Black Sabbath",
+"Pink Floyd"
+],
+"a": 0
+},
+{
+"q": "¿Quién compuso el ballet El lago de los cisnes?",
+"o": [
+"Stravinski",
+"Prokófiev",
+"Chaikovski",
+"Rajmáninov"
+],
+"a": 2
+},
+{
+"q": "¿Quién compuso el Bolero?",
+"o": [
+"Georges Bizet",
+"Maurice Ravel",
+"Claude Debussy",
+"Erik Satie"
+],
+"a": 1
+},
+{
+"q": "¿Cuántas sinfonías compuso Beethoven?",
+"o": [
+"5",
+"9",
+"7",
+"12"
+],
+"a": 1
+},
+{
+"q": "¿Quién compuso la ópera Carmen?",
+"o": [
+"Georges Bizet",
+"Giuseppe Verdi",
+"Giacomo Puccini",
+"Gioachino Rossini"
+],
+"a": 0
+},
+{
+"q": "¿Qué banda grabó el álbum The Dark Side of the Moon?",
+"o": [
+"Pink Floyd",
+"Genesis",
+"Yes",
+"The Doors"
+],
+"a": 0
+},
+{
+"q": "¿Quién dirigió Titanic (1997)?",
+"o": [
+"James Cameron",
+"George Lucas",
+"Steven Spielberg",
+"Ridley Scott"
+],
+"a": 0
+},
+{
+"q": "¿Quién dirigió Psicosis?",
+"o": [
+"Stanley Kubrick",
+"Orson Welles",
+"Alfred Hitchcock",
+"Billy Wilder"
+],
+"a": 2
+},
+{
+"q": "¿Qué actor interpretó a Jack Sparrow en Piratas del Caribe?",
+"o": [
+"Johnny Depp",
+"Geoffrey Rush",
+"Orlando Bloom",
+"Brad Pitt"
+],
+"a": 0
+},
+{
+"q": "¿En qué serie el profesor Walter White fabrica metanfetamina?",
+"o": [
+"Breaking Bad",
+"The Wire",
+"Los Soprano",
+"Dexter"
+],
+"a": 0
+},
+{
+"q": "¿Qué película de Disney tiene como protagonista al león Simba?",
+"o": [
+"Bambi",
+"Tarzán",
+"Aladdín",
+"El rey león"
+],
+"a": 3
+},
+{
+"q": "¿Quién dirigió Pulp Fiction?",
+"o": [
+"Martin Scorsese",
+"Quentin Tarantino",
+"David Fincher",
+"Guy Ritchie"
+],
+"a": 1
+},
+{
+"q": "¿Qué actor protagonizó Terminator (1984)?",
+"o": [
+"Sylvester Stallone",
+"Bruce Willis",
+"Jean-Claude Van Damme",
+"Arnold Schwarzenegger"
+],
+"a": 3
+},
+{
+"q": "¿En qué serie aparece el personaje Daenerys Targaryen?",
+"o": [
+"The Witcher",
+"Juego de tronos",
+"Los Tudor",
+"Vikingos"
+],
+"a": 1
+},
+{
+"q": "¿Qué estudio de animación creó Toy Story?",
+"o": [
+"DreamWorks",
+"Illumination",
+"Pixar",
+"Blue Sky"
+],
+"a": 2
+},
+{
+"q": "¿Quién dirigió E.T., el extraterrestre?",
+"o": [
+"George Lucas",
+"Steven Spielberg",
+"Robert Zemeckis",
+"Tim Burton"
+],
+"a": 1
+},
+{
+"q": "¿Cuál fue el primer largometraje animado de Disney?",
+"o": [
+"Pinocho",
+"Blancanieves y los siete enanitos",
+"Bambi",
+"Fantasía"
+],
+"a": 1
+},
+{
+"q": "¿Cómo se llama el café donde se juntan los personajes de Friends?",
+"o": [
+"MacLaren's",
+"Central Perk",
+"Cheers",
+"Monk's"
+],
+"a": 1
+},
+{
+"q": "¿Quién dirigió 2001: Odisea del espacio?",
+"o": [
+"Ridley Scott",
+"George Lucas",
+"Steven Spielberg",
+"Stanley Kubrick"
+],
+"a": 3
+},
+{
+"q": "¿Quién interpretó al Joker en El caballero de la noche (2008)?",
+"o": [
+"Joaquin Phoenix",
+"Jack Nicholson",
+"Jared Leto",
+"Heath Ledger"
+],
+"a": 3
+},
+{
+"q": "¿Quién desarrolló la imprenta de tipos móviles en Europa?",
+"o": [
+"Caxton",
+"Da Vinci",
+"Galileo",
+"Gutenberg"
+],
+"a": 3
+},
+{
+"q": "¿Cómo se llamó el primer satélite artificial de la historia?",
+"o": [
+"Sputnik 1",
+"Vanguard",
+"Explorer 1",
+"Telstar"
+],
+"a": 0
+},
+{
+"q": "¿Quién fue el primer ser humano en viajar al espacio?",
+"o": [
+"Buzz Aldrin",
+"Yuri Gagarin",
+"Neil Armstrong",
+"Alan Shepard"
+],
+"a": 1
+},
+{
+"q": "¿Quiénes realizaron el primer vuelo con motor en 1903?",
+"o": [
+"Hermanos Lumière",
+"Hermanos Wright",
+"Hermanos Montgolfier",
+"Hermanos Marx"
+],
+"a": 1
+},
+{
+"q": "¿Quién creó la World Wide Web?",
+"o": [
+"Linus Torvalds",
+"Tim Berners-Lee",
+"Bill Gates",
+"Steve Jobs"
+],
+"a": 1
+},
+{
+"q": "¿Qué significan las siglas GPS?",
+"o": [
+"Servicio Global de Pantallas",
+"Programa de Geolocalización Satelital",
+"Sistema de Posicionamiento Global",
+"Sistema General de Pilotaje"
+],
+"a": 2
+},
+{
+"q": "¿Quién descubrió los rayos X?",
+"o": [
+"Marie Curie",
+"Nikola Tesla",
+"Wilhelm Röntgen",
+"Max Planck"
+],
+"a": 2
+},
+{
+"q": "¿Quién inventó la dinamita y creó los premios que llevan su nombre?",
+"o": [
+"Guglielmo Marconi",
+"Alfred Nobel",
+"Werner Siemens",
+"Isaac Newton"
+],
+"a": 1
+},
+{
+"q": "¿Quién es considerada la primera programadora de la historia?",
+"o": [
+"Grace Hopper",
+"Marie Curie",
+"Hedy Lamarr",
+"Ada Lovelace"
+],
+"a": 3
+},
+{
+"q": "¿Quiénes inventaron el cinematógrafo?",
+"o": [
+"Georges Méliès",
+"Charles Chaplin",
+"Hermanos Lumière",
+"Walt Disney"
+],
+"a": 2
+},
+{
+"q": "¿Quién inventó el pararrayos?",
+"o": [
+"Thomas Edison",
+"Alessandro Volta",
+"Michael Faraday",
+"Benjamin Franklin"
+],
+"a": 3
+},
+{
+"q": "¿Qué dígitos usa el sistema binario?",
+"o": [
+"A y B",
+"1 y 2",
+"0 a 9",
+"0 y 1"
+],
+"a": 3
+},
+{
+"q": "¿Qué material es la base de los chips de computadora?",
+"o": [
+"Aluminio",
+"Carbono",
+"Silicio",
+"Cobre"
+],
+"a": 2
+},
+{
+"q": "¿A cuántos bits equivale un byte?",
+"o": [
+"16",
+"10",
+"8",
+"4"
+],
+"a": 2
+},
+{
+"q": "¿Quién era el dios griego del mar?",
+"o": [
+"Poseidón",
+"Zeus",
+"Hades",
+"Apolo"
+],
+"a": 0
+},
+{
+"q": "¿Qué dios nórdico maneja el martillo Mjolnir y los truenos?",
+"o": [
+"Loki",
+"Freyr",
+"Thor",
+"Odín"
+],
+"a": 2
+},
+{
+"q": "¿Quién era la diosa griega de la sabiduría?",
+"o": [
+"Hera",
+"Atenea",
+"Afrodita",
+"Artemisa"
+],
+"a": 1
+},
+{
+"q": "¿Cómo se llamaba el rey de los dioses romanos?",
+"o": [
+"Marte",
+"Neptuno",
+"Saturno",
+"Júpiter"
+],
+"a": 3
+},
+{
+"q": "¿Qué titán robó el fuego de los dioses para dárselo a los humanos?",
+"o": [
+"Prometeo",
+"Hércules",
+"Orfeo",
+"Perseo"
+],
+"a": 0
+},
+{
+"q": "¿Qué monstruo mitológico tenía serpientes en lugar de cabello?",
+"o": [
+"Medusa",
+"Circe",
+"Escila",
+"Harpía"
+],
+"a": 0
+},
+{
+"q": "¿Qué dios egipcio se representa con cabeza de chacal?",
+"o": [
+"Anubis",
+"Horus",
+"Osiris",
+"Set"
+],
+"a": 0
+},
+{
+"q": "¿Qué héroe griego cumplió los doce trabajos?",
+"o": [
+"Teseo",
+"Odiseo",
+"Perseo",
+"Heracles"
+],
+"a": 3
+},
+{
+"q": "¿Quién era el dios griego del inframundo?",
+"o": [
+"Hades",
+"Hefesto",
+"Hermes",
+"Ares"
+],
+"a": 0
+},
+{
+"q": "¿En qué isla estaba el laberinto del Minotauro?",
+"o": [
+"Sicilia",
+"Creta",
+"Rodas",
+"Chipre"
+],
+"a": 1
+},
+{
+"q": "¿Cómo se llama el caballo alado de la mitología griega?",
+"o": [
+"Pegaso",
+"Unicornio",
+"Hipogrifo",
+"Centauro"
+],
+"a": 0
+},
+{
+"q": "¿Cómo se llamaba la diosa romana del amor?",
+"o": [
+"Diana",
+"Juno",
+"Minerva",
+"Venus"
+],
+"a": 3
+},
+{
+"q": "¿Quién era el barquero que cruzaba las almas al inframundo?",
+"o": [
+"Caronte",
+"Cerbero",
+"Tánatos",
+"Hipnos"
+],
+"a": 0
+},
+{
+"q": "¿Qué dios azteca era la serpiente emplumada?",
+"o": [
+"Huitzilopochtli",
+"Tláloc",
+"Quetzalcóatl",
+"Tezcatlipoca"
+],
+"a": 2
+},
+{
+"q": "¿Cuál es la lengua materna más hablada del mundo?",
+"o": [
+"Chino mandarín",
+"Inglés",
+"Español",
+"Hindi"
+],
+"a": 0
+},
+{
+"q": "¿Cuál es el idioma oficial de Brasil?",
+"o": [
+"Portugués",
+"Español",
+"Francés",
+"Italiano"
+],
+"a": 0
+},
+{
+"q": "¿Qué alfabeto se usa para escribir en ruso?",
+"o": [
+"Cirílico",
+"Griego",
+"Latino",
+"Hebreo"
+],
+"a": 0
+},
+{
+"q": "¿Cómo se dice «gracias» en alemán?",
+"o": [
+"Danke",
+"Merci",
+"Grazie",
+"Tack"
+],
+"a": 0
+},
+{
+"q": "¿De qué lengua deriva principalmente el español?",
+"o": [
+"Celta",
+"Griego",
+"Árabe",
+"Latín"
+],
+"a": 3
+},
+{
+"q": "¿Qué idioma se escribe de derecha a izquierda?",
+"o": [
+"Árabe",
+"Griego",
+"Chino",
+"Ruso"
+],
+"a": 0
+},
+{
+"q": "¿Cuál es el idioma oficial de Irán?",
+"o": [
+"Persa",
+"Urdu",
+"Turco",
+"Árabe"
+],
+"a": 0
+},
+{
+"q": "¿Qué idioma se habla oficialmente en los Países Bajos?",
+"o": [
+"Neerlandés",
+"Alemán",
+"Danés",
+"Sueco"
+],
+"a": 0
+},
+{
+"q": "¿Cuál es el idioma oficial de Hungría?",
+"o": [
+"Finés",
+"Rumano",
+"Húngaro",
+"Checo"
+],
+"a": 2
+},
+{
+"q": "¿Cuál es el idioma oficial de Grecia?",
+"o": [
+"Latín",
+"Turco",
+"Griego",
+"Albanés"
+],
+"a": 2
+},
+{
+"q": "¿Quién creó el esperanto?",
+"o": [
+"J. R. R. Tolkien",
+"Noam Chomsky",
+"Ferdinand de Saussure",
+"L. L. Zamenhof"
+],
+"a": 3
+},
+{
+"q": "¿En qué región de España se habla euskera?",
+"o": [
+"Cataluña",
+"Galicia",
+"País Vasco",
+"Andalucía"
+],
+"a": 2
+},
+{
+"q": "¿«Obrigado» significa «gracias» en qué idioma?",
+"o": [
+"Catalán",
+"Rumano",
+"Portugués",
+"Italiano"
+],
+"a": 2
+},
+{
+"q": "¿De qué país es originario el sushi?",
+"o": [
+"China",
+"Tailandia",
+"Japón",
+"Corea"
+],
+"a": 2
+},
+{
+"q": "¿Qué ingrediente principal tiene el guacamole?",
+"o": [
+"Zapallo",
+"Pepino",
+"Palta",
+"Tomate"
+],
+"a": 2
+},
+{
+"q": "¿De qué país es típica la paella?",
+"o": [
+"España",
+"Portugal",
+"Italia",
+"México"
+],
+"a": 0
+},
+{
+"q": "¿Qué legumbre es la base del hummus?",
+"o": [
+"Arvejas",
+"Lentejas",
+"Porotos",
+"Garbanzos"
+],
+"a": 3
+},
+{
+"q": "¿De qué país es típico el kimchi?",
+"o": [
+"China",
+"Vietnam",
+"Corea",
+"Japón"
+],
+"a": 2
+},
+{
+"q": "¿Qué queso lleva la tradicional ensalada griega?",
+"o": [
+"Brie",
+"Parmesano",
+"Feta",
+"Gorgonzola"
+],
+"a": 2
+},
+{
+"q": "¿Qué hierba es la base de la salsa pesto?",
+"o": [
+"Orégano",
+"Perejil",
+"Albahaca",
+"Menta"
+],
+"a": 2
+},
+{
+"q": "¿De qué planta se obtiene el tequila?",
+"o": [
+"Caña de azúcar",
+"Cactus",
+"Maíz",
+"Agave"
+],
+"a": 3
+},
+{
+"q": "¿De qué país es típico el pad thai?",
+"o": [
+"Tailandia",
+"Vietnam",
+"India",
+"Malasia"
+],
+"a": 0
+},
+{
+"q": "¿Qué queso lleva el tiramisú?",
+"o": [
+"Mozzarella",
+"Ricota",
+"Queso crema",
+"Mascarpone"
+],
+"a": 3
+},
+{
+"q": "¿Qué país tiene al ceviche como plato bandera?",
+"o": [
+"Colombia",
+"Perú",
+"México",
+"Brasil"
+],
+"a": 1
+},
+{
+"q": "¿Cuál es considerada la especia más cara del mundo?",
+"o": [
+"Pimienta",
+"Canela",
+"Vainilla",
+"Azafrán"
+],
+"a": 3
+},
+{
+"q": "¿De qué país es típica la fondue de queso?",
+"o": [
+"Austria",
+"Alemania",
+"Bélgica",
+"Suiza"
+],
+"a": 3
+},
+{
+"q": "¿A partir de qué se elabora el chocolate?",
+"o": [
+"Avellana",
+"Cacao",
+"Algarroba",
+"Café"
+],
+"a": 1
+},
+{
+"q": "¿Cada cuántos años se celebran los Juegos Olímpicos de verano?",
+"o": [
+"5",
+"2",
+"4",
+"3"
+],
+"a": 2
+},
+{
+"q": "¿Cuántos aros forman el símbolo olímpico?",
+"o": [
+"5",
+"6",
+"7",
+"4"
+],
+"a": 0
+},
+{
+"q": "¿En qué ciudad se celebraron los primeros Juegos Olímpicos modernos, en 1896?",
+"o": [
+"París",
+"Atenas",
+"Roma",
+"Londres"
+],
+"a": 1
+},
+{
+"q": "¿Cuántos kilómetros tiene una maratón?",
+"o": [
+"45",
+"42,195",
+"38,5",
+"40"
+],
+"a": 1
+},
+{
+"q": "¿Quién es el deportista con más medallas olímpicas de la historia?",
+"o": [
+"Usain Bolt",
+"Carl Lewis",
+"Mark Spitz",
+"Michael Phelps"
+],
+"a": 3
+},
+{
+"q": "¿En qué deporte se usan las barras asimétricas?",
+"o": [
+"Gimnasia artística",
+"Natación",
+"Halterofilia",
+"Atletismo"
+],
+"a": 0
+},
+{
+"q": "¿Qué deporte se juega con raqueta y volante?",
+"o": [
+"Squash",
+"Pádel",
+"Tenis de mesa",
+"Bádminton"
+],
+"a": 3
+},
+{
+"q": "¿Qué deporte usa florete, sable y espada?",
+"o": [
+"Esgrima",
+"Judo",
+"Tiro",
+"Remo"
+],
+"a": 0
+},
+{
+"q": "¿Dónde se celebraban los Juegos Olímpicos de la Antigüedad?",
+"o": [
+"Delfos",
+"Olimpia",
+"Atenas",
+"Esparta"
+],
+"a": 1
+},
+{
+"q": "¿De qué país es el velocista Usain Bolt?",
+"o": [
+"Kenia",
+"Trinidad y Tobago",
+"Estados Unidos",
+"Jamaica"
+],
+"a": 3
+},
+{
+"q": "¿Cuántos jugadores de un equipo están en la cancha en baloncesto?",
+"o": [
+"4",
+"5",
+"7",
+"6"
+],
+"a": 1
+},
+{
+"q": "¿De qué país es originario el judo?",
+"o": [
+"Corea del Sur",
+"Japón",
+"China",
+"Mongolia"
+],
+"a": 1
+},
+{
+"q": "¿Quién fundó los Juegos Olímpicos modernos?",
+"o": [
+"Juan Antonio Samaranch",
+"Demetrius Vikelas",
+"Avery Brundage",
+"Pierre de Coubertin"
+],
+"a": 3
+},
+{
+"q": "¿De qué país era la gimnasta Nadia Comăneci?",
+"o": [
+"Unión Soviética",
+"Bulgaria",
+"Hungría",
+"Rumania"
+],
+"a": 3
+},
+{
+"q": "¿Cuántos metros de largo tiene una piscina olímpica?",
+"o": [
+"100",
+"33",
+"50",
+"25"
+],
+"a": 2
+},
+{
+"q": "¿Cuántos colores tradicionales se cuentan en el arcoíris?",
+"o": [
+"8",
+"7",
+"6",
+"9"
+],
+"a": 1
+},
+{
+"q": "¿Cuántos lados tiene un hexágono?",
+"o": [
+"7",
+"8",
+"6",
+"5"
+],
+"a": 2
+},
+{
+"q": "¿Cuántos minutos tiene un día?",
+"o": [
+"1200",
+"1440",
+"1600",
+"1240"
+],
+"a": 1
+},
+{
+"q": "¿Cuántas cartas tiene un mazo francés, sin comodines?",
+"o": [
+"54",
+"56",
+"52",
+"48"
+],
+"a": 2
+},
+{
+"q": "¿Cuántas casillas tiene un tablero de ajedrez?",
+"o": [
+"60",
+"64",
+"81",
+"72"
+],
+"a": 1
+},
+{
+"q": "¿Cuántos segundos tiene una hora?",
+"o": [
+"1800",
+"3600",
+"6000",
+"360"
+],
+"a": 1
+},
+{
+"q": "¿Cuántos días tiene un año bisiesto?",
+"o": [
+"366",
+"367",
+"365",
+"364"
+],
+"a": 0
+},
+{
+"q": "¿Cuál es el único número primo que es par?",
+"o": [
+"4",
+"2",
+"1",
+"0"
+],
+"a": 1
+},
+{
+"q": "¿Cuál es la raíz cuadrada de 144?",
+"o": [
+"16",
+"14",
+"12",
+"11"
+],
+"a": 2
+},
+{
+"q": "¿Qué color resulta de mezclar azul y amarillo?",
+"o": [
+"Verde",
+"Violeta",
+"Naranja",
+"Marrón"
+],
+"a": 0
+},
+{
+"q": "¿Cuántos grados mide un ángulo recto?",
+"o": [
+"45",
+"180",
+"90",
+"60"
+],
+"a": 2
+},
+{
+"q": "¿Cuántos lados tiene un octógono?",
+"o": [
+"12",
+"8",
+"10",
+"6"
+],
+"a": 1
+},
+{
+"q": "¿Qué número representa la letra L en números romanos?",
+"o": [
+"500",
+"10",
+"50",
+"100"
+],
+"a": 2
+},
+{
+"q": "¿Qué es un googol?",
+"o": [
+"Un millón de millones",
+"Cien mil millones",
+"Un 1 seguido de 100 ceros",
+"Un 1 seguido de 1000 ceros"
+],
+"a": 2
+}
+]

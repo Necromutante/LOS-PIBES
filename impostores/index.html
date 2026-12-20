@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#0b3d2e">
+<title>Impostores de Fútbol</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;min-height:100vh;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#fff;background:#14703d}
+/* ---- Fondo: cancha + camisetas de cracks ---- */
+#cancha{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+#cancha svg.campo{position:absolute;inset:0;width:100%;height:100%}
+#cancha .h{display:none}
+@media (orientation:landscape){#cancha .v{display:none}#cancha .h{display:block}}
+#cancha::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,.08) 0,rgba(0,0,0,.5) 100%)}
+.cami{position:absolute;opacity:.3;filter:drop-shadow(0 4px 6px rgba(0,0,0,.45));animation:flota 7s ease-in-out infinite}
+@keyframes flota{50%{translate:0 -8px}}
+.pelota{position:absolute;bottom:14px;left:-60px;font-size:38px;line-height:1;animation:rodar 22s linear infinite;filter:drop-shadow(0 4px 4px rgba(0,0,0,.5))}
+@keyframes rodar{0%{left:-60px;rotate:0deg}55%{left:calc(100% + 60px);rotate:1080deg}100%{left:calc(100% + 60px);rotate:1080deg}}
+@media (prefers-reduced-motion:reduce){.cami,.pelota{animation:none}.pelota{display:none}}
+#app{position:relative;z-index:1;max-width:480px;margin:0 auto;padding:18px 16px 40px;text-shadow:0 1px 3px rgba(0,0,0,.55)}
+button,input,select,.flip.crew,.turn.now,.vote.sel,.tag,.av{text-shadow:none}
+.volver{color:#ffd23f;text-decoration:none;font-weight:800;display:inline-block;background:rgba(0,0,0,.35);padding:6px 12px;border-radius:20px}
+.qr{display:block;margin:10px auto 6px;width:190px;height:190px;border-radius:14px;background:#fff;padding:6px;border:3px solid #ffd23f}
+.aviso{background:#fff3cd;color:#664d03;text-shadow:none;border-radius:12px;padding:8px 10px;margin:8px 0;font-size:14px;font-weight:600}
+.aviso a{color:#664d03}
+.invite{background:#ffd23f;color:#111;text-shadow:none;border-radius:12px;padding:10px 12px;margin-bottom:12px;font-weight:700;text-align:center}
+h1{margin:6px 0 2px;font-size:30px;text-align:center;letter-spacing:.5px}
+h1 span{color:#ffd23f}
+h2{margin:0 0 10px;font-size:20px}
+.sub{text-align:center;opacity:.95;margin:0 0 18px;font-weight:600}
+.card{background:rgba(6,38,22,.66);border:1px solid rgba(255,255,255,.22);border-radius:18px;padding:16px;margin-bottom:14px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:0 8px 24px rgba(0,0,0,.3)}
+input{width:100%;padding:14px;font-size:18px;border-radius:12px;border:0;margin-bottom:10px;background:#fff;color:#111}
+input.code{text-transform:uppercase;letter-spacing:8px;text-align:center;font-weight:800;font-size:26px}
+button{width:100%;padding:15px;font-size:18px;font-weight:800;border:0;border-radius:14px;margin-top:8px;cursor:pointer;
+ background:#ffd23f;color:#1b1b1b;box-shadow:0 4px 0 #b38f00}
+button:active{transform:translateY(2px);box-shadow:0 2px 0 #b38f00}
+button.sec{background:rgba(255,255,255,.18);color:#fff;box-shadow:none}
+button.red{background:#ff4d5e;color:#fff;box-shadow:0 4px 0 #a82635}
+button:disabled{opacity:.45}
+.err{background:#ff4d5e;color:#fff;padding:10px 12px;border-radius:10px;margin-bottom:10px;font-weight:600}
+.code-big{font-size:52px;font-weight:900;letter-spacing:10px;text-align:center;color:#ffd23f;margin:4px 0}
+.plist{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pl{display:flex;align-items:center;gap:8px;background:rgba(0,0,0,.2);border-radius:12px;padding:8px 10px;font-weight:700;min-width:0}
+.pl .n{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pl.dead{opacity:.4;text-decoration:line-through}
+.av{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-weight:900;color:#111}
+.tag{font-size:11px;background:#ffd23f;color:#111;border-radius:6px;padding:1px 5px;margin-left:auto}
+label.row{display:flex;gap:10px;align-items:center;margin:6px 0;font-weight:600}
+label.row input{width:22px;height:22px;margin:0}
+select{width:100%;padding:12px;font-size:17px;border-radius:12px;border:0;margin-bottom:6px}
+.flip{height:230px;border-radius:22px;display:grid;place-items:center;text-align:center;padding:18px;cursor:pointer;
+ font-weight:900;user-select:none;transition:background .2s}
+.flip.hidden{background:repeating-linear-gradient(45deg,#1d6f50,#1d6f50 14px,#195f45 14px,#195f45 28px);font-size:22px;border:3px dashed #ffd23f}
+.flip.crew{background:#fff;color:#0b3d2e;font-size:34px}
+.flip.imp{background:#ff4d5e;color:#fff;font-size:40px}
+.flip small{display:block;font-size:14px;font-weight:600;opacity:.75;margin-bottom:8px}
+.big{font-size:22px;font-weight:800;text-align:center;margin:8px 0}
+.mini{opacity:.92;font-size:14px;text-align:center}
+.turn{display:flex;align-items:center;gap:10px;padding:10px;border-radius:12px;margin-bottom:6px;background:rgba(0,0,0,.2);font-weight:700}
+.turn.now{background:#ffd23f;color:#111;transform:scale(1.03)}
+.turn.done{opacity:.45}
+.turn .num{width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.25);display:grid;place-items:center;font-size:13px;color:#fff}
+.vote{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:rgba(255,255,255,.14);color:#fff;box-shadow:none;font-size:18px}
+.vote.sel{background:#ffd23f;color:#111}
+.bar{height:10px;background:rgba(255,255,255,.2);border-radius:6px;overflow:hidden;margin-top:4px}
+.bar i{display:block;height:100%;background:#ffd23f}
+.win{font-size:30px;font-weight:900;text-align:center;margin:6px 0}
+.timer{font-size:64px;font-weight:900;color:#ffd23f;font-variant-numeric:tabular-nums;margin:4px 0}
+.timer.low{color:#ff4d5e}
+.snd{position:fixed;z-index:5;bottom:max(12px,env(safe-area-inset-bottom));right:12px;width:46px;height:46px;border-radius:50%;padding:0;margin:0;font-size:22px;background:rgba(0,0,0,.4);box-shadow:none;color:#fff}
+.falta{background:rgba(0,0,0,.35);border-radius:12px;padding:8px;margin-top:8px}
+.modo{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:rgba(255,255,255,.14);color:#fff;box-shadow:none;padding:14px;margin-top:10px}
+.modo .e{font-size:34px}.modo b{display:block;font-size:18px}.modo small{display:block;font-weight:600;opacity:.85;font-size:13.5px;margin-top:2px}
+.chat{display:flex;flex-direction:column;gap:8px;max-height:46vh;overflow-y:auto;padding-right:2px}
+.msg{display:flex;gap:8px;align-items:flex-start}
+.msg .bub{background:rgba(255,255,255,.14);border-radius:4px 14px 14px 14px;padding:8px 11px;min-width:0;overflow-wrap:anywhere}
+.msg .bub b{display:block;font-size:13px;opacity:.85;margin-bottom:2px}
+.msg.yo .bub{background:#ffd23f;color:#111;text-shadow:none}
+.rsep{text-align:center;font-size:12px;font-weight:800;opacity:.75;margin:6px 0 2px;letter-spacing:1px}
+textarea{width:100%;padding:12px;font:600 17px system-ui,sans-serif;border-radius:12px;border:0;resize:none;background:#fff;color:#111;text-shadow:none}
+.cont{text-align:right;font-size:13px;opacity:.85;margin-top:2px}
+.pill{display:inline-block;background:rgba(0,0,0,.25);border-radius:20px;padding:4px 12px;font-size:14px;font-weight:700}
+</style>
+</head>
+<body>
+<div id="cancha"></div>
+<div id="app"></div>
+<button class="snd" id="snd" title="Sonido">🔊</button>
+<script src="../sonidos.js"></script>
+<script>
+const $app = document.getElementById('app');
+
+// ===== Fondo: cancha dibujada + camisetas de cracks (sin fotos, así no hay temas de derechos) =====
+const CRACKS = [ // [apellido, número, color, color de texto, rayas (opcional)]
+  ['MARADONA',10,'#75aadb','#0a2a5c','#fff'],['MESSI',10,'#75aadb','#0a2a5c','#fff'],['RIQUELME',10,'#75aadb','#0a2a5c','#fff'],
+  ['BATISTUTA',9,'#75aadb','#0a2a5c','#fff'],['KEMPES',10,'#75aadb','#0a2a5c','#fff'],
+  ['PELÉ',10,'#ffdf00','#0b7a35'],['GARRINCHA',7,'#ffdf00','#0b7a35'],['ZICO',10,'#ffdf00','#0b7a35'],['SÓCRATES',8,'#ffdf00','#0b7a35'],
+  ['RONALDINHO',10,'#ffdf00','#0b7a35'],['RONALDO',9,'#ffdf00','#0b7a35'],
+  ['FRANCESCOLI',10,'#6cace4','#111'],['FORLÁN',10,'#6cace4','#111'],['SUÁREZ',9,'#6cace4','#111'],['GHIGGIA',7,'#6cace4','#111'],
+  ['OBDULIO',5,'#6cace4','#111'],['RECOBA',20,'#6cace4','#111'],['CAVANI',21,'#6cace4','#111'],['ABREU',13,'#6cace4','#111'],['SCHIAFFINO',10,'#6cace4','#111'],
+  ['CRUYFF',14,'#ff7f00','#111'],['ZIDANE',10,'#1d3f8f','#fff'],['HENRY',14,'#1d3f8f','#fff'],
+  ['EUSÉBIO',10,'#c8102e','#fff'],['CRISTIANO',7,'#c8102e','#fff'],['PUSKÁS',10,'#c8102e','#fff'],['ZAMORANO',9,'#d52b1e','#fff'],
+  ['BECKENBAUER',5,'#f4f4f4','#111'],['BAGGIO',10,'#1f6fd1','#fff'],['TOTTI',10,'#1f6fd1','#fff'],['PIRLO',21,'#1f6fd1','#fff'],
+  ['VALDERRAMA',10,'#fcd116','#0b2a6f'],['HIGUITA',1,'#2c2c2c','#fcd116'],['CHILAVERT',1,'#2c2c2c','#fff'],['YASHIN',1,'#111','#fff'],
+];
+function campoSVG(hor) {
+  // cancha vertical de 100x160; la horizontal es la misma girada
+  let rayas = '';
+  for (let i = 0; i < 16; i++) rayas += `<rect x="-20" y="${i*10}" width="140" height="10" fill="${i%2?'#16773f':'#1b8a4a'}"/>`;
+  const L = `fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2" vector-effect="non-scaling-stroke"`;
+  const arco = y => `<rect x="42" y="${y}" width="16" height="3" ${L}/>`;
+  const area = (y, d) => `<rect x="22" y="${d>0?5:133}" width="56" height="22" ${L}/><rect x="36" y="${d>0?5:147}" width="28" height="8" ${L}/>
+    <circle cx="50" cy="${d>0?21:139}" r=".7" fill="#fff" fill-opacity=".6"/>
+    <path d="M41 ${d>0?27:133} A10 10 0 0 ${d>0?0:1} 59 ${d>0?27:133}" ${L}/>`;
+  const g = `${rayas}<rect x="5" y="5" width="90" height="150" ${L}/><line x1="5" y1="80" x2="95" y2="80" ${L}/>
+    <circle cx="50" cy="80" r="12" ${L}/><circle cx="50" cy="80" r=".8" fill="#fff" fill-opacity=".6"/>
+    ${area(0,1)}${area(0,-1)}${arco(2)}${arco(155)}
+    <path d="M5 8 A3 3 0 0 0 8 5 M92 5 A3 3 0 0 0 95 8 M95 152 A3 3 0 0 0 92 155 M8 155 A3 3 0 0 0 5 152" ${L}/>`;
+  return hor
+    ? `<svg class="campo h" viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><g transform="translate(160,0) rotate(90)">${g}</g></svg>`
+    : `<svg class="campo v" viewBox="0 0 100 160" preserveAspectRatio="xMidYMid slice">${g}</svg>`;
+}
+function camisetaSVG([nom, num, col, txt, raya]) {
+  const id = 'r' + Math.random().toString(36).slice(2, 7);
+  const fill = raya ? `url(#${id})` : col;
+  const fs = Math.min(13, 120 / nom.length);
+  return `<svg viewBox="0 0 100 100" width="100%" height="100%">
+    ${raya ? `<defs><pattern id="${id}" width="20" height="100" patternUnits="userSpaceOnUse"><rect width="20" height="100" fill="${col}"/><rect x="10" width="10" height="100" fill="${raya}"/></pattern></defs>` : ''}
+    <path d="M32 6 L16 12 L1 30 L15 43 L23 36 L23 96 L77 96 L77 36 L85 43 L99 30 L84 12 L68 6 Q50 20 32 6 Z" fill="${fill}" stroke="rgba(0,0,0,.35)" stroke-width="1.5"/>
+    <text x="50" y="40" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="${fs}" fill="${txt}" ${raya?'stroke="#fff" stroke-width=".4"':''}>${nom}</text>
+    <text x="50" y="82" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="38" fill="${txt}" ${raya?'stroke="#fff" stroke-width=".8"':''}>${num}</text></svg>`;
+}
+function armarFondo() {
+  const W = innerWidth, H = innerHeight;
+  const cols = Math.max(2, Math.round(W / 190)), filas = Math.max(3, Math.round(H / 210));
+  const lista = CRACKS.slice().sort(() => Math.random() - .5);
+  let html = campoSVG(false) + campoSVG(true), k = 0;
+  for (let f = 0; f < filas; f++) for (let c = 0; c < cols; c++) {
+    if (k >= lista.length) break;
+    const t = 80 + Math.random() * 40, cw = W / cols, ch = H / filas;
+    const x = c * cw + Math.random() * Math.max(0, cw - t), y = f * ch + Math.random() * Math.max(0, ch - t);
+    const rot = (Math.random() * 36 - 18).toFixed(0), del = (-Math.random() * 7).toFixed(1);
+    html += `<div class="cami" style="left:${(x / W * 100).toFixed(1)}%;top:${(y / H * 100).toFixed(1)}%;width:${t}px;height:${t}px;rotate:${rot}deg;animation-delay:${del}s">${camisetaSVG(lista[k++])}</div>`;
+  }
+  html += '<div class="pelota">⚽</div>';
+  document.getElementById('cancha').innerHTML = html;
+}
+armarFondo();
+let fondoW = innerWidth, fondoT = null;
+addEventListener('resize', () => { clearTimeout(fondoT); fondoT = setTimeout(() => {
+  if (Math.abs(innerWidth - fondoW) > 80) { fondoW = innerWidth; armarFondo(); } }, 300); });
+
+// ===== Enlace + QR para invitar a la sala =====
+let LAN = null; // dirección de red de la PC servidor (la manda INICIAR_JUEGOS.bat)
+const invitacion = (new URLSearchParams(location.search).get('sala') || '').toUpperCase().replace(/[^A-Z]/g, '').slice(0, 4);
+if (invitacion) history.replaceState(null, '', location.pathname);
+const baseUrl = () => (LAN ? LAN.replace(/\/$/, '') : location.origin);
+const linkSala = () => baseUrl() + location.pathname + '?sala=' + S.code;
+const qrSrc = () => 'https://api.qrserver.com/v1/create-qr-code/?size=300x300&margin=6&data=' + encodeURIComponent(linkSala());
+async function compartir() {
+  const url = linkSala();
+  try {
+    if (navigator.share) { await navigator.share({title: 'Impostores de Fútbol', text: 'Sumate a mi sala ' + S.code, url}); return; }
+    await navigator.clipboard.writeText(url); alert('Enlace copiado');
+  } catch (e) { if (e && e.name !== 'AbortError') prompt('Copiá este enlace:', url); }
+}
+const COLORES = ['#ffd23f','#4dd0e1','#ff8a65','#ba68c8','#81c784','#f06292','#90caf9','#ffb74d','#a1887f','#aed581'];
+let ses = null;          // {code,pid,token}
+try { ses = JSON.parse(localStorage.getItem('imp_ses')); } catch(e){}
+// Si escaneó el QR de otra sala, deja la sala vieja y entra a la nueva
+if (invitacion && ses && ses.code !== invitacion) { localStorage.removeItem('imp_ses'); ses = null; }
+let S = null, firma = '', error = '', mostrar = false, pollTimer = null, ocupado = false;
+
+let offset = 0;
+function tickReloj() {
+  const el = document.getElementById('timer'); if (!el) return;
+  const rest = Math.max(0, Math.ceil(+el.dataset.end - (Date.now() / 1000 + offset)));
+  el.textContent = Math.floor(rest / 60) + ':' + String(rest % 60).padStart(2, '0');
+  el.classList.toggle('low', rest <= 20);
+}
+setInterval(tickReloj, 250);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const color = id => COLORES[(parseInt(String(id).replace(/\D/g,'').slice(0,3)||'0',10)) % COLORES.length];
+const av = p => `<span class="av" style="background:${color(p.id)}">${esc(p.name.charAt(0).toUpperCase())}</span>`;
+
+async function api(a, datos = {}, usarSes = true) {
+  const body = usarSes && ses ? {code: ses.code, pid: ses.pid, token: ses.token, ...datos} : datos;
+  const r = await fetch('api.php?a=' + a, {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(body)});
+  const j = await r.json();
+  if (!r.ok) throw new Error(j.error || 'Error');
+  return j;
+}
+async function accion(a, datos) {
+  if (ocupado) return; ocupado = true; error = '';
+  try { await api(a, datos); await refrescar(true); }
+  catch (e) { error = e.message; render(true); }
+  ocupado = false;
+}
+function guardar(j) { ses = {code: j.code, pid: j.pid, token: j.token}; localStorage.setItem('imp_ses', JSON.stringify(ses)); }
+function salir() { localStorage.removeItem('imp_ses'); ses = null; S = null; clearInterval(pollTimer); firma = ''; mostrar = false; render(true); }
+
+let eligiendo = false;
+function crear() {
+  if (!document.getElementById('nom').value.trim()) { error = 'Poné tu nombre'; render(true); return; }
+  error = ''; eligiendo = true; render(true);
+}
+async function crearCon(chat) {
+  const name = localStorage.getItem('imp_nom') || '';
+  try { guardar(await api('create', {name, chat}, false)); eligiendo = false; empezarPoll(); } catch (e) { error = e.message; eligiendo = false; render(true); }
+}
+async function unirse() {
+  const name = document.getElementById('nom').value, code = document.getElementById('cod').value;
+  try { guardar(await api('join', {name, code}, false)); empezarPoll(); } catch (e) { error = e.message; render(true); }
+}
+
+function empezarPoll() { clearInterval(pollTimer); refrescar(); pollTimer = setInterval(refrescar, 1000); }
+async function refrescar(forzar) {
+  if (!ses) return;
+  try {
+    const nuevo = await api('state');
+    offset = nuevo.now - Date.now() / 1000;
+    delete nuevo.now;
+    const f = JSON.stringify(nuevo);
+    if (nuevo.phase !== (S && S.phase) || nuevo.round !== (S && S.round)) { mostrar = false; if (S) sonidoFase(nuevo); }
+    else if (S && S.chat && nuevo.chat && nuevo.chat.length > S.chat.length && nuevo.chat[nuevo.chat.length - 1].id !== S.meId) Sonidos.mensaje();
+    S = nuevo;
+    if (f !== firma || forzar) { firma = f; render(true); tickReloj(); }
+  } catch (e) {
+    if (/no existe|autorizado/i.test(e.message)) { error = 'La sala ya no existe'; salir(); }
+  }
+}
+
+// Sonidos según lo que pasa en la partida
+function sonidoFase(n) {
+  if (n.phase === 'reveal' || n.phase === 'pistas') Sonidos.silbato();
+  else if (n.phase === 'round') (S.phase === 'pistas' ? Sonidos.pitoCorto : Sonidos.silbato)();
+  else if (n.phase === 'result') (n.result && n.result.wasImpostor ? Sonidos.gol : Sonidos.error)();
+  else if (n.phase === 'end') (n.winner === 'jugadores' ? Sonidos.atrapado : Sonidos.impostorGana)();
+}
+// Ruidito en cada botón que se toca
+document.addEventListener('click', e => {
+  const b = e.target.closest('button, a'); if (!b || b.id === 'snd') return;
+  if (b.classList.contains('vote')) Sonidos.voto(); else Sonidos.click();
+});
+const sndBtn = document.getElementById('snd');
+sndBtn.textContent = Sonidos.on ? '🔊' : '🔇';
+sndBtn.addEventListener('click', () => { sndBtn.textContent = Sonidos.toggle() ? '🔊' : '🔇'; Sonidos.click(); });
+
+const errHtml = () => error ? `<div class="err">${esc(error)}</div>` : '';
+const titulo = '<p style="margin:0"><a href="../" class="volver">🏠 Menú principal</a></p><h1>⚽ Impostores <span>de Fútbol</span></h1>';
+
+function render() {
+  if (!ses || !S) {
+    if (eligiendo) {
+      $app.innerHTML = titulo + errHtml() + `<div class="card"><h2>¿Cómo van a jugar?</h2>
+        <button class="modo" onclick="crearCon(false)"><span class="e">📍</span><span><b>Todos juntos</b><small>En la misma casa y el mismo WiFi. Las pistas se dicen en voz alta.</small></span></button>
+        <button class="modo" onclick="crearCon(true)"><span class="e">💬</span><span><b>Cada uno en su casa</b><small>Chat en vivo: cada ronda todos escriben una pista de hasta 120 letras y después votan.</small></span></button>
+        </div><button class="sec" onclick="eligiendo=false;render()">Volver</button>`;
+      return;
+    }
+    $app.innerHTML = titulo + '<p class="sub">Adiviná quién no conoce al crack</p>' + errHtml() +
+      (invitacion ? `<div class="invite">⚽ Te invitaron a la sala <b>${esc(invitacion)}</b>. Poné tu nombre y tocá “Unirme”.</div>` : '') + `
+      <div class="card">
+        <input id="nom" placeholder="Tu nombre" maxlength="14" autocomplete="off" value="${esc(localStorage.getItem('imp_nom')||'')}" oninput="localStorage.setItem('imp_nom',this.value)">
+        <button onclick="crear()">Crear sala</button>
+      </div>
+      <div class="card">
+        <input id="cod" class="code" placeholder="CÓDIGO" maxlength="4" autocomplete="off" value="${esc(invitacion)}">
+        <button class="sec" onclick="unirse()">Unirme a una sala</button>
+      </div>`;
+    return;
+  }
+  const f = {lobby, reveal, pistas: fPistas, round: fRonda, result, end}[S.phase];
+  const ta = document.getElementById('pista'), guardado = ta ? {v: ta.value, foco: document.activeElement === ta, pos: ta.selectionStart} : null;
+  const ch = document.getElementById('chat'), abajo = !ch || ch.scrollTop + ch.clientHeight >= ch.scrollHeight - 30;
+  $app.innerHTML = titulo + errHtml() + (f ? f() : '');
+  const ta2 = document.getElementById('pista');
+  if (ta2 && guardado) { ta2.value = guardado.v; contar(ta2); if (guardado.foco) { ta2.focus(); ta2.setSelectionRange(guardado.pos, guardado.pos); } }
+  const ch2 = document.getElementById('chat'); if (ch2 && abajo) ch2.scrollTop = ch2.scrollHeight;
+}
+
+function listaJug(conVoto) {
+  return `<div class="plist">` + S.players.map(p =>
+    `<div class="pl ${p.alive ? '' : 'dead'}">${av(p)}<span class="n">${esc(p.name)}</span>${p.host ? '<span class="tag">👑</span>' : ''}${conVoto && p.alive && p.voted ? '<span class="tag">✔</span>' : ''}</div>`).join('') + `</div>`;
+}
+
+function lobby() {
+  const n = S.players.length, st = S.settings;
+  const k = st.mode === 'auto' ? S.autoCount : (st.mode === 'sorpresa' ? null : Math.min(+st.mode, S.maxCount));
+  let ajustes = '';
+  if (S.isHost) {
+    ajustes = `<div class="card"><h2>⚙️ Impostores</h2>
+      <select onchange="cambiarAjustes()" id="modo">
+        <option value="auto" ${st.mode==='auto'?'selected':''}>Automático (1 cada 6-7 jugadores)</option>
+        <option value="1" ${st.mode==='1'?'selected':''}>Siempre 1</option>
+        <option value="2" ${st.mode==='2'?'selected':''}>Siempre 2</option>
+        <option value="3" ${st.mode==='3'?'selected':''}>Siempre 3</option>
+        <option value="4" ${st.mode==='4'?'selected':''}>Siempre 4</option>
+        <option value="sorpresa" ${st.mode==='sorpresa'?'selected':''}>Sorpresa (nadie sabe cuántos hay)</option>
+      </select>
+      <h2 style="margin-top:12px">⏱️ Tiempo por ronda</h2>
+      <select onchange="cambiarAjustes()" id="rsecs">
+        ${[90,120,180,240,300].map(x => `<option value="${x}" ${st.roundSecs===x?'selected':''}>${x/60} min${x===90?' (1:30)':''}${x===180?' (recomendado)':''}</option>`).join('')}
+      </select>
+      <p class="mini" style="margin:0 0 6px">Si votan todos antes, la ronda termina enseguida.</p>
+      <label class="row"><input type="checkbox" id="know" ${st.know?'checked':''} onchange="cambiarAjustes()"> Los impostores se conocen entre sí</label>
+      <label class="row"><input type="checkbox" id="chatOn" ${st.chat?'checked':''} onchange="cambiarAjustes()"> 💬 Chat en vivo (cada uno juega desde su casa)</label>
+      <p class="mini">${k ? `Con ${n} jugador${n===1?'':'es'}: <b>${k}</b> impostor${k===1?'':'es'}` : 'Con modo sorpresa puede haber de 1 a ' + S.maxCount}</p></div>
+      <button onclick="accion('start')" ${n<3?'disabled':''}>▶ Empezar partida${n>=3?` con ${n}`:''}</button>
+      ${n<3?`<p class="mini falta">Mínimo 3 jugadores: falta${3-n===1?'':'n'} <b>${3-n}</b> más</p>`:''}`;
+  } else {
+    ajustes = `<p style="text-align:center"><span class="pill">${st.chat ? '💬 Con chat en vivo: cada uno desde su casa' : '📍 Todos juntos: pistas en voz alta'}</span></p><p class="big">Esperando que el anfitrión empiece…</p>`;
+  }
+  const avisoLocal = LAN && /^(localhost|127\.|\[::1\])/.test(location.hostname)
+    ? `<div class="aviso">⚠️ Abriste el juego con <b>localhost</b>. El QR igual apunta a <a href="${esc(LAN)}">${esc(LAN)}</a>, que es la dirección que tienen que usar tus amigos.</div>` : '';
+  return `<div class="card" style="text-align:center"><p class="mini" style="margin:0">Código de la sala</p><div class="code-big">${S.code}</div>
+    <img class="qr" src="${qrSrc()}" alt="QR para entrar a la sala" onerror="this.style.display='none'">
+    <p class="mini" style="margin:0">Escaneen el QR con la cámara o entren con el código (mismo WiFi)</p>${avisoLocal}
+    <button class="sec" onclick="compartir()">🔗 Compartir enlace</button></div>
+    <div class="card"><h2>Jugadores (${n}/20)</h2>${listaJug()}</div>${ajustes}
+    <button class="sec" onclick="salir()">Salir</button>`;
+}
+function cambiarAjustes() {
+  accion('settings', {mode: document.getElementById('modo').value, know: document.getElementById('know').checked, chat: document.getElementById('chatOn').checked, roundSecs: +document.getElementById('rsecs').value});
+}
+
+function cartel() {
+  const cuantos = S.impostorCountShown;
+  return cuantos ? `<span class="pill">🕵️ ${cuantos} impostor${cuantos===1?'':'es'} en juego</span>` : `<span class="pill">🕵️ Puede haber más de un impostor</span>`;
+}
+
+function reveal() {
+  const yo = S.me, listos = S.players.filter(p => p.seen).length;
+  let c;
+  if (!mostrar) c = `<div class="flip hidden" onclick="verCarta()">👆<br>Tocá para ver tu carta<br><small>Que nadie mire tu pantalla</small></div>`;
+  else if (yo.role === 'impostor') c = `<div class="flip imp" onclick="ocultarCarta()"><div><small>Tu carta</small>🕵️ IMPOSTOR${S.mates ? `<small style="margin-top:10px">Tus cómplices: ${S.mates.map(esc).join(', ')}</small>` : ''}</div></div>`;
+  else c = `<div class="flip crew" onclick="ocultarCarta()"><div><small>El jugador es</small>${esc(yo.word)}</div></div>`;
+  return `<div style="text-align:center;margin-bottom:10px">${cartel()}</div>${c}
+    <p class="mini" style="margin-top:10px">${mostrar ? 'Tocá la carta para taparla' : ''}</p>
+    <div class="card"><b>${listos}/${S.players.length}</b> ya vieron su carta</div>
+    ${S.isHost ? `<button onclick="accion('clues')">Empezar las pistas ▶</button>` : '<p class="mini">El anfitrión arranca cuando todos hayan mirado</p>'}`;
+}
+function verCarta() { mostrar = true; Sonidos.carta(); accion('seen'); render(); }
+function ocultarCarta() { mostrar = false; render(); }
+
+function chatHtml(soloRonda) {
+  const porId = Object.fromEntries(S.players.map(p => [p.id, p]));
+  let html = '', r = null;
+  for (const m of S.chat) {
+    if (soloRonda && m.r !== S.sub) continue;
+    if (m.r !== r) { r = m.r; html += `<div class="rsep">— RONDA ${r} —</div>`; }
+    const p = porId[m.id] || {id: m.id, name: '?'};
+    html += `<div class="msg ${m.id === S.meId ? 'yo' : ''}">${av(p)}<div class="bub"><b>${esc(p.name)}</b>${esc(m.text)}</div></div>`;
+  }
+  return html || '<p class="mini" style="margin:0">Todavía nadie mandó su pista</p>';
+}
+function contar(el) { const c = document.getElementById('cont'); if (c) c.textContent = el.value.length + '/120'; }
+async function mandarPista() {
+  const el = document.getElementById('pista'); const text = el.value.trim();
+  if (!text) { error = 'Escribí tu pista'; render(true); return; }
+  el.value = ''; await accion('pista', {text});
+}
+function fPistas() {
+  const vivos = S.players.filter(p => p.alive), mandaron = vivos.filter(p => p.sent).length;
+  const yo = S.players.find(p => p.id === S.meId);
+  const miCarta = !S.me.alive ? '<div class="card">Estás eliminado, mirá cómo sigue 👀</div>'
+    : (S.me.role === 'impostor'
+      ? `<div class="card" style="background:#ff4d5e55">🕵️ Sos <b>IMPOSTOR</b>${S.mates ? ' · cómplices: ' + S.mates.map(esc).join(', ') : ''}. Escribí algo que suene creíble.</div>`
+      : `<div class="card">⚽ El jugador es: <b>${esc(S.me.word)}</b></div>`);
+  const caja = !S.me.alive ? '' : (yo && yo.sent
+    ? `<p class="big">✔ Pista enviada. Esperando a los demás (${mandaron}/${vivos.length})</p>`
+    : `<div class="card"><h2>✍️ Tu pista</h2>
+        <textarea id="pista" rows="2" maxlength="120" placeholder="Una pista sin decir el nombre…" oninput="contar(this)" onkeydown="if(event.key==='Enter'){event.preventDefault();mandarPista()}"></textarea>
+        <div class="cont" id="cont">0/120</div>
+        <button onclick="mandarPista()">Enviar pista 💬</button></div>`);
+  return `<div style="text-align:center"><div class="timer" id="timer" data-end="${S.deadline}">--:--</div>${cartel()}</div>
+    <p class="mini">Ronda ${S.sub}: cada uno manda <b>una</b> pista de hasta 120 letras. Cuando todos la mandan (o se acaba el tiempo) se pasa a votar.</p>
+    ${miCarta}${caja}
+    <div class="card"><h2>💬 Pistas (${mandaron}/${vivos.length})</h2><div class="chat" id="chat">${chatHtml(false)}</div></div>
+    ${S.isHost ? `<button class="sec" onclick="accion('avotar')">Pasar a votar ahora</button>` : ''}`;
+}
+
+function fRonda() {
+  const porId = Object.fromEntries(S.players.map(p => [p.id, p]));
+  const vivos = S.players.filter(p => p.alive), votaron = vivos.filter(p => p.voted).length;
+  const orden = S.order.map((id, i) => {
+    const p = porId[id];
+    return `<div class="turn"><span class="num">${i+1}</span>${av(p)}<span>${esc(p.name)}</span></div>`;
+  }).join('');
+  const miCarta = !S.me.alive ? '<div class="card">Estás eliminado, mirá cómo sigue 👀</div>'
+    : (S.me.role === 'impostor'
+      ? `<div class="card" style="background:#ff4d5e55">🕵️ Sos <b>IMPOSTOR</b>${S.mates ? ' · cómplices: ' + S.mates.map(esc).join(', ') : ''}</div>`
+      : `<div class="card">⚽ El jugador es: <b>${esc(S.me.word)}</b></div>`);
+  const botones = !S.me.alive ? '' : vivos.filter(p => p.id !== S.meId).map(p =>
+    `<button class="vote ${S.myVote===p.id?'sel':''}" onclick="accion('vote',{target:'${p.id}'})">${av(p)}${esc(p.name)}${S.myVote===p.id?' ✔':''}</button>`).join('');
+  return `<div style="text-align:center"><div class="timer" id="timer" data-end="${S.deadline}">--:--</div>${cartel()}</div>
+    <p class="mini">${S.settings.chat ? 'Leé las pistas y votá quién te parece el impostor.' : 'Tiren una pista cada uno, sin nombrar al jugador. Cuando estén seguros, voten.'} Si votan todos, la ronda termina antes.</p>
+    ${miCarta}
+    ${S.settings.chat ? `<div class="card"><h2>💬 Pistas de esta ronda</h2><div class="chat" id="chat">${chatHtml(true)}</div></div>` : `<div class="card"><h2>🗣️ Orden sugerido</h2>${orden}</div>`}
+    <h2>🗳️ ¿Quién es el impostor?</h2>
+    ${botones}
+    <div class="card" style="margin-top:14px">Votaron <b>${votaron}/${vivos.length}</b>${listaJug(true)}</div>
+    ${S.isHost ? `<button class="sec" onclick="accion('close')">Cerrar ronda ahora</button>` : ''}`;
+}
+
+function result() {
+  const r = S.result, porId = Object.fromEntries(S.players.map(p => [p.id, p]));
+  const max = Math.max(1, ...Object.values(r.counts));
+  const barras = Object.entries(r.counts).sort((a,b) => b[1]-a[1]).map(([id,c]) =>
+    `<div style="margin:8px 0"><b>${esc(porId[id].name)}</b> · ${c} voto${c===1?'':'s'}<div class="bar"><i style="width:${c/max*100}%"></i></div></div>`).join('');
+  let titulo2;
+  if (r.out) { const p = porId[r.out];
+    titulo2 = `<div class="win">${esc(p.name)} fue expulsado</div><p class="big">${r.wasImpostor ? '🎯 ¡Era IMPOSTOR!' : '😬 Era inocente…'}</p>`;
+  } else titulo2 = `<div class="win">¡Empate!</div><p class="big">Nadie fue expulsado</p>`;
+  const vivos = S.players.filter(p => p.alive);
+  return `${titulo2}<div class="card">${barras}</div>
+    <p class="mini">Quedan ${vivos.length} en juego</p>
+    ${S.isHost ? `<button onclick="accion('continue')">Otra ronda de pistas ▶</button>` : '<p class="mini">Esperando al anfitrión…</p>'}`;
+}
+
+function end() {
+  const gan = S.winner === 'jugadores';
+  const eraImp = S.me.role === 'impostor';
+  const yoGano = gan !== eraImp;
+  const r = S.result, porId = Object.fromEntries(S.players.map(p => [p.id, p]));
+  const ultimo = r && r.out ? `<p class="mini">Última votación: ${esc(porId[r.out].name)} ${r.wasImpostor ? 'era impostor' : 'era inocente'}.</p>` : '';
+  return `<div class="win">${gan ? `🚨 ¡Atraparon al impostor${S.impostors.length===1?'':'es'}!` : '🕵️ ¡Ganaron los impostores!'}</div>
+    ${gan ? '' : '<p class="mini">Quedaron tantos impostores como jugadores normales</p>'}
+    <p class="big">${yoGano ? '¡Ganaste! 🎉' : 'Esta vez no 😅'}</p>
+    <div class="card"><p class="mini" style="margin:0">El jugador era</p><div class="big" style="font-size:30px;color:#ffd23f">${esc(S.word)}</div>
+    <p class="mini" style="margin:8px 0 0">Impostor${S.impostors.length===1?'':'es'}: <b>${S.impostors.map(esc).join(', ')}</b></p>${ultimo}</div>
+    ${S.settings.chat && S.chat.length ? `<div class="card"><h2>💬 Todas las pistas</h2><div class="chat">${chatHtml(false)}</div></div>` : ''}
+    ${S.isHost ? `<button onclick="accion('again')">🔄 Jugar otra vez</button>` : '<p class="mini">El anfitrión puede armar otra partida</p>'}
+    <button class="sec" onclick="salir()">Salir de la sala</button>`;
+}
+
+render();
+if (ses) empezarPoll();
+api('config', {}, false).then(c => { LAN = c.lan || null; if (S && S.phase === 'lobby') render(); }).catch(() => {});
+if (invitacion && !ses) { const n = document.getElementById('nom'); if (n && !n.value) n.focus(); }
+</script>
+</body>
+</html>
