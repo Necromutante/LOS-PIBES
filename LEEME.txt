@@ -1,0 +1,13 @@
+JUEGOS CON AMIGOS (Trivia entre Amigos + Impostores de Futbol)
+
+1) Primera vez: clic derecho en PERMITIR_FIREWALL.bat > Ejecutar como administrador.
+2) Doble clic en INICIAR_JUEGOS.bat y dejar la ventana abierta.
+   La primera vez copia solo el PHP y la trivia desde la carpeta TriviaAmigos del Escritorio.
+3) Los celulares (mismo WiFi) abren la direccion que muestra la ventana, ej. http://192.168.1.7:8080
+4) En el menu eligen Trivia o Impostores, y despues crean o se unen a una sala.
+
+Carpetas: trivia/ (la trivia), impostores/ (Impostores de Futbol), php/ (se copia sola).
+Para editar preguntas de la trivia: trivia/preguntas/*.json
+Lista de futbolistas de Impostores: impostores/jugadores.json
+Impostores: ronda de 3 min (configurable); si votan todos antes, termina enseguida.
+Impostores automaticos: 1 hasta 9 jugadores, 2 de 10 a 16, 3 desde 17.

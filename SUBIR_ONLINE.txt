@@ -1,0 +1,40 @@
+SUBIR LOS JUEGOS A INTERNET (gratis, sin comprar dominio)
+
+Vas a usar dos sitios gratis:
+  - GitHub: guarda los archivos del juego.
+  - Render: los hace funcionar en internet con una direccion tipo
+    https://juegos-amigos.onrender.com
+
+PASO 1. GitHub (guardar los archivos)
+  1) Entra a https://github.com y crea una cuenta (Sign up).
+  2) Arriba a la derecha: "+" > "New repository".
+     Nombre: juegos-amigos. Dejalo en Private o Public (los dos sirven).
+     Clic en "Create repository".
+  3) En la pagina que aparece, clic en "uploading an existing file".
+  4) Abri la carpeta JuegosAmigos del Escritorio, selecciona TODO MENOS
+     la carpeta "php" (es muy pesada y online no hace falta) y arrastralo
+     a la pagina de GitHub. Tienen que ir: Dockerfile, .dockerignore,
+     router.php, index.html, sonidos.js y las carpetas trivia e impostores.
+  5) Espera que suba todo y clic en "Commit changes".
+
+PASO 2. Render (ponerlo online)
+  1) Entra a https://render.com > "Get Started" > entra con tu cuenta de GitHub.
+  2) "New +" > "Web Service" > elegi el repositorio juegos-amigos
+     (si no aparece, toca "Configure account" y dale permiso a ese repositorio).
+  3) Language / Runtime: Docker. Region: la que sea (Ohio o Virginia van bien).
+     Instance Type: Free. Clic en "Deploy Web Service".
+  4) Espera 3 a 5 minutos hasta que diga "Live". Arriba aparece tu direccion
+     (https://algo.onrender.com). Esa direccion se la pasas a tus amigos.
+
+COMO SE USA
+  - El plan gratis "se duerme" si nadie entra durante 15 minutos.
+    El primero que entra espera aprox. 1 minuto a que despierte.
+    Consejo: abrilo vos un rato antes de jugar.
+  - Si se duerme, las salas que habia se borran (se crean de nuevo en segundos).
+  - En impostores usen el modo "chat en vivo" para jugar cada uno desde su casa.
+
+CAMBIOS DESPUES
+  - Si cambias algo (preguntas, jugadores, etc.), subi el archivo cambiado a
+    GitHub igual que en el paso 1 (Add file > Upload files) y Render se
+    actualiza solo en unos minutos.
+  - INICIAR_JUEGOS.bat sigue funcionando igual para jugar en casa por WiFi.

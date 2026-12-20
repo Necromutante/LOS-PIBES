@@ -1,0 +1,8 @@
+php/
+*.bat
+*.ps1
+pruebas/
+trivia/data/*
+impostores/salas/*
+LEEME.txt
+SUBIR_ONLINE.txt
