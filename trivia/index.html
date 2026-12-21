@@ -202,6 +202,64 @@ button:disabled{filter:grayscale(.6) opacity(.6);cursor:not-allowed}
 @keyframes slideL{from{transform:translateX(-60vw)}}
 @keyframes slideR{from{transform:translateX(60vw)}}
 .duelhead{background:#e11d48!important}
+/* ---- Inicio retro (mismo estilo que el menú principal) ---- */
+#fx{display:none;position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+#app{position:relative}
+html.retro{background:#12062e}
+html.retro body{color:#fff;background:linear-gradient(180deg,#12062e 0%,#2a0b5c 45%,#6b1a7a 72%,#ff5f8a 100%) fixed}
+html.retro #fx{display:block}
+#fx .estrellas{position:absolute;inset:0 0 40% 0;background:
+ radial-gradient(1.5px 1.5px at 12% 18%,#fff9,transparent),radial-gradient(1px 1px at 30% 8%,#fff8,transparent),
+ radial-gradient(1.5px 1.5px at 52% 22%,#fffa,transparent),radial-gradient(1px 1px at 70% 12%,#fff7,transparent),
+ radial-gradient(1.5px 1.5px at 88% 28%,#fff9,transparent),radial-gradient(1px 1px at 8% 40%,#fff6,transparent),
+ radial-gradient(1px 1px at 62% 38%,#fff6,transparent),radial-gradient(1.5px 1.5px at 40% 33%,#fff8,transparent);
+ animation:titila 4s ease-in-out infinite alternate}
+@keyframes titila{to{opacity:.45}}
+#fx .sol{position:absolute;left:50%;bottom:34%;width:min(96vw,560px);aspect-ratio:1;transform:translate(-50%,50%);border-radius:50%;
+ background:linear-gradient(180deg,#ffe259 0%,#ff9a3c 45%,#ff3c8e 100%);
+ -webkit-mask:linear-gradient(180deg,#000 0 30%,transparent 30%),repeating-linear-gradient(180deg,#000 0 12px,transparent 12px 19px);
+ mask:linear-gradient(180deg,#000 0 30%,transparent 30%),repeating-linear-gradient(180deg,#000 0 12px,transparent 12px 19px);
+ filter:drop-shadow(0 0 40px #ff4fa3)}
+#fx .piso{position:absolute;left:-50%;right:-50%;bottom:0;height:34%;transform-origin:50% 0;transform:perspective(260px) rotateX(60deg);
+ background:repeating-linear-gradient(90deg,#ff4fd8 0 2px,transparent 2px 60px),repeating-linear-gradient(180deg,#ff4fd8 0 2px,transparent 2px 60px),linear-gradient(180deg,#2a0b5c,#12062e);
+ animation:avanza 1.4s linear infinite}
+@keyframes avanza{to{background-position:0 0,0 60px,0 0}}
+#fx .horizonte{position:absolute;left:0;right:0;bottom:34%;height:3px;background:#ff8ae6;box-shadow:0 0 18px 4px #ff4fd8}
+#fx .flota{position:absolute;font-size:28px;opacity:.9;animation:sube 9s ease-in-out infinite;filter:drop-shadow(0 6px 10px #0008)}
+@keyframes sube{50%{transform:translateY(-18px) rotate(10deg)}}
+
+#s-home .rtit{text-align:center;margin:18px 0 6px;line-height:.95}
+#s-home .rtit small{display:block;font:800 14px/1 "Segoe UI",system-ui,sans-serif;letter-spacing:5px;color:#7df9ff;text-shadow:0 0 10px #00e5ff;margin-bottom:12px}
+#s-home .rtit b{display:block;font:900 clamp(38px,12.5vw,58px)/.95 "Arial Black","Segoe UI Black",Impact,sans-serif;letter-spacing:1px;
+ background:linear-gradient(180deg,#fff 0%,#ffe1ff 40%,#ff6ad5 62%,#c774e8 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
+ filter:drop-shadow(0 3px 0 #3b0a6b) drop-shadow(0 0 16px #ff4fd8aa);animation:latido 2.4s ease-in-out infinite}
+@keyframes latido{50%{transform:scale(1.035)}}
+#s-home p.rsub{text-align:center;margin:12px 0 22px;font-weight:700;font-size:17px;color:#ffd6f6;text-shadow:0 2px 8px #000a}
+#s-home button.neo{position:relative;overflow:hidden;display:flex;align-items:center;gap:14px;text-align:left;color:#fff;
+ border-radius:24px;padding:14px 16px;margin:0 0 18px;min-height:96px;font:900 21px/1.05 "Arial Black","Segoe UI Black",sans-serif;text-shadow:0 2px 0 #0004;
+ box-shadow:0 7px 0 var(--sh),0 16px 34px #0007,inset 0 2px 0 #fff5;transition:transform .1s,box-shadow .1s}
+#s-home button.neo:active{transform:translateY(6px);box-shadow:0 1px 0 var(--sh),0 8px 18px #0007,inset 0 2px 0 #fff5}
+#s-home button.neo::after{content:"";position:absolute;top:-60%;left:-40%;width:40%;height:220%;background:linear-gradient(90deg,transparent,#ffffff40,transparent);
+ transform:rotate(20deg);animation:brillo 4.5s ease-in-out infinite;pointer-events:none}
+#s-home button.neo.j::after{animation-delay:2.2s}
+@keyframes brillo{0%,60%{left:-40%}100%{left:130%}}
+#s-home button.neo.c{background:linear-gradient(135deg,#7b2ff7 0%,#c13bf5 55%,#f107a3 100%);--sh:#4a0f8f}
+#s-home button.neo.j{background:linear-gradient(135deg,#ff9a3c 0%,#ff5f6d 55%,#ff3c8e 100%);--sh:#9c1f4f}
+#s-home button.neo .ic{flex:none;width:66px;height:66px;border-radius:20px;display:grid;place-items:center;font-size:36px;background:#ffffff2e;box-shadow:inset 0 0 0 2px #ffffff55,0 6px 14px #0004}
+#s-home button.neo .tx{flex:1;min-width:0}
+#s-home button.neo small{display:block;margin-top:5px;font:600 14px/1.3 "Segoe UI",system-ui,sans-serif;text-shadow:none;opacity:.95}
+#s-home .duo{display:flex;gap:12px}
+#s-home .duo button{flex:1;margin:0;border-radius:18px;padding:13px 8px;font:800 16px/1.1 "Segoe UI",system-ui,sans-serif;color:#fff;
+ background:#12062e99;box-shadow:inset 0 0 0 2px var(--n),0 0 14px var(--n);text-shadow:0 0 8px var(--n);backdrop-filter:blur(3px)}
+#s-home .duo button:active{transform:translateY(3px)}
+#s-home .duo .rg{--n:#00e5ff99}
+#s-home .duo .vo{--n:#ff4fd899}
+#s-home .rinfo{margin:20px 0 0;padding:12px 14px;border-radius:16px;background:#12062ecc;box-shadow:inset 0 0 0 2px #7df9ff44;
+ text-align:center;color:#d8fbff;font-size:14px;font-weight:600;line-height:1.45}
+#s-home .rinfo b{color:#ffe259}
+@media (max-width:360px){#s-home button.neo{min-height:84px;font-size:19px}#s-home button.neo .ic{width:56px;height:56px;font-size:30px}}
+@media (min-width:700px){#s-home button.neo:hover,#s-home .duo button:hover{filter:brightness(1.08)}}
+
 /* sonido */
 .snd{position:fixed;bottom:max(10px,env(safe-area-inset-bottom));right:max(10px,env(safe-area-inset-right));z-index:35;width:44px;height:44px;margin:0;padding:0;border-radius:50%;font-size:22px;background:#ffffff33;box-shadow:none}
 
@@ -216,19 +274,27 @@ button:disabled{filter:grayscale(.6) opacity(.6);cursor:not-allowed}
 </style>
 </head>
 <body>
+<div id="fx" aria-hidden="true">
+  <div class="estrellas"></div><div class="sol"></div><div class="horizonte"></div><div class="piso"></div>
+  <span class="flota" style="left:4%;top:2%">🧠</span>
+  <span class="flota" style="right:4%;top:2%;animation-delay:-3s">❓</span>
+  <span class="flota" style="left:3%;top:58%;animation-delay:-5s">🏆</span>
+  <span class="flota" style="right:4%;top:60%;animation-delay:-1.5s">🎲</span>
+</div>
 <div id="app">
   <div id="err" class="err"></div>
 
   <!-- INICIO -->
   <section id="s-home" class="screen">
-    <div class="logo"><span class="ban">🎡</span><h1>Trivia entre Amigos</h1><p>¡Desafiá a tu barra desde el celu!</p></div>
-    <div class="card">
-      <button id="b-create" class="green">Crear partida</button>
-      <button id="b-join" class="orange">Unirme con código</button>
-      <button class="white" onclick="openRules()">📖 Reglas</button>
+    <h1 class="rtit"><small>★ PREGUNTAS Y RESPUESTAS ★</small><b>TRIVIA<br>ENTRE AMIGOS</b></h1>
+    <p class="rsub">¡Desafiá a tu barra desde el celu!</p>
+    <button id="b-create" class="neo c"><span class="ic">🎡</span><span class="tx">Crear partida<small>Armá la sala y pasales el código.</small></span></button>
+    <button id="b-join" class="neo j"><span class="ic">🔑</span><span class="tx">Unirme con código<small>Entrá a la sala de un amigo.</small></span></button>
+    <div class="duo">
+      <button class="rg" onclick="openRules()">📖 Reglas</button>
+      <button class="vo" onclick="location.href='../'">🏠 Menú principal</button>
     </div>
-    <button class="ghost" onclick="location.href='../'">🏠 Volver al menú principal</button>
-    <p class="small">Rondas de 30 segundos · partidas de 10, 15 o 20 rondas<br>+5 al primero que acierta · +3 a los demás que aciertan · −1 si errás<br>Comodines: 50-50 y Duelo, una vez cada uno por partida</p>
+    <p class="rinfo">⏱ Rondas de 30 segundos · partidas de 10, 15 o 20 rondas<br><b>+5</b> al primero que acierta · <b>+3</b> a los demás · <b>−1</b> si errás<br>🃏 Comodines: 50-50 y Duelo, una vez cada uno por partida</p>
   </section>
 
   <!-- CREAR -->
@@ -416,7 +482,8 @@ async function api(action, data = {}) {
 }
 function esc(s){ return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
 let errT; function showErr(m){ const e=$('#err'); e.textContent=m||''; e.classList.toggle('on',!!m); clearTimeout(errT); if(m) errT=setTimeout(()=>e.classList.remove('on'),5000); }
-function show(id){ document.querySelectorAll('.screen').forEach(s=>s.classList.remove('on')); $('#s-'+id).classList.add('on'); window.scrollTo(0,0); }
+function show(id){ document.querySelectorAll('.screen').forEach(s=>s.classList.remove('on')); $('#s-'+id).classList.add('on'); retro(id==='home'); window.scrollTo(0,0); }
+function retro(on){ document.documentElement.classList.toggle('retro',on); const m=document.querySelector('meta[name=theme-color]'); if(m) m.content = on ? '#1a0b3d' : '#4a2fd6'; }
 // cada pestaña es un jugador distinto (sessionStorage); si no hay storage, queda en memoria
 function save(){ try{ sessionStorage.setItem(LS, JSON.stringify({code:S.code, token:S.token})); }catch(e){} }
 function loadSaved(){ try{ return JSON.parse(sessionStorage.getItem(LS)||'null'); }catch(e){ return null; } }
