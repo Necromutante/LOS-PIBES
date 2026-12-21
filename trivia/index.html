@@ -11,7 +11,7 @@
 :root{
   --bg1:#5b3df5;--bg2:#2a7bff;--ink:#241a5e;--mut:#6f6aa8;--card:#fff;
   --ok:#22c55e;--okd:#15803d;--bad:#ef4444;--badd:#b91c1c;--yel:#ffc928;--yeld:#d99a00;
-  --c-general:#9b59b6;--c-futbol:#27ae60;--c-banderas:#e74c3c;--c-uruguay:#3498db;--c-campeon:#f4b400;--c-futuy:#1f3f99;--c-animales:#8d5a2b;
+  --c-general:#9b59b6;--c-futbol:#27ae60;--c-banderas:#e74c3c;--c-uruguay:#3498db;--c-campeon:#f4b400;--c-futuy:#1f3f99;--c-animales:#8d5a2b;--c-ciencia:#00a8a8;--c-historia:#e67e22;
   --font:'Fredoka','Baloo 2',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -219,7 +219,7 @@ button:disabled{filter:grayscale(.6) opacity(.6);cursor:not-allowed}
       <button id="b-join" class="orange">Unirme con código</button>
     </div>
     <button class="ghost" onclick="location.href='../'">🏠 Volver al menú principal</button>
-    <p class="small">Rondas de 1 minuto · partidas de 10, 15 o 20 rondas<br>+5 al primero que acierta · +3 a los demás que aciertan · −1 si errás<br>Comodines: 50-50 y Duelo, una vez cada uno por partida</p>
+    <p class="small">Rondas de 30 segundos · partidas de 10, 15 o 20 rondas<br>+5 al primero que acierta · +3 a los demás que aciertan · −1 si errás<br>Comodines: 50-50 y Duelo, una vez cada uno por partida</p>
   </section>
 
   <!-- CREAR -->
@@ -348,10 +348,11 @@ const API = 'api.php';
 const LS = 'trivia_session';
 const CATSTYLE = {
   general:{c:'#9b59b6',t:'#fff'}, futbol:{c:'#27ae60',t:'#fff'}, banderas:{c:'#e74c3c',t:'#fff'},
-  uruguay:{c:'#3498db',t:'#fff'}, campeon:{c:'#f4b400',t:'#3b2a00'}, futuy:{c:'#1f3f99',t:'#fff'}, animales:{c:'#8d5a2b',t:'#fff'}
+  uruguay:{c:'#3498db',t:'#fff'}, campeon:{c:'#f4b400',t:'#3b2a00'}, futuy:{c:'#1f3f99',t:'#fff'}, animales:{c:'#8d5a2b',t:'#fff'},
+  ciencia:{c:'#00a8a8',t:'#fff'}, historia:{c:'#e67e22',t:'#fff'}
 };
 const AVC = ['#ef4444','#3b82f6','#22c55e','#f59e0b','#a855f7','#ec4899','#14b8a6','#f97316','#6366f1','#84cc16','#06b6d4','#e11d48'];
-const S = { code:null, token:null, me:-1, st:null, v:-1, cfg:null, deadline:0, phaseTotal:30, qtime:60, rendered:'', sent:false, pollT:null, expiredPoll:false, joinSlot:-1, joinCode:'', n:4, myPick:null, spinKey:'', confettiKey:'' };
+const S = { code:null, token:null, me:-1, st:null, v:-1, cfg:null, deadline:0, phaseTotal:30, qtime:30, rendered:'', sent:false, pollT:null, expiredPoll:false, joinSlot:-1, joinCode:'', n:4, myPick:null, spinKey:'', confettiKey:'' };
 
 /* ---------- utilidades ---------- */
 async function api(action, data = {}) {
@@ -501,7 +502,7 @@ function renderLobby(){
     });
     $('#l-total').onchange = e => api('setup',{code:S.code,token:S.token,total:+e.target.value});
   } else {
-    cfg.innerHTML = `<h2>La partida</h2><div class="chips">` + st.cats.map(id=>{const c=catInfo(id);return `<div class="chip on static" style="--c:${cs(id).c}">${c.icon} ${c.label}</div>`}).join('') + `</div><p class="note" style="margin-top:10px">${st.total} rondas · 1 minuto cada una · gana quien más puntos tenga al final</p>`;
+    cfg.innerHTML = `<h2>La partida</h2><div class="chips">` + st.cats.map(id=>{const c=catInfo(id);return `<div class="chip on static" style="--c:${cs(id).c}">${c.icon} ${c.label}</div>`}).join('') + `</div><p class="note" style="margin-top:10px">${st.total} rondas · 30 segundos cada una · gana quien más puntos tenga al final</p>`;
   }
   $('#b-start').style.display = host ? 'block' : 'none';
   $('#b-start').disabled = joined<1;
@@ -633,7 +634,7 @@ function renderGame(){
   }
   if (!rev){
     if (duel && !side) verdict.textContent = `👀 Mirá el duelo · respondieron ${answered}/2`;
-    else verdict.textContent = S.myPick!=null ? `Enviada ✔ · respondieron ${answered}/${nPlay}` : `${duel?'Tenés 30 segundos':'Tenés 1 minuto'} · respondieron ${answered}/${nPlay}`;
+    else verdict.textContent = S.myPick!=null ? `Enviada ✔ · respondieron ${answered}/${nPlay}` : `Tenés 30 segundos · respondieron ${answered}/${nPlay}`;
   }
   // jugadores (tira)
   $('#g-mini').innerHTML = st.players.map((p,i)=>`<div class="p ${i===S.me?'me':''}"><div class="av sm" style="--c:${AVC[i%AVC.length]}">${esc((p.name||'?').charAt(0).toUpperCase())}${p.answered&&!rev?'<span class="ck">✓</span>':''}</div><span class="n">${esc(p.name)}</span><b>${p.score}</b></div>`).join('');

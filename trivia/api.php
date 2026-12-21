@@ -9,7 +9,7 @@ header('Cache-Control: no-store');
 
 const DATA_DIR    = __DIR__ . '/data';
 const Q_DIR       = __DIR__ . '/preguntas';
-const Q_TIME      = 60;      // segundos por ronda (1 minuto)
+const Q_TIME      = 30;      // segundos por ronda
 const ROUND_OPTS  = [10, 15, 20];   // cantidades de rondas que se pueden elegir
 const MAX_ROUNDS  = 20;      // tope de rondas por partida
 const SPIN_TIME   = 4.0;     // segundos de ruleta (con musiquita) antes de cada pregunta
@@ -31,6 +31,8 @@ const CATS = [
     'campeon'  => ['label' => 'Campeón del mundo', 'icon' => '🏆'],
     'futuy'    => ['label' => 'Fútbol uruguayo',   'icon' => '🏟️'],
     'animales' => ['label' => 'Animales',          'icon' => '🦁'],
+    'ciencia'  => ['label' => 'Ciencia',           'icon' => '🔬'],
+    'historia' => ['label' => 'Historia',          'icon' => '📜'],
 ];
 
 /* ---------- utilidades ---------- */
