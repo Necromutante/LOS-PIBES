@@ -203,7 +203,7 @@ function salir() { localStorage.removeItem('imp_ses'); ses = null; S = null; cle
 
 let eligiendo = false;
 function crear() {
-  if (!document.getElementById('nom').value.trim()) { error = 'Poné tu nombre'; render(true); return; }
+  if (!document.getElementById('nom').value.trim()) { error = 'Te olvidaste de poner tu nombre'; render(true); return; }
   error = ''; eligiendo = true; render(true);
 }
 async function crearCon(chat) {
@@ -212,6 +212,7 @@ async function crearCon(chat) {
 }
 async function unirse() {
   const name = document.getElementById('nom').value, code = document.getElementById('cod').value;
+  if (!name.trim()) { error = 'Te olvidaste de poner tu nombre'; render(true); document.getElementById('nom').focus(); return; }
   try { guardar(await api('join', {name, code}, false)); empezarPoll(); } catch (e) { error = e.message; render(true); }
 }
 

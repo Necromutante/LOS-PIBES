@@ -10,6 +10,11 @@ register_shutdown_function(function () {
     }
 });
 header('Cache-Control: no-store');
+// Cualquier error de validación sin atrapar llega al jugador como un mensaje corto, no como un error técnico
+set_exception_handler(function ($e) {
+    if (!headers_sent()) { http_response_code($e instanceof ErrorException ? 500 : 400); header('Content-Type: application/json; charset=utf-8'); }
+    echo json_encode(['error' => $e instanceof ErrorException ? 'Error del servidor, probá de nuevo' : $e->getMessage()], JSON_UNESCAPED_UNICODE);
+});
 $dir = __DIR__ . '/salas';
 if (!is_dir($dir)) mkdir($dir, 0777, true);
 
@@ -61,7 +66,7 @@ function texto_minus($s) { return function_exists('mb_strtolower') ? mb_strtolow
 
 function nombre_limpio($n) {
     $n = trim(preg_replace('/\s+/', ' ', strip_tags((string)$n)));
-    if ($n === '') throw new Exception('Poné tu nombre');
+    if ($n === '') throw new Exception('Te olvidaste de poner tu nombre');
     return texto_corto($n, 14);
 }
 
