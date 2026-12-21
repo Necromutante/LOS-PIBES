@@ -82,15 +82,63 @@ select{width:100%;padding:12px;font-size:17px;border-radius:12px;border:0;margin
 textarea{width:100%;padding:12px;font:600 17px system-ui,sans-serif;border-radius:12px;border:0;resize:none;background:#fff;color:#111;text-shadow:none}
 .cont{text-align:right;font-size:13px;opacity:.85;margin-top:2px}
 .pill{display:inline-block;background:rgba(0,0,0,.25);border-radius:20px;padding:4px 12px;font-size:14px;font-weight:700}
+/* reglas */
+#reglas{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.6);display:none;align-items:flex-end;justify-content:center;padding:14px}
+#reglas.on{display:flex}
+#reglas .card{width:100%;max-width:480px;margin:0;max-height:88vh;max-height:88dvh;overflow-y:auto;-webkit-overflow-scrolling:touch;background:rgba(6,38,22,.96);text-shadow:none}
+#reglas h3{margin:14px 0 4px;font-size:17px;color:#ffd23f}
+#reglas ul{margin:0;padding-left:20px;line-height:1.4}
+#reglas li{margin:4px 0}
+#reglas .lead{margin:0;font-weight:600}
 </style>
 </head>
 <body>
 <div id="cancha"></div>
 <div id="app"></div>
 <button class="snd" id="snd" title="Sonido">🔊</button>
+<div id="reglas" onclick="if(event.target===this)cerrarReglas()">
+  <div class="card">
+    <h2>📖 Reglas</h2>
+    <p class="lead">Todos reciben el nombre de un crack del fútbol, menos el impostor, que no sabe quién es. Los demás tienen que descubrirlo y el impostor tiene que disimular.</p>
+    <h3>Cómo se juega</h3>
+    <ul>
+      <li>De 3 a 20 jugadores. Uno crea la sala y los demás entran con el código o el QR.</li>
+      <li>Cada uno toca su carta y la mira sin que nadie vea: ahí está el crack, o dice IMPOSTOR.</li>
+      <li>Por turnos, cada uno da una pista del crack sin decir el nombre.</li>
+      <li><b>Todos juntos:</b> las pistas se dicen en voz alta. <b>Cada uno en su casa:</b> cada uno escribe una pista de hasta 120 letras.</li>
+      <li>Después votan quién creen que es el impostor. No te podés votar a vos.</li>
+    </ul>
+    <h3>La votación</h3>
+    <ul>
+      <li>Sale el más votado. Si hay empate, no sale nadie.</li>
+      <li>La ronda termina cuando votan todos o cuando se acaba el reloj. El anfitrión también puede cerrarla.</li>
+      <li>El que sale ya no da pistas ni vota. Si nadie ganó todavía, hay otra ronda con los que quedan.</li>
+    </ul>
+    <h3>Quién gana</h3>
+    <ul>
+      <li><b>Los jugadores</b>, si sacan a todos los impostores.</li>
+      <li><b>Los impostores</b>, si quedan tantos impostores como jugadores normales.</li>
+    </ul>
+    <h3>Cuántos impostores hay</h3>
+    <ul>
+      <li>Automático: 1 de 3 a 9 jugadores, 2 de 10 a 16, y 3 de 17 a 20.</li>
+      <li>El anfitrión puede poner siempre 1, 2, 3 o 4 (si son pocos, el juego pone menos), o Sorpresa, donde nadie sabe cuántos hay.</li>
+      <li>Si el anfitrión lo activa, los impostores saben quiénes son sus cómplices.</li>
+      <li>El tiempo por ronda va de 1:30 a 5 minutos (3 es el recomendado).</li>
+    </ul>
+    <h3>Consejos</h3>
+    <ul>
+      <li>Si sabés quién es, no des una pista tan obvia: el impostor también escucha.</li>
+      <li>Si sos impostor, escuchá las pistas de los demás y tirá una que no te comprometa.</li>
+    </ul>
+    <button onclick="cerrarReglas()">¡Entendido!</button>
+  </div>
+</div>
 <script src="../sonidos.js"></script>
 <script>
 const $app = document.getElementById('app');
+function verReglas() { const r = document.getElementById('reglas'); r.classList.add('on'); r.querySelector('.card').scrollTop = 0; }
+function cerrarReglas() { document.getElementById('reglas').classList.remove('on'); }
 
 // ===== Fondo: cancha dibujada + camisetas de cracks (sin fotos, así no hay temas de derechos) =====
 const CRACKS = [ // [apellido, número, color, color de texto, rayas (opcional)]
@@ -270,7 +318,8 @@ function render() {
       <div class="card">
         <input id="cod" class="code" placeholder="CÓDIGO" maxlength="4" autocomplete="off" value="${esc(invitacion)}">
         <button class="sec" onclick="unirse()">Unirme a una sala</button>
-      </div>`;
+      </div>
+      <button class="sec" onclick="verReglas()">📖 Reglas</button>`;
     return;
   }
   const f = {lobby, reveal, pistas: fPistas, round: fRonda, result, end}[S.phase];
@@ -321,6 +370,7 @@ function lobby() {
     <p class="mini" style="margin:0">Escaneen el QR con la cámara o entren con el código (mismo WiFi)</p>${avisoLocal}
     <button class="sec" onclick="compartir()">🔗 Compartir enlace</button></div>
     <div class="card"><h2>Jugadores (${n}/20)</h2>${listaJug()}</div>${ajustes}
+    <button class="sec" onclick="verReglas()">📖 Reglas</button>
     <button class="sec" onclick="salir()">Salir</button>`;
 }
 function cambiarAjustes() {
