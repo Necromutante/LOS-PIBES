@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#4a2fd6">
+<meta name="theme-color" content="#140a1f">
 <title>Trivia entre Amigos</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Monoton&display=swap" rel="stylesheet">
 <style>
 :root{
   --bg1:#5b3df5;--bg2:#2a7bff;--ink:#241a5e;--mut:#6f6aa8;--card:#fff;
@@ -205,6 +205,114 @@ button:disabled{filter:grayscale(.6) opacity(.6);cursor:not-allowed}
 /* sonido */
 .snd{position:fixed;bottom:max(10px,env(safe-area-inset-bottom));right:max(10px,env(safe-area-inset-right));z-index:35;width:44px;height:44px;margin:0;padding:0;border-radius:50%;font-size:22px;background:#ffffff33;box-shadow:none}
 
+/* ================= Tema: cartel de neón ================= */
+:root{--bg1:#00d9ff;--ink:#f1e8ff;--mut:#c9b8e6;--card:#1d1029;--pink:#ff2fa6;--cyan:#00d9ff;--lime:#39ff88;--gold:#ffc400;--lila:#b46bff;
+  --neon:Monoton,'Arial Black',sans-serif}
+html{background:#140a1f}
+body{color:var(--ink);background:
+  radial-gradient(circle at 15% 8%,#ff2fa640,transparent 40%),radial-gradient(circle at 90% 75%,#00d9ff33,transparent 42%),
+  repeating-linear-gradient(0deg,#0000 0 26px,#ffffff07 26px 28px),repeating-linear-gradient(90deg,#0000 0 54px,#ffffff05 54px 56px),
+  #140a1f fixed}
+@keyframes parpadeo{0%,90%,94%,100%{opacity:1}92%{opacity:.5}}
+/* títulos */
+.logo{color:#ffe6f6;text-shadow:none}
+.logo .ban{filter:drop-shadow(0 0 10px #ff2fa6)}
+.logo h1{font-family:var(--neon);font-weight:400;letter-spacing:1px;line-height:1.15;
+  text-shadow:0 0 4px #fff,0 0 10px var(--pink),0 0 22px var(--pink),0 0 40px var(--pink);animation:parpadeo 6s infinite}
+.logo p{color:#9ff3ff;text-shadow:0 0 8px var(--cyan)}
+.card h2{color:#fff0bd;text-shadow:0 0 8px var(--gold)}
+.final-title{font-family:var(--neon);font-weight:400;color:#fff3c2;line-height:1.2;text-shadow:0 0 6px #fff,0 0 14px var(--gold),0 0 30px #ff9a00}
+.crown{filter:drop-shadow(0 0 14px var(--gold))}
+/* paneles */
+.card,.qcard,.board{background:#1d1029e6;color:var(--ink);border:2px solid #b46bff88;box-shadow:0 0 14px #b46bff55,inset 0 0 18px #b46bff1f}
+.qtext{color:#fff}
+.qimg{background:#140a1f}
+input,select{background:#140a1f;color:#fff;border:2px solid #b46bff88}
+input:focus,select:focus{border-color:var(--cyan);box-shadow:0 0 10px var(--cyan)}
+input::placeholder{color:#8d7aab}
+/* botones: tubos de neón */
+.btn,button,button.green,button.orange,button.white,button.ghost{--n:var(--lila);background:#140a1fcc;color:#fff;border:3px solid var(--n);border-radius:99px;
+  box-shadow:0 0 8px var(--n),0 0 18px var(--n),inset 0 0 10px var(--n);text-shadow:0 0 8px var(--n)}
+button.green{--n:var(--lime)}
+button.orange{--n:var(--pink)}
+button.white{--n:var(--gold)}
+button.ghost{border-width:2px;box-shadow:0 0 6px var(--n),inset 0 0 6px var(--n);color:#e9dcff}
+button:active:not(:disabled),button.green:active:not(:disabled),button.orange:active:not(:disabled),button.white:active:not(:disabled){
+  transform:scale(.97);box-shadow:0 0 4px var(--n),inset 0 0 18px var(--n)}
+.stepper b{font-family:var(--neon);font-weight:400;color:#e6fcff;text-shadow:0 0 6px #fff,0 0 16px var(--cyan)}
+/* sala */
+.code{font-family:var(--neon);font-weight:400;letter-spacing:clamp(2px,2vw,8px);color:#e6fcff;text-shadow:0 0 6px #fff,0 0 16px var(--cyan),0 0 32px var(--cyan)}
+.qr{border-color:var(--cyan);box-shadow:0 0 12px var(--cyan)}
+.tag{background:transparent;color:#e9dcff;border:2px solid var(--lila)}
+.tag.on{background:transparent;color:#b9ffd6;border-color:var(--lime);box-shadow:0 0 6px var(--lime)}
+.plist li{border-bottom-color:#ffffff1f}
+.chip{background:#140a1f;color:#e9e0ff;border:2px solid #ffffff2a}
+.chip small{color:var(--mut)}
+.chip.on{background:#140a1f;color:#fff;border-color:var(--c);box-shadow:0 0 8px var(--c),inset 0 0 8px var(--c);text-shadow:0 0 6px var(--c)}
+.chip.on small{color:#fffc}
+.slot{background:#1d1029;color:#fff;border:2px solid #ffffff2a;border-radius:22px;box-shadow:none;text-shadow:none}
+.slot.sel{background:#1d1029;outline:0;border-color:var(--cyan);box-shadow:0 0 10px var(--cyan),inset 0 0 10px #00d9ff55}
+/* ruleta y duelo */
+.wheel{border-color:#ffe6f6;box-shadow:0 0 12px var(--pink),0 0 28px var(--pink)}
+.hub{background:#140a1f;box-shadow:0 0 0 3px #ffe6f6,0 0 14px var(--pink)}
+.pointer{border-top-color:var(--gold);filter:drop-shadow(0 0 6px var(--gold))}
+.spinname{text-shadow:0 0 8px var(--pink),0 0 20px var(--pink)}
+.spinsub{color:#9ff3ff}
+.vs b{font-family:var(--neon);font-weight:400;color:#fff3c2;text-shadow:0 0 6px #fff,0 0 16px var(--gold),0 0 30px #ff9a00}
+/* pregunta */
+.cathead{background:#140a1f;color:#fff;border:3px solid var(--c);border-radius:22px;box-shadow:0 0 10px var(--c),inset 0 0 10px var(--c)}
+.cathead b{text-shadow:0 0 8px var(--c)}
+.cathead .ic,.cathead span{background:#ffffff14}
+.duelhead{background:#140a1f!important;border-color:var(--pink)!important;box-shadow:0 0 12px var(--pink),inset 0 0 10px var(--pink)!important}
+.ring .bg{stroke:#ffffff22;fill:#140a1f}
+.ring .fg{stroke:var(--gold);filter:drop-shadow(0 0 4px var(--gold))}
+.ring.low .fg{stroke:#ff3b5c;filter:drop-shadow(0 0 4px #ff3b5c)}
+.ring b{color:#fff3c2;text-shadow:0 0 8px var(--gold)}
+.opt{background:#1d1029e6;color:#fff;border:2px solid #ffffff2a;border-radius:22px;box-shadow:none;text-shadow:none}
+.opt i{background:transparent;border:2px solid var(--c,var(--pink));border-radius:50%;box-shadow:0 0 6px var(--c,var(--pink));text-shadow:0 0 6px var(--c,var(--pink))}
+.opt.sel{background:#102536;border-color:var(--cyan);box-shadow:0 0 12px var(--cyan),inset 0 0 12px #00d9ff55}
+.opt.right{background:#0f3324;border-color:var(--lime);box-shadow:0 0 14px var(--lime),inset 0 0 12px #39ff8855}
+.opt.wrong{background:#3a0f1c;border-color:#ff3b5c;box-shadow:0 0 14px #ff3b5c,inset 0 0 12px #ff3b5c55}
+.opt.right i,.opt.wrong i{background:transparent;border-color:#fff}
+.power .p50,.power .p50:active:not(:disabled){--n:var(--cyan);background:#140a1fcc}
+.power .pdu,.power .pdu:active:not(:disabled){--n:var(--pink);background:#140a1fcc}
+.power .p50,.power .pdu{box-shadow:0 0 8px var(--n),inset 0 0 8px var(--n)}
+.verdict{text-shadow:0 0 8px var(--pink),0 0 18px var(--pink)}
+.mini .p{text-shadow:0 0 6px #000}
+.mini .p.me .av{outline-color:var(--cyan);box-shadow:0 0 10px var(--cyan)}
+.board li .pts{color:#fff0bd;text-shadow:0 0 6px var(--gold)}
+.board li .gain{color:var(--lime)}
+.board li .pk{background:#ffffff14;color:var(--mut)}
+.board li .pk.ok{background:#39ff8826;color:#b9ffd6}
+.board li .pk.no{background:#ff3b5c26;color:#ffb3c0}
+/* final */
+.podium .blk{background:#140a1f;border:3px solid var(--n);border-bottom:0;box-shadow:0 0 12px var(--n),inset 0 0 12px var(--n)}
+.p1 .blk{--n:var(--gold);background:#140a1f}.p2 .blk{--n:var(--cyan);background:#140a1f}.p3 .blk{--n:var(--pink);background:#140a1f}
+/* ventanas */
+.modal{background:#000c}
+.rules .duelbox{background:#2a0f1f;border:2px solid var(--pink);box-shadow:0 0 12px var(--pink)}
+.rules .duelbox h3{color:#ffd3ec;text-shadow:0 0 8px var(--pink)}
+.rules .duelbox h4{color:#ffb3da}
+.rules h3{color:#9ff3ff}
+.snd{border:2px solid #b46bff88;background:#140a1fcc;box-shadow:0 0 8px #b46bff66;text-shadow:none}
+/* inicio */
+#s-home .nlogo{width:112px;margin:12px auto -4px;animation:parpadeo 7s infinite}
+#s-home .nlogo svg{display:block;width:100%;height:auto}
+#s-home .ntit{text-align:center;margin:20px 0 6px}
+#s-home .ntit small{display:block;font:700 12px/1 'Fredoka',sans-serif;letter-spacing:4px;color:#ffe36e;text-shadow:0 0 6px var(--gold),0 0 14px #ff9a00;margin-bottom:14px}
+#s-home .ntit b{display:block;font:400 clamp(34px,11vw,52px)/1.15 var(--neon);color:#ffe6f6;
+  text-shadow:0 0 4px #fff,0 0 10px var(--pink),0 0 22px var(--pink),0 0 40px var(--pink);animation:parpadeo 6s infinite}
+#s-home .nsub{text-align:center;margin:10px 0 22px;font-weight:600;font-size:17px;color:#9ff3ff;text-shadow:0 0 8px var(--cyan)}
+#s-home button.big{display:flex;align-items:center;gap:14px;text-align:left;margin:0 0 16px;padding:14px 18px;font-size:21px}
+#s-home button.big .ic{flex:none;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font-size:30px;background:#ffffff12;text-shadow:none}
+#s-home button.big small{display:block;margin-top:3px;font-size:14px;font-weight:500;text-shadow:none;color:#e9dcff}
+#s-home .duo{display:flex;gap:12px}
+#s-home .duo button{flex:1;margin:0;font-size:17px;padding:12px 8px;border-width:2px}
+#s-home .duo .rg{--n:var(--gold)}
+#s-home .info{margin:22px 0 0;padding:12px 14px;border-radius:18px;background:#1d1029e6;border:2px solid #b46bff88;box-shadow:0 0 12px #b46bff44;
+  text-align:center;font-size:14px;line-height:1.45;color:#f1e8ff}
+#s-home .info b{color:#fff0bd;text-shadow:0 0 6px var(--gold)}
+
 @media (max-width:360px){
   .card{padding:12px;border-radius:20px}.btn,button{font-size:18px;padding:13px}
   .stepper b{font-size:46px}.opt{padding:10px 12px;min-height:54px}
@@ -221,14 +329,16 @@ button:disabled{filter:grayscale(.6) opacity(.6);cursor:not-allowed}
 
   <!-- INICIO -->
   <section id="s-home" class="screen">
-    <div class="logo"><span class="ban">🎡</span><h1>Trivia entre Amigos</h1><p>¡Desafiá a tu barra desde el celu!</p></div>
-    <div class="card">
-      <button id="b-create" class="green">Crear partida</button>
-      <button id="b-join" class="orange">Unirme con código</button>
-      <button class="white" onclick="openRules()">📖 Reglas</button>
+    <div class="nlogo"><svg viewBox="0 0 120 120" role="img" aria-label="Dos globos de diálogo con pregunta y exclamación" xmlns="http://www.w3.org/2000/svg"><defs><filter id="glow3" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><g filter="url(#glow3)" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="44" cy="46" r="30" stroke="#ff2fa6" stroke-width="5" fill="#140a1f"/><circle cx="44" cy="46" r="30" stroke="#fff" stroke-width="1.8" stroke-opacity=".85" fill="none"/><path d="M24 68 L12 86 L32 76" stroke="#ff2fa6" stroke-width="5"/><path d="M24 68 L12 86 L32 76" stroke="#fff" stroke-width="1.8" stroke-opacity=".85"/><path d="M35 37 A9 9 0 1 1 48 45 Q44 47 44 53" stroke="#ff2fa6" stroke-width="6"/><path d="M35 37 A9 9 0 1 1 48 45 Q44 47 44 53" stroke="#fff" stroke-width="2.1" stroke-opacity=".85"/><circle cx="44" cy="62" r="3.6" fill="#ff2fa6" stroke="none"/><circle cx="44" cy="62" r="1.6" fill="#fff" fill-opacity=".85" stroke="none"/><circle cx="82" cy="72" r="26" stroke="#00d9ff" stroke-width="5" fill="#140a1f"/><circle cx="82" cy="72" r="26" stroke="#fff" stroke-width="1.8" stroke-opacity=".85" fill="none"/><path d="M98 92 L110 106 L90 96" stroke="#00d9ff" stroke-width="5"/><path d="M98 92 L110 106 L90 96" stroke="#fff" stroke-width="1.8" stroke-opacity=".85"/><path d="M82 58 V76" stroke="#00d9ff" stroke-width="6"/><path d="M82 58 V76" stroke="#fff" stroke-width="2.1" stroke-opacity=".85"/><circle cx="82" cy="86" r="3.6" fill="#00d9ff" stroke="none"/><circle cx="82" cy="86" r="1.6" fill="#fff" fill-opacity=".85" stroke="none"/></g></svg></div>
+    <h1 class="ntit"><small>★ PREGUNTAS Y RESPUESTAS ★</small><b>Trivia<br>entre Amigos</b></h1>
+    <p class="nsub">¡Desafiá a tu barra desde el celu!</p>
+    <button id="b-create" class="green big"><span class="ic">🎮</span><span>Crear partida<small>Armá la sala y pasales el código</small></span></button>
+    <button id="b-join" class="orange big"><span class="ic">🔑</span><span>Unirme con código<small>Entrá a la sala de un amigo</small></span></button>
+    <div class="duo">
+      <button class="ghost rg" onclick="openRules()">📖 Reglas</button>
+      <button class="ghost" onclick="location.href='../'">🏠 Menú principal</button>
     </div>
-    <button class="ghost" onclick="location.href='../'">🏠 Volver al menú principal</button>
-    <p class="small">Rondas de 30 segundos · partidas de 10, 15 o 20 rondas<br>+5 al primero que acierta · +3 a los demás que aciertan · −1 si errás<br>Comodines: 50-50 y Duelo, una vez cada uno por partida</p>
+    <p class="info">⏱ Rondas de 30 segundos · partidas de 10, 15 o 20 rondas<br><b>+5</b> al primero que acierta · <b>+3</b> a los demás · <b>−1</b> si errás<br>🃏 Comodines: 50-50 y Duelo, una vez cada uno por partida</p>
   </section>
 
   <!-- CREAR -->
@@ -391,7 +501,7 @@ button:disabled{filter:grayscale(.6) opacity(.6);cursor:not-allowed}
     <h2>⚔️ ¿A quién retás?</h2>
     <p class="note">Solo podés usar el duelo una vez por partida. Se juega al terminar esta ronda: una pregunta, 30 segundos, y el ganador se queda con la mitad de los puntos del perdedor. Si los dos aciertan, gana el más rápido.</p>
     <div id="m-duel-list"></div>
-    <button class="ghost" id="m-duel-x" style="background:#ece9ff;color:var(--ink);text-shadow:none">Cancelar</button>
+    <button class="ghost" id="m-duel-x">Cancelar</button>
   </div>
 </div>
 
