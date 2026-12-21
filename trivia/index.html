@@ -184,6 +184,14 @@ button:disabled{filter:grayscale(.6) opacity(.6);cursor:not-allowed}
 .modal{position:fixed;inset:0;background:#0008;z-index:40;display:none;align-items:flex-end;justify-content:center;padding:14px}
 .modal.on{display:flex;animation:in .2s}
 .modal .card{width:100%;max-width:520px;margin:0}
+/* reglas */
+.modal .card.rules{max-height:88vh;max-height:88dvh;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.rules h3{font-size:18px;margin:14px 0 4px}
+.rules ul{margin:0;padding-left:20px;line-height:1.4}
+.rules li{margin:4px 0}
+.rules .duelbox{background:#fff1f4;border:3px solid #e11d48;border-radius:20px;padding:12px 14px;margin-top:16px}
+.rules .duelbox h3{color:#e11d48;margin-top:0;font-size:21px}
+.rules .duelbox h4{margin:12px 0 4px;font-size:16px;color:#9f1239}
 /* pantalla de duelo */
 .vs{display:flex;align-items:center;justify-content:center;gap:14px;margin:40px 0 18px}
 .vs .side{flex:1;max-width:150px;text-align:center;color:#fff;font-weight:700;font-size:20px;text-shadow:0 2px 0 #0003;overflow-wrap:anywhere}
@@ -217,6 +225,7 @@ button:disabled{filter:grayscale(.6) opacity(.6);cursor:not-allowed}
     <div class="card">
       <button id="b-create" class="green">Crear partida</button>
       <button id="b-join" class="orange">Unirme con código</button>
+      <button class="white" onclick="openRules()">📖 Reglas</button>
     </div>
     <button class="ghost" onclick="location.href='../'">🏠 Volver al menú principal</button>
     <p class="small">Rondas de 30 segundos · partidas de 10, 15 o 20 rondas<br>+5 al primero que acierta · +3 a los demás que aciertan · −1 si errás<br>Comodines: 50-50 y Duelo, una vez cada uno por partida</p>
@@ -277,6 +286,7 @@ button:disabled{filter:grayscale(.6) opacity(.6);cursor:not-allowed}
     <div class="card" id="l-cfg"></div>
     <button id="b-start" class="green" style="display:none">Empezar partida</button>
     <p class="next" id="l-wait" style="display:none">Esperando que el anfitrión empiece…</p>
+    <button class="ghost" onclick="openRules()">📖 Reglas</button>
     <button class="ghost" id="b-leave">Salir</button>
   </section>
 
@@ -333,6 +343,49 @@ button:disabled{filter:grayscale(.6) opacity(.6);cursor:not-allowed}
 </div>
 <div class="confetti" id="confetti"></div>
 <button class="snd" id="b-snd" title="Sonido">🔊</button>
+<div class="modal" id="m-rules" onclick="if(event.target===this)closeRules()">
+  <div class="card rules">
+    <h2>📖 Reglas</h2>
+    <p class="note">Gana el que tiene más puntos al terminar la última ronda.</p>
+    <h3>Cómo se juega</h3>
+    <ul>
+      <li>De 2 a 12 jugadores. Uno crea la partida y los demás entran con el código o el QR.</li>
+      <li>El anfitrión elige las categorías y si se juegan 10, 15 o 20 rondas.</li>
+      <li>En cada ronda gira la ruleta y sale una pregunta con 4 opciones. Tenés 30 segundos.</li>
+    </ul>
+    <h3>Puntos</h3>
+    <ul>
+      <li><b>+5</b> al primero que acierta.</li>
+      <li><b>+3</b> a los demás que aciertan.</li>
+      <li><b>−1</b> si errás.</li>
+      <li><b>0</b> si no contestás. Si no tenés idea, a veces conviene no contestar.</li>
+    </ul>
+    <h3>Comodines (uno de cada uno por partida)</h3>
+    <ul>
+      <li><b>50-50:</b> borra 2 opciones incorrectas. También sirve en un duelo.</li>
+      <li><b>⚔️ Duelo:</b> mirá abajo, es el que da vuelta partidos.</li>
+    </ul>
+    <div class="duelbox">
+      <h3>⚔️ El duelo</h3>
+      <ul>
+        <li>Tocás Duelo y elegís a quién retar. El otro no puede decir que no.</li>
+        <li>Al terminar la ronda, juegan solo ustedes dos una pregunta, con 30 segundos.</li>
+        <li><b>El que gana se queda con la mitad de los puntos del que pierde.</b></li>
+        <li>Si aciertan los dos, gana el más rápido. Si fallan los dos, nadie gana nada.</li>
+      </ul>
+      <h4>Cómo usarlo con estrategia</h4>
+      <ul>
+        <li><b>Retá al que va primero.</b> Cuantos más puntos tiene, más le sacás.</li>
+        <li><b>Si vas atrás, arriesgás poco.</b> Si perdés, solo das la mitad de tus puntos.</li>
+        <li><b>Si vas arriba, cuidado.</b> Perder un duelo te puede bajar de la punta.</li>
+        <li><b>Guardalo para el final.</b> Se puede usar hasta en la última ronda.</li>
+        <li>Si el rival tiene 0 puntos o menos, no hay nada para sacarle.</li>
+        <li>Para ir a lo seguro, usá el 50-50 en el duelo.</li>
+      </ul>
+    </div>
+    <button class="green" onclick="closeRules()">¡Entendido!</button>
+  </div>
+</div>
 <div class="modal" id="m-duel">
   <div class="card">
     <h2>⚔️ ¿A quién retás?</h2>
@@ -690,6 +743,8 @@ $('#b-duel').onclick = () => {
   $('#m-duel').classList.add('on');
 };
 $('#m-duel-x').onclick = () => $('#m-duel').classList.remove('on');
+function openRules(){ const m=$('#m-rules'); m.classList.add('on'); m.querySelector('.card').scrollTop=0; }
+function closeRules(){ $('#m-rules').classList.remove('on'); }
 
 async function answer(i){
   if (S.sent || S.myPick!=null) return;
