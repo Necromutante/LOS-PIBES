@@ -1,0 +1,2002 @@
+[
+ {
+  "q": "¿Cuál es la fórmula química del agua?",
+  "o": [
+   "O₂",
+   "H₂O₂",
+   "H₂O",
+   "CO₂"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Cuál es el símbolo químico de la plata?",
+  "o": [
+   "Ag",
+   "Au",
+   "Pl",
+   "Pt"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Cuál es el símbolo químico del potasio?",
+  "o": [
+   "Pt",
+   "P",
+   "K",
+   "Po"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Cuál es el símbolo químico del cobre?",
+  "o": [
+   "Cb",
+   "Co",
+   "Cr",
+   "Cu"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Cuál es el símbolo químico del plomo?",
+  "o": [
+   "Pb",
+   "Po",
+   "Ph",
+   "Pl"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Cuál es el símbolo químico del carbono?",
+  "o": [
+   "Ca",
+   "Cr",
+   "C",
+   "Cb"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Cuál es el símbolo químico del calcio?",
+  "o": [
+   "Ka",
+   "Cl",
+   "C",
+   "Ca"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Cuál es el símbolo químico del mercurio?",
+  "o": [
+   "Mr",
+   "Hg",
+   "Me",
+   "Hm"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Cuál es el símbolo químico del helio?",
+  "o": [
+   "He",
+   "Hl",
+   "H",
+   "Hi"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Cuál es el símbolo químico del oxígeno?",
+  "o": [
+   "Oz",
+   "Ox",
+   "O",
+   "Og"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Cuál es el símbolo químico del cloro?",
+  "o": [
+   "Ch",
+   "Co",
+   "C",
+   "Cl"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Cuál es el símbolo químico del estaño?",
+  "o": [
+   "Es",
+   "St",
+   "Sn",
+   "Ta"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Cuál es el elemento más abundante del universo?",
+  "o": [
+   "Carbono",
+   "Helio",
+   "Oxígeno",
+   "Hidrógeno"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Cuál es el elemento químico número 1 de la tabla periódica?",
+  "o": [
+   "Oxígeno",
+   "Hidrógeno",
+   "Helio",
+   "Litio"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Quién creó la tabla periódica de los elementos?",
+  "o": [
+   "John Dalton",
+   "Dmitri Mendeléiev",
+   "Antoine Lavoisier",
+   "Niels Bohr"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué gas exhalamos los seres humanos al respirar?",
+  "o": [
+   "Dióxido de carbono",
+   "Helio",
+   "Oxígeno",
+   "Hidrógeno"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Cuál es la fórmula química de la sal de mesa?",
+  "o": [
+   "NaOH",
+   "CaCO₃",
+   "KCl",
+   "NaCl"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Cuál es la fórmula del dióxido de carbono?",
+  "o": [
+   "O₂C₂",
+   "CO",
+   "C₂O",
+   "CO₂"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué valor de pH tiene una sustancia neutra?",
+  "o": [
+   "1",
+   "14",
+   "7",
+   "0"
+  ],
+  "a": 2
+ },
+ {
+  "q": "Una sustancia con pH 2, ¿cómo es?",
+  "o": [
+   "Ácida",
+   "Básica",
+   "Neutra",
+   "Salina"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué gas se usa para inflar globos que flotan en el aire?",
+  "o": [
+   "Helio",
+   "Oxígeno",
+   "Dióxido de carbono",
+   "Nitrógeno"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Cuál es el único metal líquido a temperatura ambiente?",
+  "o": [
+   "Aluminio",
+   "Plomo",
+   "Estaño",
+   "Mercurio"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué gas protege a la Tierra de los rayos ultravioleta en la capa alta?",
+  "o": [
+   "Metano",
+   "Ozono",
+   "Argón",
+   "Nitrógeno"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Cuál es el material natural más duro?",
+  "o": [
+   "Hierro",
+   "Cuarzo",
+   "Granito",
+   "Diamante"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿De qué elemento está formado el diamante?",
+  "o": [
+   "Silicio",
+   "Carbono",
+   "Cuarzo",
+   "Calcio"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué partícula del átomo tiene carga positiva?",
+  "o": [
+   "Fotón",
+   "Protón",
+   "Electrón",
+   "Neutrón"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué partícula del núcleo atómico no tiene carga?",
+  "o": [
+   "Electrón",
+   "Ion",
+   "Neutrón",
+   "Protón"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué científico es conocido como el padre de la química moderna?",
+  "o": [
+   "Antoine Lavoisier",
+   "Robert Boyle",
+   "Isaac Newton",
+   "Alfred Nobel"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué científica ganó dos premios Nobel por sus estudios de radiactividad?",
+  "o": [
+   "Marie Curie",
+   "Ada Lovelace",
+   "Rosalind Franklin",
+   "Lise Meitner"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué elemento descubrió Marie Curie y nombró por su país natal?",
+  "o": [
+   "Radio",
+   "Polonio",
+   "Uranio",
+   "Francio"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Cómo se llama el paso de sólido a líquido?",
+  "o": [
+   "Fusión",
+   "Sublimación",
+   "Evaporación",
+   "Condensación"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Cómo se llama el paso de gas a líquido?",
+  "o": [
+   "Fusión",
+   "Solidificación",
+   "Sublimación",
+   "Condensación"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Cómo se llama el paso directo de sólido a gas?",
+  "o": [
+   "Evaporación",
+   "Fusión",
+   "Condensación",
+   "Sublimación"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿A qué temperatura se congela el agua, en grados Celsius?",
+  "o": [
+   "0 °C",
+   "4 °C",
+   "32 °C",
+   "-10 °C"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué metal se usa en la mayoría de los cables eléctricos?",
+  "o": [
+   "Plomo",
+   "Cobre",
+   "Hierro",
+   "Oro"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué aleación se forma con hierro y carbono?",
+  "o": [
+   "Peltre",
+   "Latón",
+   "Acero",
+   "Bronce"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué aleación se forma con cobre y estaño?",
+  "o": [
+   "Latón",
+   "Bronce",
+   "Alpaca",
+   "Acero"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué gas huele a huevo podrido?",
+  "o": [
+   "Ozono",
+   "Metano",
+   "Sulfuro de hidrógeno",
+   "Amoníaco"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué gas es el principal componente del gas natural?",
+  "o": [
+   "Propano",
+   "Metano",
+   "Hidrógeno",
+   "Butano"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué se oxida y forma herrumbre?",
+  "o": [
+   "Vidrio",
+   "Oro",
+   "Plástico",
+   "Hierro"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué proporción del aire es oxígeno, aproximadamente?",
+  "o": [
+   "50 %",
+   "21 %",
+   "78 %",
+   "5 %"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué elemento es esencial en la composición de la clorofila?",
+  "o": [
+   "Magnesio",
+   "Sodio",
+   "Hierro",
+   "Plomo"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué científico formuló la ley de la gravitación universal?",
+  "o": [
+   "Johannes Kepler",
+   "Albert Einstein",
+   "Galileo Galilei",
+   "Isaac Newton"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Cuál es la velocidad aproximada de la luz en el vacío?",
+  "o": [
+   "30.000 km/s",
+   "1.000.000 km/s",
+   "300.000 km/s",
+   "3.000 km/s"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué viaja más rápido, la luz o el sonido?",
+  "o": [
+   "Van igual",
+   "Depende del día",
+   "El sonido",
+   "La luz"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿En qué unidad se mide la energía en el Sistema Internacional?",
+  "o": [
+   "Joule",
+   "Newton",
+   "Watt",
+   "Voltio"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿En qué unidad se mide la potencia?",
+  "o": [
+   "Pascal",
+   "Watt",
+   "Joule",
+   "Ohm"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿En qué unidad se mide la resistencia eléctrica?",
+  "o": [
+   "Amperio",
+   "Watt",
+   "Ohm",
+   "Voltio"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿En qué unidad se mide la intensidad de corriente eléctrica?",
+  "o": [
+   "Amperio",
+   "Voltio",
+   "Ohm",
+   "Joule"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿En qué unidad se mide la frecuencia?",
+  "o": [
+   "Newton",
+   "Decibel",
+   "Pascal",
+   "Hertz"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿En qué unidad se mide la presión?",
+  "o": [
+   "Watt",
+   "Pascal",
+   "Joule",
+   "Kelvin"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué unidad mide la intensidad del sonido?",
+  "o": [
+   "Hertz",
+   "Lumen",
+   "Tesla",
+   "Decibel"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Cuál es la fórmula más famosa de Einstein?",
+  "o": [
+   "a² + b² = c²",
+   "E = mc²",
+   "V = IR",
+   "F = ma"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué establece la segunda ley de Newton?",
+  "o": [
+   "E = mc²",
+   "Toda acción tiene reacción",
+   "F = m · a",
+   "Un cuerpo en reposo sigue en reposo"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué dice la tercera ley de Newton?",
+  "o": [
+   "La energía no se crea ni se destruye",
+   "F = m · a",
+   "Los cuerpos caen igual en el vacío",
+   "Toda acción tiene una reacción igual y opuesta"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué principio dice que un cuerpo sumergido recibe un empuje hacia arriba?",
+  "o": [
+   "Ley de Ohm",
+   "Principio de Pascal",
+   "Ley de Hooke",
+   "Principio de Arquímedes"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué exclamó Arquímedes, según la leyenda, al descubrir su principio?",
+  "o": [
+   "¡Eureka!",
+   "¡Voilà!",
+   "¡Ajá!",
+   "¡Bingo!"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué fenómeno separa la luz blanca en colores al pasar por un prisma?",
+  "o": [
+   "Reflexión",
+   "Dispersión",
+   "Difracción",
+   "Polarización"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Cuál es el cero absoluto en grados Celsius, aproximadamente?",
+  "o": [
+   "0 °C",
+   "-100 °C",
+   "-460 °C",
+   "-273 °C"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué escala de temperatura parte del cero absoluto?",
+  "o": [
+   "Kelvin",
+   "Fahrenheit",
+   "Réaumur",
+   "Celsius"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué instrumento mide la temperatura?",
+  "o": [
+   "Anemómetro",
+   "Termómetro",
+   "Higrómetro",
+   "Barómetro"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué instrumento mide la presión atmosférica?",
+  "o": [
+   "Odómetro",
+   "Termómetro",
+   "Sismógrafo",
+   "Barómetro"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué instrumento se usa para ver objetos muy pequeños?",
+  "o": [
+   "Microscopio",
+   "Periscopio",
+   "Telescopio",
+   "Estetoscopio"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Quién perfeccionó el telescopio y observó las lunas de Júpiter en 1610?",
+  "o": [
+   "Nicolás Copérnico",
+   "Galileo Galilei",
+   "Tycho Brahe",
+   "Isaac Newton"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué fuerza nos mantiene pegados al suelo?",
+  "o": [
+   "Fricción",
+   "Inercia",
+   "Gravedad",
+   "Magnetismo"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué fuerza se opone al deslizamiento entre dos superficies?",
+  "o": [
+   "Gravedad",
+   "Empuje",
+   "Rozamiento",
+   "Tensión"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué tipo de energía tiene un cuerpo en movimiento?",
+  "o": [
+   "Cinética",
+   "Química",
+   "Nuclear",
+   "Potencial"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué tipo de energía obtienen los paneles solares?",
+  "o": [
+   "Geotérmica",
+   "Mareomotriz",
+   "Eólica",
+   "Solar"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué energía aprovechan los molinos de viento?",
+  "o": [
+   "Hidráulica",
+   "Eólica",
+   "Solar",
+   "Nuclear"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué energía usan las represas como Salto Grande?",
+  "o": [
+   "Nuclear",
+   "Eólica",
+   "Hidroeléctrica",
+   "Geotérmica"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué polos de un imán se atraen?",
+  "o": [
+   "Polos opuestos",
+   "Ninguno",
+   "Polos iguales",
+   "Solo el norte"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Hacia dónde apunta la aguja de una brújula?",
+  "o": [
+   "Al Sol",
+   "Al este",
+   "Al norte magnético",
+   "Al sur geográfico"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué tipo de onda es el sonido?",
+  "o": [
+   "Gravitacional",
+   "Electromagnética",
+   "Nuclear",
+   "Mecánica"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué inventor popularizó la bombilla eléctrica?",
+  "o": [
+   "Alexander Graham Bell",
+   "Thomas Edison",
+   "James Watt",
+   "Nikola Tesla"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué inventor es famoso por la corriente alterna?",
+  "o": [
+   "Michael Faraday",
+   "Nikola Tesla",
+   "André-Marie Ampère",
+   "Thomas Edison"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿A quién se atribuye la invención del teléfono?",
+  "o": [
+   "Samuel Morse",
+   "Alexander Graham Bell",
+   "Thomas Edison",
+   "Guglielmo Marconi"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Quién inventó la radio?",
+  "o": [
+   "Thomas Edison",
+   "Guglielmo Marconi",
+   "Nikola Tesla",
+   "Samuel Morse"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué inventor perfeccionó la máquina de vapor en el siglo XVIII?",
+  "o": [
+   "James Watt",
+   "Robert Fulton",
+   "Henry Ford",
+   "George Stephenson"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué científico famoso estudió los agujeros negros desde una silla de ruedas?",
+  "o": [
+   "Carl Sagan",
+   "Neil deGrasse Tyson",
+   "Albert Einstein",
+   "Stephen Hawking"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué partícula de luz describió Einstein?",
+  "o": [
+   "Neutrino",
+   "Quark",
+   "Fotón",
+   "Bosón de Higgs"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué color tiene la luz de mayor longitud de onda en el arcoíris?",
+  "o": [
+   "Violeta",
+   "Azul",
+   "Verde",
+   "Rojo"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Por qué el cielo se ve azul?",
+  "o": [
+   "Refleja el océano",
+   "El oxígeno es azul",
+   "La atmósfera dispersa más la luz azul",
+   "Por el ozono"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Cuál es el planeta más grande del Sistema Solar?",
+  "o": [
+   "Júpiter",
+   "Neptuno",
+   "Tierra",
+   "Saturno"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué planeta es conocido como el planeta rojo?",
+  "o": [
+   "Venus",
+   "Marte",
+   "Mercurio",
+   "Júpiter"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué planeta es famoso por sus grandes anillos?",
+  "o": [
+   "Mercurio",
+   "Marte",
+   "Venus",
+   "Saturno"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Cuál es el planeta más caliente del Sistema Solar?",
+  "o": [
+   "Marte",
+   "Júpiter",
+   "Venus",
+   "Mercurio"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Cuál es el planeta más lejano del Sol?",
+  "o": [
+   "Plutón",
+   "Saturno",
+   "Urano",
+   "Neptuno"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué cuerpo dejó de considerarse planeta en 2006?",
+  "o": [
+   "Plutón",
+   "La Luna",
+   "Ceres",
+   "Neptuno"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué planeta gira 'acostado', con su eje muy inclinado?",
+  "o": [
+   "Marte",
+   "Venus",
+   "Urano",
+   "Neptuno"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Cuánto tarda la Tierra en dar una vuelta alrededor del Sol?",
+  "o": [
+   "30 días",
+   "Unos 100 días",
+   "24 horas",
+   "Unos 365 días"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Cuánto tarda la Tierra en girar sobre su propio eje?",
+  "o": [
+   "12 horas",
+   "Unas 24 horas",
+   "Unos 365 días",
+   "Una semana"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Cuánto tarda la luz del Sol en llegar a la Tierra?",
+  "o": [
+   "Unos 8 minutos",
+   "Una hora",
+   "Un día",
+   "Unos 8 segundos"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Quién fue el primer ser humano en pisar la Luna?",
+  "o": [
+   "Michael Collins",
+   "Neil Armstrong",
+   "Buzz Aldrin",
+   "Yuri Gagarin"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿En qué año llegó el ser humano a la Luna?",
+  "o": [
+   "1981",
+   "1959",
+   "1975",
+   "1969"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Cómo se llamó la misión que llevó al hombre a la Luna por primera vez?",
+  "o": [
+   "Apolo 11",
+   "Géminis 4",
+   "Vostok 1",
+   "Apolo 13"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Cuál es la estrella más cercana a la Tierra?",
+  "o": [
+   "El Sol",
+   "Sirio",
+   "Betelgeuse",
+   "Próxima Centauri"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Cuál es la estrella más brillante del cielo nocturno?",
+  "o": [
+   "Vega",
+   "Polaris",
+   "Sirio",
+   "Betelgeuse"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué fenómeno ocurre cuando la Luna tapa al Sol?",
+  "o": [
+   "Eclipse solar",
+   "Solsticio",
+   "Equinoccio",
+   "Eclipse lunar"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué produce las mareas en los océanos?",
+  "o": [
+   "La rotación de Marte",
+   "Los terremotos",
+   "El viento",
+   "La atracción de la Luna"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Cómo se llama el satélite natural de la Tierra?",
+  "o": [
+   "Fobos",
+   "Titán",
+   "La Luna",
+   "Europa"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Cuál es el satélite más grande del Sistema Solar?",
+  "o": [
+   "La Luna",
+   "Ío",
+   "Ganímedes",
+   "Titán"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué es un año luz?",
+  "o": [
+   "Una distancia",
+   "Una unidad de brillo",
+   "Un tiempo",
+   "Una velocidad"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Cómo se llama el telescopio espacial lanzado en 1990?",
+  "o": [
+   "James Webb",
+   "Hubble",
+   "Galileo",
+   "Kepler"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué telescopio espacial, lanzado en 2021, observa en infrarrojo?",
+  "o": [
+   "James Webb",
+   "Hubble",
+   "Chandra",
+   "Spitzer"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué es una estrella fugaz en realidad?",
+  "o": [
+   "Un planeta lejano",
+   "Un meteoro que arde en la atmósfera",
+   "Una estrella que se cae",
+   "Un satélite"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué nombre recibe un cuerpo de hielo y polvo con cola brillante?",
+  "o": [
+   "Asteroide",
+   "Meteorito",
+   "Nebulosa",
+   "Cometa"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Cómo se llama el famoso cometa que pasa cada 76 años?",
+  "o": [
+   "Shoemaker",
+   "Encke",
+   "Hale-Bopp",
+   "Halley"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Dónde está el cinturón principal de asteroides?",
+  "o": [
+   "Entre Marte y Júpiter",
+   "Más allá de Neptuno",
+   "Entre la Tierra y Marte",
+   "Entre Venus y la Tierra"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué agencia espacial es la de Estados Unidos?",
+  "o": [
+   "Roscosmos",
+   "ESA",
+   "NASA",
+   "JAXA"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Cómo se llama el robot de la NASA que aterrizó en Marte en 2021?",
+  "o": [
+   "Spirit",
+   "Opportunity",
+   "Perseverance",
+   "Curiosity"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué nombre recibe la explosión de una estrella masiva al morir?",
+  "o": [
+   "Púlsar",
+   "Supernova",
+   "Quásar",
+   "Nebulosa"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿De qué nada puede escapar, ni siquiera la luz?",
+  "o": [
+   "Un agujero negro",
+   "Una nebulosa",
+   "Una enana blanca",
+   "Un cometa"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué teoría explica el origen del universo con una gran expansión?",
+  "o": [
+   "Deriva continental",
+   "Big Bang",
+   "Evolución",
+   "Relatividad"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Cómo se llamaba la primera perra en orbitar la Tierra?",
+  "o": [
+   "Strelka",
+   "Laika",
+   "Lassie",
+   "Belka"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué planeta tiene la Gran Mancha Roja?",
+  "o": [
+   "Saturno",
+   "Júpiter",
+   "Venus",
+   "Marte"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué estación espacial orbita la Tierra desde 1998?",
+  "o": [
+   "Tiangong-1",
+   "Skylab",
+   "Mir",
+   "La Estación Espacial Internacional"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Quién fue la primera mujer en viajar al espacio?",
+  "o": [
+   "Mae Jemison",
+   "Valentina Tereshkova",
+   "Svetlana Savítskaya",
+   "Sally Ride"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué órgano bombea la sangre por el cuerpo?",
+  "o": [
+   "Los pulmones",
+   "Los riñones",
+   "El hígado",
+   "El corazón"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué órgano filtra la sangre y produce la orina?",
+  "o": [
+   "El páncreas",
+   "El bazo",
+   "Los riñones",
+   "El hígado"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Cuál es el órgano interno más grande del cuerpo humano?",
+  "o": [
+   "El hígado",
+   "El corazón",
+   "El estómago",
+   "Los pulmones"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué órgano controla todo el sistema nervioso?",
+  "o": [
+   "El estómago",
+   "El hígado",
+   "El cerebro",
+   "El corazón"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Dónde ocurre el intercambio de oxígeno en los pulmones?",
+  "o": [
+   "En la tráquea",
+   "En los alvéolos",
+   "En los bronquios",
+   "En la laringe"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué molécula contiene la información genética?",
+  "o": [
+   "Colesterol",
+   "Glucosa",
+   "ATP",
+   "ADN"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué científicos describieron la doble hélice del ADN en 1953?",
+  "o": [
+   "Watson y Crick",
+   "Darwin y Wallace",
+   "Mendel y Morgan",
+   "Pasteur y Koch"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Quién es considerado el padre de la genética?",
+  "o": [
+   "Gregor Mendel",
+   "Robert Hooke",
+   "Charles Darwin",
+   "Louis Pasteur"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Con qué planta experimentó Mendel?",
+  "o": [
+   "Maíz",
+   "Arvejas",
+   "Rosas",
+   "Trigo"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Cuántos cromosomas tiene una célula humana normal?",
+  "o": [
+   "64",
+   "48",
+   "46",
+   "23"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Cuál es la unidad básica de la vida?",
+  "o": [
+   "El órgano",
+   "La célula",
+   "La molécula",
+   "El átomo"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué parte de la célula contiene el ADN?",
+  "o": [
+   "El citoplasma",
+   "La membrana",
+   "El núcleo",
+   "La pared celular"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué orgánulo produce la energía de la célula?",
+  "o": [
+   "El ribosoma",
+   "La vacuola",
+   "La mitocondria",
+   "El núcleo"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿En qué orgánulo de la célula vegetal ocurre la fotosíntesis?",
+  "o": [
+   "Lisosoma",
+   "Mitocondria",
+   "Núcleo",
+   "Cloroplasto"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué gas liberan las plantas en la fotosíntesis?",
+  "o": [
+   "Dióxido de carbono",
+   "Nitrógeno",
+   "Metano",
+   "Oxígeno"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué pigmento da el color verde a las plantas?",
+  "o": [
+   "Caroteno",
+   "Melanina",
+   "Clorofila",
+   "Hemoglobina"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué científico desarrolló la pasteurización?",
+  "o": [
+   "Edward Jenner",
+   "Alexander Fleming",
+   "Louis Pasteur",
+   "Robert Koch"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Quién creó la primera vacuna, contra la viruela?",
+  "o": [
+   "Robert Koch",
+   "Jonas Salk",
+   "Edward Jenner",
+   "Louis Pasteur"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Contra qué enfermedad desarrolló Jonas Salk una vacuna?",
+  "o": [
+   "Rabia",
+   "Poliomielitis",
+   "Sarampión",
+   "Viruela"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué tipo de microorganismo causa la gripe?",
+  "o": [
+   "Un hongo",
+   "Un parásito",
+   "Una bacteria",
+   "Un virus"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Contra qué son eficaces los antibióticos?",
+  "o": [
+   "Bacterias",
+   "Virus",
+   "Alergias",
+   "Venenos"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué grupo sanguíneo es el donante universal?",
+  "o": [
+   "A positivo",
+   "AB positivo",
+   "B negativo",
+   "O negativo"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué grupo sanguíneo es el receptor universal?",
+  "o": [
+   "A negativo",
+   "B positivo",
+   "AB positivo",
+   "O negativo"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué proteína de la sangre transporta el oxígeno?",
+  "o": [
+   "Insulina",
+   "Colágeno",
+   "Hemoglobina",
+   "Queratina"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué células de la sangre defienden contra infecciones?",
+  "o": [
+   "Plaquetas",
+   "Glóbulos blancos",
+   "Neuronas",
+   "Glóbulos rojos"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué células de la sangre ayudan a la coagulación?",
+  "o": [
+   "Glóbulos blancos",
+   "Linfocitos",
+   "Plaquetas",
+   "Glóbulos rojos"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Cómo se llaman las células del sistema nervioso?",
+  "o": [
+   "Neuronas",
+   "Eritrocitos",
+   "Osteocitos",
+   "Adipocitos"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué hueso protege el cerebro?",
+  "o": [
+   "El cráneo",
+   "La clavícula",
+   "La pelvis",
+   "El esternón"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué músculo es el principal en la respiración?",
+  "o": [
+   "El bíceps",
+   "El abdominal",
+   "El deltoides",
+   "El diafragma"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué proteína forma el pelo y las uñas?",
+  "o": [
+   "Queratina",
+   "Colágeno",
+   "Hemoglobina",
+   "Insulina"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué enfermedad se relaciona con la falta de insulina?",
+  "o": [
+   "Asma",
+   "Hipertensión",
+   "Anemia",
+   "Diabetes"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué causa la anemia ferropénica?",
+  "o": [
+   "Falta de calcio",
+   "Falta de hierro",
+   "Exceso de azúcar",
+   "Falta de sueño"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué mineral fortalece huesos y dientes?",
+  "o": [
+   "Hierro",
+   "Potasio",
+   "Sodio",
+   "Calcio"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Cuál es la temperatura normal aproximada del cuerpo humano?",
+  "o": [
+   "37 °C",
+   "35 °C",
+   "39 °C",
+   "40 °C"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué parte del ojo actúa como lente?",
+  "o": [
+   "El cristalino",
+   "La retina",
+   "El iris",
+   "La pupila"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Dónde se forman las imágenes en el ojo?",
+  "o": [
+   "En el iris",
+   "En la córnea",
+   "En la retina",
+   "En la pupila"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Cuál es el músculo más fuerte en relación a su tamaño?",
+  "o": [
+   "El masetero (mandíbula)",
+   "El glúteo",
+   "El bíceps",
+   "El corazón"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué especialista médico trata el corazón?",
+  "o": [
+   "Neurólogo",
+   "Oftalmólogo",
+   "Dermatólogo",
+   "Cardiólogo"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué especialista médico trata la piel?",
+  "o": [
+   "Dermatólogo",
+   "Cardiólogo",
+   "Pediatra",
+   "Traumatólogo"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué especialista médico trata los ojos?",
+  "o": [
+   "Odontólogo",
+   "Urólogo",
+   "Oftalmólogo",
+   "Otorrino"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué órgano almacena la bilis?",
+  "o": [
+   "El bazo",
+   "La vesícula biliar",
+   "El estómago",
+   "El páncreas"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué ácido produce el estómago para la digestión?",
+  "o": [
+   "Ácido acético",
+   "Ácido sulfúrico",
+   "Ácido cítrico",
+   "Ácido clorhídrico"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué vitamina ayuda a la visión y está en la zanahoria?",
+  "o": [
+   "Vitamina C",
+   "Vitamina D",
+   "Vitamina A",
+   "Vitamina K"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué vitamina es clave para la coagulación de la sangre?",
+  "o": [
+   "Vitamina C",
+   "Vitamina B12",
+   "Vitamina E",
+   "Vitamina K"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué tipo de reproducción no necesita dos progenitores?",
+  "o": [
+   "Cruzada",
+   "Sexual",
+   "Asexual",
+   "Ninguna"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué estudia la botánica?",
+  "o": [
+   "Las rocas",
+   "Los insectos",
+   "Las plantas",
+   "Los animales"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué estudia la zoología?",
+  "o": [
+   "Las plantas",
+   "Las estrellas",
+   "Los animales",
+   "Los hongos"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué estudia la astronomía?",
+  "o": [
+   "Los animales",
+   "Los suelos",
+   "El clima",
+   "Los astros y el universo"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué estudia la geología?",
+  "o": [
+   "El espacio",
+   "Los seres vivos",
+   "La Tierra y sus rocas",
+   "El cuerpo humano"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué estudia la meteorología?",
+  "o": [
+   "Los volcanes",
+   "Los océanos",
+   "El tiempo atmosférico",
+   "Los meteoritos"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué estudia la paleontología?",
+  "o": [
+   "Los minerales",
+   "Los planetas",
+   "Los fósiles",
+   "Los idiomas"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué estudia la ecología?",
+  "o": [
+   "Las rocas",
+   "Las enfermedades",
+   "Los átomos",
+   "La relación de los seres vivos con su ambiente"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿A qué reino pertenecen los champiñones?",
+  "o": [
+   "Hongos",
+   "Bacterias",
+   "Animales",
+   "Plantas"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué nombre recibe un animal que come solo plantas?",
+  "o": [
+   "Omnívoro",
+   "Herbívoro",
+   "Insectívoro",
+   "Carnívoro"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Hace cuántos años se extinguieron los dinosaurios, aproximadamente?",
+  "o": [
+   "660 mil",
+   "1.000 millones",
+   "66 millones",
+   "6 millones"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué gas, aumentado por el ser humano, causa el efecto invernadero?",
+  "o": [
+   "Dióxido de carbono",
+   "Neón",
+   "Argón",
+   "Helio"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Cuál es la capa más externa de la Tierra?",
+  "o": [
+   "El manto",
+   "El núcleo",
+   "La astenosfera",
+   "La corteza"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿De qué está formado principalmente el núcleo de la Tierra?",
+  "o": [
+   "Carbono y azufre",
+   "Roca y agua",
+   "Hierro y níquel",
+   "Oro y plata"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué instrumento registra los terremotos?",
+  "o": [
+   "Pluviómetro",
+   "Barómetro",
+   "Sismógrafo",
+   "Altímetro"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué escala mide la magnitud de los terremotos?",
+  "o": [
+   "Escala de Richter",
+   "Escala de Mohs",
+   "Escala de Beaufort",
+   "Escala de Kelvin"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Cómo se llama la roca fundida dentro de la Tierra?",
+  "o": [
+   "Basalto",
+   "Magma",
+   "Lava",
+   "Granito"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué teoría explica el movimiento de los continentes?",
+  "o": [
+   "Tectónica de placas",
+   "Relatividad",
+   "Big Bang",
+   "Selección natural"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Cómo se llamaba el supercontinente que reunía todas las tierras?",
+  "o": [
+   "Pangea",
+   "Atlántida",
+   "Gondwana",
+   "Laurasia"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué capa de la atmósfera es la más cercana a la superficie?",
+  "o": [
+   "Termosfera",
+   "Mesosfera",
+   "Troposfera",
+   "Estratosfera"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué porcentaje de la superficie terrestre cubre el agua, aproximadamente?",
+  "o": [
+   "30 %",
+   "71 %",
+   "50 %",
+   "90 %"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué tipo de roca se forma al enfriarse el magma?",
+  "o": [
+   "Ígnea",
+   "Sedimentaria",
+   "Metamórfica",
+   "Caliza"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué fenómeno produce el trueno?",
+  "o": [
+   "La expansión del aire por el rayo",
+   "El viento fuerte",
+   "La lluvia",
+   "El choque de nubes"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Cómo se llama el ciclo del agua al caer de las nubes?",
+  "o": [
+   "Evaporación",
+   "Condensación",
+   "Infiltración",
+   "Precipitación"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Cuánto vale aproximadamente el número pi?",
+  "o": [
+   "3,14",
+   "3,41",
+   "2,71",
+   "1,61"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué teorema dice que a² + b² = c² en un triángulo rectángulo?",
+  "o": [
+   "Teorema de Euclides",
+   "Teorema de Fermat",
+   "Teorema de Tales",
+   "Teorema de Pitágoras"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Cuántos grados suman los ángulos internos de un triángulo?",
+  "o": [
+   "90°",
+   "270°",
+   "360°",
+   "180°"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Cuánto es 2 elevado a la 10?",
+  "o": [
+   "2048",
+   "1000",
+   "512",
+   "1024"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Cuántos milímetros hay en un metro?",
+  "o": [
+   "10",
+   "100",
+   "10.000",
+   "1000"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Cómo se llama un polígono de cinco lados?",
+  "o": [
+   "Cuadrilátero",
+   "Heptágono",
+   "Pentágono",
+   "Hexágono"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué significa la sigla CPU en una computadora?",
+  "o": [
+   "Unidad de potencia continua",
+   "Centro de programas útiles",
+   "Control personal de usuario",
+   "Unidad central de procesamiento"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Quién cofundó Microsoft junto a Paul Allen?",
+  "o": [
+   "Mark Zuckerberg",
+   "Bill Gates",
+   "Steve Jobs",
+   "Larry Page"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Quién cofundó Apple junto a Steve Wozniak?",
+  "o": [
+   "Elon Musk",
+   "Jeff Bezos",
+   "Steve Jobs",
+   "Bill Gates"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Quién es considerado el padre de la computación moderna y descifró Enigma?",
+  "o": [
+   "Tim Berners-Lee",
+   "Charles Babbage",
+   "Alan Turing",
+   "John von Neumann"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué significan las siglas RAM?",
+  "o": [
+   "Rápido almacenamiento magnético",
+   "Memoria de acceso aleatorio",
+   "Registro automático de memoria",
+   "Red de alta memoria"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Cuántos megabytes tiene aproximadamente un gigabyte?",
+  "o": [
+   "1024",
+   "100",
+   "1.000.000",
+   "10"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué tipo de onda usa el wifi para transmitir datos?",
+  "o": [
+   "Ondas de radio",
+   "Rayos gamma",
+   "Rayos X",
+   "Ondas de sonido"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué inventó Samuel Morse?",
+  "o": [
+   "El telégrafo y su código",
+   "La radio",
+   "La fotografía",
+   "El teléfono"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué medio de transporte inventó Karl Benz en 1886?",
+  "o": [
+   "El avión",
+   "La bicicleta",
+   "El tren",
+   "El automóvil"
+  ],
+  "a": 3
+ }
+]

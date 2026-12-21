@@ -1,0 +1,2002 @@
+[
+ {
+  "q": "¿En qué país están las pirámides de Guiza?",
+  "o": [
+   "Irak",
+   "México",
+   "Egipto",
+   "Sudán"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Para qué se construyeron las grandes pirámides de Egipto?",
+  "o": [
+   "Como templos al Sol",
+   "Como graneros",
+   "Como fortalezas",
+   "Como tumbas de faraones"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué faraón niño es famoso por su tumba encontrada casi intacta en 1922?",
+  "o": [
+   "Ramsés II",
+   "Tutankamón",
+   "Akenatón",
+   "Keops"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Quién descubrió la tumba de Tutankamón?",
+  "o": [
+   "Jean-François Champollion",
+   "Heinrich Schliemann",
+   "Howard Carter",
+   "Indiana Jones"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué reina egipcia fue amante de Julio César y de Marco Antonio?",
+  "o": [
+   "Hatshepsut",
+   "Cleopatra",
+   "Nefertiti",
+   "Isis"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué piedra permitió descifrar los jeroglíficos egipcios?",
+  "o": [
+   "La piedra filosofal",
+   "La piedra de Moisés",
+   "La piedra de Rosetta",
+   "La piedra del Sol"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Quién descifró los jeroglíficos egipcios?",
+  "o": [
+   "Howard Carter",
+   "Heródoto",
+   "Napoleón Bonaparte",
+   "Jean-François Champollion"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Cómo se llamaba la escritura de los antiguos egipcios?",
+  "o": [
+   "Ideogramas",
+   "Jeroglíficos",
+   "Runas",
+   "Cuneiforme"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué civilización inventó la escritura cuneiforme?",
+  "o": [
+   "Los egipcios",
+   "Los griegos",
+   "Los sumerios",
+   "Los chinos"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Entre qué dos ríos estaba Mesopotamia?",
+  "o": [
+   "Nilo y Jordán",
+   "Danubio y Rin",
+   "Indo y Ganges",
+   "Tigris y Éufrates"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué rey babilonio creó uno de los primeros códigos de leyes?",
+  "o": [
+   "Darío",
+   "Hammurabi",
+   "Nabucodonosor",
+   "Ciro"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Cómo se llama la ley del «ojo por ojo, diente por diente»?",
+  "o": [
+   "Ley de las XII Tablas",
+   "Ley Sálica",
+   "Ley Seca",
+   "Ley del Talión"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué maravilla del mundo antiguo es la única que sigue en pie?",
+  "o": [
+   "Los Jardines Colgantes de Babilonia",
+   "El Faro de Alejandría",
+   "La Gran Pirámide de Guiza",
+   "El Coloso de Rodas"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿En qué ciudad estaba la famosa biblioteca que reunió el saber antiguo?",
+  "o": [
+   "Atenas",
+   "Cartago",
+   "Alejandría",
+   "Roma"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué ciudad griega es considerada la cuna de la democracia?",
+  "o": [
+   "Esparta",
+   "Tebas",
+   "Corinto",
+   "Atenas"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué ciudad griega era famosa por su sociedad guerrera?",
+  "o": [
+   "Esparta",
+   "Atenas",
+   "Delfos",
+   "Olimpia"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Cuántos espartanos, según la tradición, defendieron el paso de las Termópilas?",
+  "o": [
+   "300",
+   "30",
+   "100",
+   "1000"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué rey espartano murió en las Termópilas?",
+  "o": [
+   "Jerjes",
+   "Leónidas",
+   "Pericles",
+   "Agamenón"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué rey persa invadió Grecia y luchó en las Termópilas?",
+  "o": [
+   "Artajerjes",
+   "Jerjes",
+   "Darío III",
+   "Ciro el Grande"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué batalla del 490 a. C. dio origen a la carrera de 42 km?",
+  "o": [
+   "Termópilas",
+   "Salamina",
+   "Platea",
+   "Maratón"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué filósofo griego fue maestro de Alejandro Magno?",
+  "o": [
+   "Aristóteles",
+   "Platón",
+   "Sócrates",
+   "Pitágoras"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué filósofo fue condenado a beber cicuta?",
+  "o": [
+   "Platón",
+   "Sócrates",
+   "Diógenes",
+   "Aristóteles"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué discípulo de Sócrates fundó la Academia?",
+  "o": [
+   "Zenón",
+   "Aristóteles",
+   "Epicuro",
+   "Platón"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué poeta griego escribió la Ilíada y la Odisea?",
+  "o": [
+   "Virgilio",
+   "Homero",
+   "Esopo",
+   "Sófocles"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué ciudad sitiaron los griegos con un caballo de madera?",
+  "o": [
+   "Micenas",
+   "Troya",
+   "Esparta",
+   "Atenas"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué templo de Atenas está dedicado a la diosa Atenea?",
+  "o": [
+   "El Erecteón",
+   "El Panteón",
+   "El Coliseo",
+   "El Partenón"
+  ],
+  "a": 3
+ },
+ {
+  "q": "Según la leyenda, ¿quiénes fundaron Roma?",
+  "o": [
+   "Rómulo y Remo",
+   "Cástor y Pólux",
+   "Julio y César",
+   "Eneas y Dido"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué animal amamantó a Rómulo y Remo según la leyenda?",
+  "o": [
+   "Una loba",
+   "Una osa",
+   "Una cabra",
+   "Una leona"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿En qué año se fundó Roma según la tradición?",
+  "o": [
+   "44 a. C.",
+   "476 d. C.",
+   "1000 a. C.",
+   "753 a. C."
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué famoso líder romano fue asesinado en los idus de marzo del 44 a. C.?",
+  "o": [
+   "Augusto",
+   "Julio César",
+   "Nerón",
+   "Calígula"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué frase se atribuye a César al morir, dirigida a su protegido?",
+  "o": [
+   "«Roma no paga traidores»",
+   "«Vine, vi, vencí»",
+   "«La suerte está echada»",
+   "«¿Tú también, Bruto?»"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué río cruzó César diciendo «la suerte está echada»?",
+  "o": [
+   "El Rubicón",
+   "El Rin",
+   "El Tíber",
+   "El Po"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué frase dijo César tras una rápida victoria?",
+  "o": [
+   "«Carpe diem»",
+   "«Divide y vencerás»",
+   "«Vine, vi, vencí»",
+   "«Pan y circo»"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué emperador romano es acusado de incendiar Roma en el año 64?",
+  "o": [
+   "Calígula",
+   "Marco Aurelio",
+   "Nerón",
+   "Trajano"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué emperador romano legalizó el cristianismo?",
+  "o": [
+   "Nerón",
+   "Diocleciano",
+   "Constantino",
+   "Adriano"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué anfiteatro romano acogía luchas de gladiadores?",
+  "o": [
+   "El Partenón",
+   "El Foro",
+   "El Coliseo",
+   "El Circo Máximo"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué gladiador encabezó una gran rebelión de esclavos contra Roma?",
+  "o": [
+   "Espartaco",
+   "Atila",
+   "Máximo",
+   "Vercingétorix"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué muralla mandó construir un emperador romano en Britania?",
+  "o": [
+   "El Muro de Berlín",
+   "La Gran Muralla",
+   "El Muro de las Lamentaciones",
+   "El Muro de Adriano"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué rey de los hunos fue llamado «el azote de Dios»?",
+  "o": [
+   "Atila",
+   "Alarico",
+   "Genserico",
+   "Odoacro"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué pueblo saqueó Roma en el año 410?",
+  "o": [
+   "Los visigodos",
+   "Los mongoles",
+   "Los árabes",
+   "Los vikingos"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué capital tuvo el Imperio romano de Oriente?",
+  "o": [
+   "Constantinopla",
+   "Atenas",
+   "Roma",
+   "Alejandría"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Cuál es el nombre actual de Constantinopla?",
+  "o": [
+   "Sofía",
+   "Atenas",
+   "Estambul",
+   "Ankara"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué famosa muralla se construyó en China para frenar invasiones del norte?",
+  "o": [
+   "El Muro Atlántico",
+   "La Línea Maginot",
+   "La Gran Muralla",
+   "El Muro de Adriano"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué ejército de estatuas se encontró en la tumba del primer emperador chino?",
+  "o": [
+   "Los inmortales",
+   "Los samuráis de piedra",
+   "Los guerreros de terracota",
+   "Los soldados de jade"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué ruta comercial unía China con el Mediterráneo?",
+  "o": [
+   "La Ruta de la Seda",
+   "La Ruta del Oro",
+   "El Camino Real",
+   "La Ruta de las Especias"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿En qué país nació Buda?",
+  "o": [
+   "Japón",
+   "China",
+   "Tailandia",
+   "Nepal"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿En qué ciudad nació Jesús según los Evangelios?",
+  "o": [
+   "Belén",
+   "Nazaret",
+   "Jericó",
+   "Jerusalén"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué profeta fundó el islam?",
+  "o": [
+   "Alí",
+   "Mahoma",
+   "Moisés",
+   "Abraham"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Cuál es la ciudad más sagrada del islam?",
+  "o": [
+   "La Meca",
+   "Medina",
+   "Jerusalén",
+   "Bagdad"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué emperador fue coronado en Roma en el año 800?",
+  "o": [
+   "Carlomagno",
+   "Clodoveo",
+   "Otón I",
+   "Federico Barbarroja"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué pueblo escandinavo saqueaba las costas europeas en barcos?",
+  "o": [
+   "Los godos",
+   "Los celtas",
+   "Los magiares",
+   "Los vikingos"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué vikingo llegó a Norteamérica alrededor del año 1000?",
+  "o": [
+   "Erik el Rojo",
+   "Ragnar Lodbrok",
+   "Harald Bluetooth",
+   "Leif Erikson"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Cómo se llamaron las expediciones militares cristianas a Tierra Santa?",
+  "o": [
+   "Las Guerras Púnicas",
+   "Las Cruzadas",
+   "La Yihad",
+   "La Reconquista"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué ciudad querían recuperar los cruzados?",
+  "o": [
+   "La Meca",
+   "Constantinopla",
+   "Roma",
+   "Jerusalén"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué sultán reconquistó Jerusalén en 1187?",
+  "o": [
+   "Solimán",
+   "Mehmed II",
+   "Harún al-Rashid",
+   "Saladino"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué rey inglés fue apodado «Corazón de León»?",
+  "o": [
+   "Juan sin Tierra",
+   "Eduardo I",
+   "Enrique VIII",
+   "Ricardo I"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué documento firmó Juan sin Tierra en 1215 limitando el poder real?",
+  "o": [
+   "El Edicto de Nantes",
+   "La Bula de Oro",
+   "La Declaración de Derechos",
+   "La Carta Magna"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Cómo se llamaba la organización social medieval de señores y vasallos?",
+  "o": [
+   "Feudalismo",
+   "Comunismo",
+   "Absolutismo",
+   "Capitalismo"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué epidemia mató a un tercio de Europa en el siglo XIV?",
+  "o": [
+   "La peste negra",
+   "La viruela",
+   "El cólera",
+   "La gripe española"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué animal propagaba la peste negra a través de sus pulgas?",
+  "o": [
+   "El murciélago",
+   "El mosquito",
+   "La rata",
+   "El cerdo"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué conflicto enfrentó a Inglaterra y Francia entre 1337 y 1453?",
+  "o": [
+   "La Guerra de los Cien Años",
+   "La Guerra de las Dos Rosas",
+   "La Guerra de los Treinta Años",
+   "La Guerra de los Siete Años"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué joven francesa lideró tropas y murió en la hoguera en 1431?",
+  "o": [
+   "Catalina de Médici",
+   "Juana de Arco",
+   "María Antonieta",
+   "Leonor de Aquitania"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué imperio fundó Gengis Kan?",
+  "o": [
+   "El Imperio persa",
+   "El Imperio chino Ming",
+   "El Imperio mongol",
+   "El Imperio otomano"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué viajero veneciano llegó a la corte de Kublai Kan?",
+  "o": [
+   "Vasco da Gama",
+   "Marco Polo",
+   "Cristóbal Colón",
+   "Américo Vespucio"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿En qué año cayó Constantinopla en manos de los otomanos?",
+  "o": [
+   "1066",
+   "1492",
+   "1204",
+   "1453"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué sultán otomano conquistó Constantinopla?",
+  "o": [
+   "Osmán I",
+   "Mehmed II",
+   "Saladino",
+   "Solimán el Magnífico"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿En qué año invadieron Inglaterra los normandos en la batalla de Hastings?",
+  "o": [
+   "1215",
+   "1066",
+   "1492",
+   "966"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Cómo se llamó el territorio musulmán de la península ibérica?",
+  "o": [
+   "Al-Ándalus",
+   "El Califato de Bagdad",
+   "El Sultanato de Delhi",
+   "El Imperio otomano"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué monumento nazarí está en Granada?",
+  "o": [
+   "La Giralda",
+   "La Alhambra",
+   "El Escorial",
+   "La Mezquita de Córdoba"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué reyes completaron la Reconquista tomando Granada en 1492?",
+  "o": [
+   "Felipe II y María Tudor",
+   "Los Reyes Católicos",
+   "Alfonso X y Violante",
+   "Carlos V e Isabel de Portugal"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué reinos unieron Isabel y Fernando con su matrimonio?",
+  "o": [
+   "Portugal y Galicia",
+   "Castilla y Portugal",
+   "Castilla y Aragón",
+   "León y Navarra"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué héroe castellano del siglo XI es conocido como el Cid?",
+  "o": [
+   "Fernán González",
+   "Alfonso VI",
+   "Rodrigo Díaz de Vivar",
+   "Pelayo"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿En qué país comenzó el Renacimiento?",
+  "o": [
+   "Francia",
+   "Italia",
+   "Inglaterra",
+   "España"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué familia de banqueros fue mecenas del Renacimiento en Florencia?",
+  "o": [
+   "Los Sforza",
+   "Los Habsburgo",
+   "Los Borgia",
+   "Los Médici"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Quién pintó la Última Cena?",
+  "o": [
+   "Botticelli",
+   "Miguel Ángel",
+   "Leonardo da Vinci",
+   "Rafael"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Quién pintó la bóveda de la Capilla Sixtina?",
+  "o": [
+   "Miguel Ángel",
+   "Leonardo da Vinci",
+   "Rafael",
+   "Tiziano"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué escritor italiano escribió «El príncipe»?",
+  "o": [
+   "Dante Alighieri",
+   "Boccaccio",
+   "Nicolás Maquiavelo",
+   "Petrarca"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué monje alemán inició la Reforma protestante en 1517?",
+  "o": [
+   "Erasmo de Rotterdam",
+   "Juan Calvino",
+   "Enrique VIII",
+   "Martín Lutero"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué rey inglés rompió con Roma para poder divorciarse?",
+  "o": [
+   "Eduardo VI",
+   "Enrique VIII",
+   "Jacobo I",
+   "Ricardo III"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Cuántas esposas tuvo Enrique VIII?",
+  "o": [
+   "Tres",
+   "Seis",
+   "Cuatro",
+   "Ocho"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Cómo se llamaban las tres carabelas de Colón?",
+  "o": [
+   "La Pinta, La Niña y la Santa María",
+   "La Victoria, La Trinidad y la Concepción",
+   "La Pinta, La Victoria y la Santa Clara",
+   "La Niña, La Esperanza y la San Juan"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Desde qué puerto partió Colón en 1492?",
+  "o": [
+   "Cádiz",
+   "Sevilla",
+   "Lisboa",
+   "Palos de la Frontera"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué navegante portugués llegó a la India por mar rodeando África?",
+  "o": [
+   "Fernando de Magallanes",
+   "Vasco da Gama",
+   "Bartolomé Díaz",
+   "Pedro Álvares Cabral"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué navegante portugués llegó a Brasil en 1500?",
+  "o": [
+   "Fernando de Magallanes",
+   "Vasco da Gama",
+   "Pedro Álvares Cabral",
+   "Américo Vespucio"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué expedición completó la primera vuelta al mundo?",
+  "o": [
+   "La de Drake",
+   "La de Colón",
+   "La de Magallanes y Elcano",
+   "La de Vasco da Gama"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Quién completó la primera vuelta al mundo tras la muerte de Magallanes?",
+  "o": [
+   "Américo Vespucio",
+   "Juan Sebastián Elcano",
+   "Francis Drake",
+   "Hernán Cortés"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿De quién toma su nombre el continente americano?",
+  "o": [
+   "Alonso de Ojeda",
+   "Amerigo Colombo",
+   "Américo Vespucio",
+   "Cristóbal Colón"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué conquistador español derrotó a los aztecas?",
+  "o": [
+   "Diego de Almagro",
+   "Francisco Pizarro",
+   "Pedro de Valdivia",
+   "Hernán Cortés"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué conquistador español derrotó a los incas?",
+  "o": [
+   "Francisco Pizarro",
+   "Vasco Núñez de Balboa",
+   "Pedro de Mendoza",
+   "Hernán Cortés"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué emperador azteca gobernaba cuando llegó Cortés?",
+  "o": [
+   "Cuauhtémoc",
+   "Tupac Amaru",
+   "Moctezuma",
+   "Atahualpa"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué emperador inca fue capturado por Pizarro?",
+  "o": [
+   "Huáscar",
+   "Manco Cápac",
+   "Pachacútec",
+   "Atahualpa"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Cuál era la capital del Imperio azteca?",
+  "o": [
+   "Teotihuacán",
+   "Tenochtitlan",
+   "Chichén Itzá",
+   "Cuzco"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Cuál era la capital del Imperio inca?",
+  "o": [
+   "Quito",
+   "Tenochtitlan",
+   "Cuzco",
+   "Lima"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué civilización construyó Chichén Itzá?",
+  "o": [
+   "Los incas",
+   "Los mayas",
+   "Los olmecas",
+   "Los aztecas"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué conquistador europeo vio primero el océano Pacífico desde América?",
+  "o": [
+   "Vasco Núñez de Balboa",
+   "Francisco Pizarro",
+   "Hernán Cortés",
+   "Fernando de Magallanes"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué inglés famoso dio la vuelta al mundo como corsario de Isabel I?",
+  "o": [
+   "James Cook",
+   "Henry Morgan",
+   "Francis Drake",
+   "Walter Raleigh"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué rey español dijo que en su imperio «no se ponía el sol»?",
+  "o": [
+   "Felipe II",
+   "Fernando VII",
+   "Carlos III",
+   "Alfonso XIII"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué rey fue a la vez Carlos I de España y emperador del Sacro Imperio?",
+  "o": [
+   "Maximiliano I",
+   "Carlos V",
+   "Carlomagno",
+   "Felipe II"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué barco llevó a los peregrinos ingleses a Norteamérica en 1620?",
+  "o": [
+   "El Endeavour",
+   "El Victoria",
+   "El Beagle",
+   "El Mayflower"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué rey francés era conocido como el Rey Sol?",
+  "o": [
+   "Luis XVI",
+   "Luis XIII",
+   "Enrique IV",
+   "Luis XIV"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué palacio mandó construir Luis XIV?",
+  "o": [
+   "Fontainebleau",
+   "Versalles",
+   "Buckingham",
+   "El Louvre"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿En qué año comenzó la Revolución francesa?",
+  "o": [
+   "1848",
+   "1815",
+   "1776",
+   "1789"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué prisión fue tomada el 14 de julio de 1789?",
+  "o": [
+   "La Torre de Londres",
+   "La Conciergerie",
+   "Alcatraz",
+   "La Bastilla"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Cuál fue el lema de la Revolución francesa?",
+  "o": [
+   "Orden y progreso",
+   "Paz, pan y tierra",
+   "Libertad, igualdad, fraternidad",
+   "Dios, patria y rey"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué rey francés fue guillotinado en 1793?",
+  "o": [
+   "Carlos X",
+   "Luis XIV",
+   "Luis Felipe I",
+   "Luis XVI"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué reina francesa, nacida en Austria, también fue guillotinada?",
+  "o": [
+   "Josefina",
+   "Catalina de Médici",
+   "María Teresa",
+   "María Antonieta"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué período de la Revolución francesa estuvo marcado por ejecuciones masivas?",
+  "o": [
+   "La Restauración",
+   "El Terror",
+   "La Comuna",
+   "El Directorio"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué líder revolucionario francés encabezó el Terror?",
+  "o": [
+   "Robespierre",
+   "Napoleón",
+   "Danton",
+   "Marat"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿En qué isla nació Napoleón Bonaparte?",
+  "o": [
+   "Córcega",
+   "Elba",
+   "Sicilia",
+   "Cerdeña"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿En qué año se coronó Napoleón emperador?",
+  "o": [
+   "1799",
+   "1804",
+   "1815",
+   "1789"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿En qué isla murió Napoleón en el exilio?",
+  "o": [
+   "Córcega",
+   "Elba",
+   "Santa Elena",
+   "Malta"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué campaña de Napoleón fracasó por el invierno en 1812?",
+  "o": [
+   "La de España",
+   "La invasión de Rusia",
+   "La de Egipto",
+   "La de Italia"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué documento de 1776 proclamó la independencia de Estados Unidos?",
+  "o": [
+   "La Carta Magna",
+   "La Declaración de Independencia",
+   "El Tratado de París",
+   "La Constitución"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Quién redactó principalmente la Declaración de Independencia de EE. UU.?",
+  "o": [
+   "Thomas Jefferson",
+   "John Adams",
+   "Benjamin Franklin",
+   "George Washington"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿De qué país se independizó Estados Unidos?",
+  "o": [
+   "España",
+   "Francia",
+   "Holanda",
+   "Gran Bretaña"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué país regaló la Estatua de la Libertad a Estados Unidos?",
+  "o": [
+   "España",
+   "Francia",
+   "Italia",
+   "Inglaterra"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿En qué país comenzó la Revolución Industrial?",
+  "o": [
+   "Francia",
+   "Alemania",
+   "Inglaterra",
+   "Estados Unidos"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué máquina impulsó la Revolución Industrial?",
+  "o": [
+   "El motor diésel",
+   "La máquina de vapor",
+   "El motor eléctrico",
+   "La turbina eólica"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué país latinoamericano fue el primero en independizarse, en 1804?",
+  "o": [
+   "Argentina",
+   "Venezuela",
+   "Haití",
+   "México"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Quién es conocido como «el Libertador» de varios países sudamericanos?",
+  "o": [
+   "Simón Bolívar",
+   "Bernardo O'Higgins",
+   "José de San Martín",
+   "Antonio José de Sucre"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué general cruzó los Andes para liberar Chile y Perú?",
+  "o": [
+   "José de San Martín",
+   "Manuel Belgrano",
+   "Antonio José de Sucre",
+   "Simón Bolívar"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Quién creó la bandera argentina?",
+  "o": [
+   "Cornelio Saavedra",
+   "José de San Martín",
+   "Mariano Moreno",
+   "Manuel Belgrano"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿En qué año fue la Revolución de Mayo en Buenos Aires?",
+  "o": [
+   "1820",
+   "1806",
+   "1816",
+   "1810"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿En qué año declaró Argentina su independencia en Tucumán?",
+  "o": [
+   "1810",
+   "1816",
+   "1824",
+   "1830"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué cura dio el «Grito de Dolores» por la independencia de México?",
+  "o": [
+   "Miguel Hidalgo",
+   "Benito Juárez",
+   "José María Morelos",
+   "Agustín de Iturbide"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿En qué año comenzó la independencia de México con el Grito de Dolores?",
+  "o": [
+   "1821",
+   "1789",
+   "1848",
+   "1810"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué batalla de 1824 selló la independencia de Sudamérica?",
+  "o": [
+   "Maipú",
+   "Boyacá",
+   "Chacabuco",
+   "Ayacucho"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿De qué país se independizó Brasil en 1822?",
+  "o": [
+   "España",
+   "Holanda",
+   "Portugal",
+   "Francia"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué emperador declaró la independencia de Brasil en 1822?",
+  "o": [
+   "Maximiliano",
+   "Pedro II",
+   "Pedro I",
+   "Juan VI"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué presidente mexicano de origen indígena enfrentó a Maximiliano?",
+  "o": [
+   "Pancho Villa",
+   "Benito Juárez",
+   "Porfirio Díaz",
+   "Emiliano Zapata"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué revolución estalló en México en 1910?",
+  "o": [
+   "La Revolución mexicana",
+   "La Guerra Cristera",
+   "La Guerra de Reforma",
+   "La Guerra de los Pasteles"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué revolucionario mexicano luchaba con el lema «Tierra y libertad»?",
+  "o": [
+   "Venustiano Carranza",
+   "Francisco Madero",
+   "Pancho Villa",
+   "Emiliano Zapata"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué guerra civil enfrentó al norte y al sur de Estados Unidos?",
+  "o": [
+   "La Guerra de 1812",
+   "La Guerra de Secesión",
+   "La Guerra de Vietnam",
+   "La Guerra de Independencia"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué presidente de EE. UU. abolió la esclavitud y fue asesinado en un teatro?",
+  "o": [
+   "John F. Kennedy",
+   "Thomas Jefferson",
+   "Abraham Lincoln",
+   "George Washington"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué reina británica dio nombre a una época del siglo XIX?",
+  "o": [
+   "Isabel I",
+   "María I",
+   "Victoria",
+   "Ana"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué canciller unificó Alemania en 1871?",
+  "o": [
+   "Federico el Grande",
+   "Metternich",
+   "Guillermo II",
+   "Otto von Bismarck"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué canal, inaugurado en 1869, une el Mediterráneo con el mar Rojo?",
+  "o": [
+   "El canal de Corinto",
+   "El canal de Panamá",
+   "El canal de Suez",
+   "El canal de Kiel"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué canal se inauguró en 1914 uniendo el Atlántico y el Pacífico?",
+  "o": [
+   "El canal de Beagle",
+   "El canal de Panamá",
+   "El canal de Suez",
+   "El canal de Kiel"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué atentado desencadenó la Primera Guerra Mundial?",
+  "o": [
+   "El hundimiento del Lusitania",
+   "El ataque a Pearl Harbor",
+   "La invasión de Polonia",
+   "El asesinato de Francisco Fernando en Sarajevo"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿En qué año terminó la Primera Guerra Mundial?",
+  "o": [
+   "1914",
+   "1919",
+   "1945",
+   "1918"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué tratado de 1919 puso fin formalmente a la Primera Guerra Mundial?",
+  "o": [
+   "El Tratado de París",
+   "El Tratado de Tordesillas",
+   "El Pacto de Varsovia",
+   "El Tratado de Versalles"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué tipo de combate caracterizó al frente occidental en la Primera Guerra?",
+  "o": [
+   "Guerra de trincheras",
+   "Guerra relámpago",
+   "Guerra naval",
+   "Guerra de guerrillas"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué pandemia mató a millones de personas en 1918?",
+  "o": [
+   "La gripe española",
+   "La viruela",
+   "El cólera",
+   "La peste negra"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿En qué año fue la Revolución rusa?",
+  "o": [
+   "1917",
+   "1923",
+   "1898",
+   "1905"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Quién lideró la Revolución bolchevique en Rusia?",
+  "o": [
+   "Trotski",
+   "Nicolás II",
+   "Stalin",
+   "Lenin"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Cuál fue el último zar de Rusia?",
+  "o": [
+   "Alejandro III",
+   "Pedro el Grande",
+   "Iván el Terrible",
+   "Nicolás II"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué zar ruso fundó San Petersburgo?",
+  "o": [
+   "Nicolás II",
+   "Iván el Terrible",
+   "Pedro el Grande",
+   "Alejandro I"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué significan las siglas URSS?",
+  "o": [
+   "Unidad Revolucionaria Socialista de Stalin",
+   "Unión de Rusia y Siberia Soviética",
+   "Unión Rusa de Socialistas Soviéticos",
+   "Unión de Repúblicas Socialistas Soviéticas"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué crisis económica comenzó en 1929 con la caída de la bolsa de Nueva York?",
+  "o": [
+   "La Gran Depresión",
+   "La crisis del petróleo",
+   "La crisis de los tulipanes",
+   "La crisis de las hipotecas"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué dictador gobernó Italia con el fascismo?",
+  "o": [
+   "Francisco Franco",
+   "Benito Mussolini",
+   "Antonio Salazar",
+   "Adolf Hitler"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿En qué año llegó Hitler al poder en Alemania?",
+  "o": [
+   "1923",
+   "1933",
+   "1945",
+   "1939"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué guerra civil vivió España entre 1936 y 1939?",
+  "o": [
+   "La Guerra Civil española",
+   "La Guerra Carlista",
+   "La Guerra de Independencia",
+   "La Guerra de Sucesión"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué dictador gobernó España tras la Guerra Civil?",
+  "o": [
+   "Miguel Primo de Rivera",
+   "Antonio Salazar",
+   "Juan Carlos I",
+   "Francisco Franco"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué pintura de Picasso retrata el bombardeo de una ciudad vasca en 1937?",
+  "o": [
+   "La vida",
+   "Las señoritas de Aviñón",
+   "El viejo guitarrista",
+   "Guernica"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué hecho inició la Segunda Guerra Mundial en 1939?",
+  "o": [
+   "El ataque a Pearl Harbor",
+   "La invasión de Francia",
+   "La invasión alemana de Polonia",
+   "El bombardeo de Londres"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Cómo se llamó la táctica alemana de ataques rápidos?",
+  "o": [
+   "Anschluss",
+   "Barbarroja",
+   "Overlord",
+   "Blitzkrieg"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué base estadounidense atacó Japón el 7 de diciembre de 1941?",
+  "o": [
+   "Guantánamo",
+   "Pearl Harbor",
+   "Okinawa",
+   "Midway"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué día desembarcaron los Aliados en Normandía?",
+  "o": [
+   "7 de diciembre de 1941",
+   "8 de mayo de 1945",
+   "6 de junio de 1944",
+   "1 de septiembre de 1939"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Cómo se conoce el desembarco de Normandía?",
+  "o": [
+   "La Operación Barbarroja",
+   "El Día V",
+   "El Día D",
+   "La Noche de los Cuchillos Largos"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué batalla de 1942-43 fue el gran punto de inflexión en el frente oriental?",
+  "o": [
+   "Berlín",
+   "Kursk",
+   "Stalingrado",
+   "Moscú"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué primer ministro británico lideró a su país en la Segunda Guerra?",
+  "o": [
+   "Winston Churchill",
+   "Margaret Thatcher",
+   "Neville Chamberlain",
+   "Clement Attlee"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué presidente de EE. UU. gobernó durante casi toda la Segunda Guerra?",
+  "o": [
+   "Dwight Eisenhower",
+   "Herbert Hoover",
+   "Franklin D. Roosevelt",
+   "Harry Truman"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Sobre qué ciudades se lanzaron bombas atómicas en 1945?",
+  "o": [
+   "Kioto y Kobe",
+   "Hiroshima y Nagasaki",
+   "Hiroshima y Tokio",
+   "Tokio y Osaka"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿En qué año terminó la Segunda Guerra Mundial?",
+  "o": [
+   "1939",
+   "1946",
+   "1944",
+   "1945"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Cómo se llama el genocidio de judíos cometido por los nazis?",
+  "o": [
+   "Inquisición",
+   "Diáspora",
+   "Apartheid",
+   "Holocausto"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué niña judía escribió un famoso diario escondida en Ámsterdam?",
+  "o": [
+   "Irena Sendler",
+   "Hannah Arendt",
+   "Ana Frank",
+   "Golda Meir"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Cuál fue el mayor campo de exterminio nazi?",
+  "o": [
+   "Treblinka",
+   "Buchenwald",
+   "Dachau",
+   "Auschwitz"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué organización internacional se fundó en 1945 para mantener la paz?",
+  "o": [
+   "La Unión Europea",
+   "La ONU",
+   "La OEA",
+   "La OTAN"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Cómo se llamó el enfrentamiento entre EE. UU. y la URSS sin guerra directa?",
+  "o": [
+   "La Guerra de los Seis Días",
+   "La Gran Guerra",
+   "La Guerra Fría",
+   "La Guerra del Golfo"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué alianza militar occidental se creó en 1949?",
+  "o": [
+   "El Pacto de Varsovia",
+   "La OTAN",
+   "La SEATO",
+   "La ONU"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué líder chino proclamó la República Popular en 1949?",
+  "o": [
+   "Chiang Kai-shek",
+   "Sun Yat-sen",
+   "Deng Xiaoping",
+   "Mao Zedong"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué revolución triunfó en 1959 con Fidel Castro?",
+  "o": [
+   "La Revolución cubana",
+   "La Revolución mexicana",
+   "La Revolución sandinista",
+   "La Revolución de los Claveles"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué revolucionario argentino luchó junto a Fidel Castro?",
+  "o": [
+   "Raúl Castro",
+   "Ernesto «Che» Guevara",
+   "Juan Perón",
+   "Camilo Cienfuegos"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué crisis de 1962 casi provoca una guerra nuclear?",
+  "o": [
+   "La guerra de Corea",
+   "La crisis de Suez",
+   "El bloqueo de Berlín",
+   "La crisis de los misiles en Cuba"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué presidente de EE. UU. fue asesinado en Dallas en 1963?",
+  "o": [
+   "Lyndon Johnson",
+   "John F. Kennedy",
+   "Richard Nixon",
+   "Abraham Lincoln"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué líder pronunció el discurso «Tengo un sueño»?",
+  "o": [
+   "Barack Obama",
+   "Nelson Mandela",
+   "Martin Luther King",
+   "Malcolm X"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué mujer se negó a ceder su asiento en un autobús en 1955?",
+  "o": [
+   "Angela Davis",
+   "Harriet Tubman",
+   "Michelle Obama",
+   "Rosa Parks"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿En qué año se construyó el Muro de Berlín?",
+  "o": [
+   "1989",
+   "1949",
+   "1945",
+   "1961"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué guerra libró EE. UU. en el sudeste asiático entre los 60 y 1975?",
+  "o": [
+   "La Guerra de Corea",
+   "La Guerra de Afganistán",
+   "La Guerra del Golfo",
+   "La Guerra de Vietnam"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué presidente de EE. UU. renunció por el escándalo Watergate?",
+  "o": [
+   "Richard Nixon",
+   "Ronald Reagan",
+   "Jimmy Carter",
+   "Gerald Ford"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué político sudafricano pasó 27 años preso y luego fue presidente?",
+  "o": [
+   "Steve Biko",
+   "Jacob Zuma",
+   "Desmond Tutu",
+   "Nelson Mandela"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Cómo se llamaba el régimen de segregación racial en Sudáfrica?",
+  "o": [
+   "Holocausto",
+   "Feudalismo",
+   "Colonialismo",
+   "Apartheid"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué guerra de 1982 enfrentó a Argentina y el Reino Unido?",
+  "o": [
+   "La Guerra del Pacífico",
+   "La Guerra de Malvinas",
+   "La Guerra del Chaco",
+   "La Guerra de Crimea"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué primera ministra británica gobernó durante la guerra de Malvinas?",
+  "o": [
+   "Theresa May",
+   "Indira Gandhi",
+   "Margaret Thatcher",
+   "Isabel II"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué dictador gobernó Chile de 1973 a 1990?",
+  "o": [
+   "Augusto Pinochet",
+   "Alfredo Stroessner",
+   "Jorge Videla",
+   "Salvador Allende"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué presidente chileno murió durante el golpe de 1973?",
+  "o": [
+   "Augusto Pinochet",
+   "Salvador Allende",
+   "Eduardo Frei",
+   "Ricardo Lagos"
+  ],
+  "a": 1
+ },
+ {
+  "q": "¿Qué líder argentino fundó el peronismo?",
+  "o": [
+   "Juan Domingo Perón",
+   "Hipólito Yrigoyen",
+   "Raúl Alfonsín",
+   "Carlos Menem"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué esposa de Perón fue conocida como «Evita»?",
+  "o": [
+   "Isabel Martínez",
+   "Juana Azurduy",
+   "Cristina Fernández",
+   "Eva Duarte"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué accidente nuclear ocurrió en 1986 en Ucrania?",
+  "o": [
+   "Fukushima",
+   "Hiroshima",
+   "Three Mile Island",
+   "Chernóbil"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué líder soviético impulsó la perestroika y la glasnost?",
+  "o": [
+   "Mijaíl Gorbachov",
+   "Nikita Jruschov",
+   "Leonid Brézhnev",
+   "Borís Yeltsin"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿En qué año se disolvió la Unión Soviética?",
+  "o": [
+   "1985",
+   "1999",
+   "1991",
+   "1989"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué país se reunificó en 1990?",
+  "o": [
+   "Yemen del Sur",
+   "Vietnam",
+   "Corea",
+   "Alemania"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué tratado de 1992 creó la Unión Europea?",
+  "o": [
+   "El Tratado de Roma",
+   "El Tratado de Versalles",
+   "El Tratado de Lisboa",
+   "El Tratado de Maastricht"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué moneda comenzó a circular en Europa en 2002?",
+  "o": [
+   "El euro",
+   "La libra europea",
+   "El ecu",
+   "El marco europeo"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Qué edificios fueron atacados en Nueva York el 11 de septiembre de 2001?",
+  "o": [
+   "Las Torres Gemelas",
+   "El Pentágono y la Casa Blanca",
+   "El Empire State",
+   "El Chrysler Building"
+  ],
+  "a": 0
+ },
+ {
+  "q": "¿Quién fue el primer presidente afroamericano de Estados Unidos?",
+  "o": [
+   "Colin Powell",
+   "Joe Biden",
+   "Martin Luther King",
+   "Barack Obama"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué princesa británica murió en un accidente en París en 1997?",
+  "o": [
+   "Margarita",
+   "Kate Middleton",
+   "Diana de Gales",
+   "Ana del Reino Unido"
+  ],
+  "a": 2
+ },
+ {
+  "q": "¿Qué reina británica tuvo el reinado más largo, hasta 2022?",
+  "o": [
+   "María II",
+   "Isabel I",
+   "Victoria",
+   "Isabel II"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿Qué papa polaco fue pontífice entre 1978 y 2005?",
+  "o": [
+   "Francisco",
+   "Benedicto XVI",
+   "Pablo VI",
+   "Juan Pablo II"
+  ],
+  "a": 3
+ },
+ {
+  "q": "¿De qué país es el papa Francisco?",
+  "o": [
+   "Brasil",
+   "Argentina",
+   "Italia",
+   "España"
+  ],
+  "a": 1
+ }
+]
