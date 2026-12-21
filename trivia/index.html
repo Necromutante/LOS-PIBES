@@ -296,6 +296,8 @@ button:active:not(:disabled),button.green:active:not(:disabled),button.orange:ac
 .rules h3{color:#9ff3ff}
 .snd{border:2px solid #b46bff88;background:#140a1fcc;box-shadow:0 0 8px #b46bff66;text-shadow:none}
 /* inicio */
+#s-home .nlogo{width:112px;margin:12px auto -4px;animation:parpadeo 7s infinite}
+#s-home .nlogo svg{display:block;width:100%;height:auto}
 #s-home .ntit{text-align:center;margin:20px 0 6px}
 #s-home .ntit small{display:block;font:700 12px/1 'Fredoka',sans-serif;letter-spacing:4px;color:#ffe36e;text-shadow:0 0 6px var(--gold),0 0 14px #ff9a00;margin-bottom:14px}
 #s-home .ntit b{display:block;font:400 clamp(34px,11vw,52px)/1.15 var(--neon);color:#ffe6f6;
@@ -327,9 +329,10 @@ button:active:not(:disabled),button.green:active:not(:disabled),button.orange:ac
 
   <!-- INICIO -->
   <section id="s-home" class="screen">
+    <div class="nlogo"><svg viewBox="0 0 120 120" role="img" aria-label="Dos globos de diálogo con pregunta y exclamación" xmlns="http://www.w3.org/2000/svg"><defs><filter id="glow3" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><g filter="url(#glow3)" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="44" cy="46" r="30" stroke="#ff2fa6" stroke-width="5" fill="#140a1f"/><circle cx="44" cy="46" r="30" stroke="#fff" stroke-width="1.8" stroke-opacity=".85" fill="none"/><path d="M24 68 L12 86 L32 76" stroke="#ff2fa6" stroke-width="5"/><path d="M24 68 L12 86 L32 76" stroke="#fff" stroke-width="1.8" stroke-opacity=".85"/><path d="M35 37 A9 9 0 1 1 48 45 Q44 47 44 53" stroke="#ff2fa6" stroke-width="6"/><path d="M35 37 A9 9 0 1 1 48 45 Q44 47 44 53" stroke="#fff" stroke-width="2.1" stroke-opacity=".85"/><circle cx="44" cy="62" r="3.6" fill="#ff2fa6" stroke="none"/><circle cx="44" cy="62" r="1.6" fill="#fff" fill-opacity=".85" stroke="none"/><circle cx="82" cy="72" r="26" stroke="#00d9ff" stroke-width="5" fill="#140a1f"/><circle cx="82" cy="72" r="26" stroke="#fff" stroke-width="1.8" stroke-opacity=".85" fill="none"/><path d="M98 92 L110 106 L90 96" stroke="#00d9ff" stroke-width="5"/><path d="M98 92 L110 106 L90 96" stroke="#fff" stroke-width="1.8" stroke-opacity=".85"/><path d="M82 58 V76" stroke="#00d9ff" stroke-width="6"/><path d="M82 58 V76" stroke="#fff" stroke-width="2.1" stroke-opacity=".85"/><circle cx="82" cy="86" r="3.6" fill="#00d9ff" stroke="none"/><circle cx="82" cy="86" r="1.6" fill="#fff" fill-opacity=".85" stroke="none"/></g></svg></div>
     <h1 class="ntit"><small>★ PREGUNTAS Y RESPUESTAS ★</small><b>Trivia<br>entre Amigos</b></h1>
     <p class="nsub">¡Desafiá a tu barra desde el celu!</p>
-    <button id="b-create" class="green big"><span class="ic">🎡</span><span>Crear partida<small>Armá la sala y pasales el código</small></span></button>
+    <button id="b-create" class="green big"><span class="ic">🎮</span><span>Crear partida<small>Armá la sala y pasales el código</small></span></button>
     <button id="b-join" class="orange big"><span class="ic">🔑</span><span>Unirme con código<small>Entrá a la sala de un amigo</small></span></button>
     <div class="duo">
       <button class="ghost rg" onclick="openRules()">📖 Reglas</button>
