@@ -3,7 +3,7 @@ FROM php:8.3-cli
 WORKDIR /app
 COPY . /app
 # Las salas se guardan como archivos JSON: la carpeta tiene que poder escribirse
-RUN mkdir -p trivia/data impostores/salas && chmod -R 777 trivia/data impostores/salas
+RUN mkdir -p trivia/data impostores/salas musica/salas musica/cache && chmod -R 777 trivia/data impostores/salas musica/salas musica/cache
 # Varios procesos a la vez para que el polling de muchos celulares no haga cola
 ENV PHP_CLI_SERVER_WORKERS=8
 # Render pasa el puerto en la variable PORT (por defecto 10000)

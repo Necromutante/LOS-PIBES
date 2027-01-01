@@ -6,3 +6,5 @@ trivia/data/*
 impostores/salas/*
 LEEME.txt
 SUBIR_ONLINE.txt
+musica/salas/*
+musica/cache/*

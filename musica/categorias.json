@@ -1,0 +1,59 @@
+[
+  {
+    "id": "rock-nacional",
+    "nombre": "Rock nacional",
+    "emoji": "🎸",
+    "artistas": ["No Te Va Gustar", "La Vela Puerca", "El Cuarteto de Nos", "Once Tiros", "Buitres", "Trotsky Vengarán",
+      "Soda Stereo", "Los Fabulosos Cadillacs", "Charly García", "Divididos", "Bersuit Vergarabat", "Los Piojos",
+      "Patricio Rey y sus Redonditos de Ricota", "Babasónicos", "Los Auténticos Decadentes", "Ciro y los Persas", "Attaque 77"]
+  },
+  {
+    "id": "cumbia",
+    "nombre": "Cumbia",
+    "emoji": "🪇",
+    "artistas": ["Gilda", "Damas Gratis", "Marama", "Rombai", "Agapornis", "Ke Personajes", "Los Palmeras",
+      "La Nueva Luna", "Ráfaga", "Antonio Ríos", "Los Totora", "Sonido Profesional"]
+  },
+  {
+    "id": "reggaeton",
+    "nombre": "Reggaetón",
+    "emoji": "🔥",
+    "artistas": ["Bad Bunny", "Daddy Yankee", "J Balvin", "Karol G", "Ozuna", "Maluma", "Nicky Jam", "Don Omar",
+      "Wisin & Yandel", "Rauw Alejandro", "Anuel AA", "Feid", "Myke Towers"]
+  },
+  {
+    "id": "trap-argentino",
+    "nombre": "Trap y pop argentino",
+    "emoji": "🎤",
+    "artistas": ["Duki", "Bizarrap", "Nicki Nicole", "Tini", "María Becerra", "Paulo Londra", "Trueno", "Emilia",
+      "Lali", "Khea", "Wos", "L-Gante"]
+  },
+  {
+    "id": "pop-espanol",
+    "nombre": "Pop en español",
+    "emoji": "💃",
+    "artistas": ["Shakira", "Ricky Martin", "Enrique Iglesias", "Juanes", "Maná", "Alejandro Sanz", "Luis Miguel",
+      "Chayanne", "Camilo", "Sebastián Yatra", "Laura Pausini", "Ricardo Arjona"]
+  },
+  {
+    "id": "clasicos-ingles",
+    "nombre": "Clásicos en inglés",
+    "emoji": "📼",
+    "artistas": ["Queen", "Michael Jackson", "The Beatles", "ABBA", "Bon Jovi", "Guns N' Roses", "AC/DC", "Madonna",
+      "Whitney Houston", "Nirvana", "The Rolling Stones", "Elton John", "Bee Gees", "U2", "The Police"]
+  },
+  {
+    "id": "pop-ingles",
+    "nombre": "Pop en inglés de ahora",
+    "emoji": "🎧",
+    "artistas": ["Dua Lipa", "The Weeknd", "Ed Sheeran", "Taylor Swift", "Bruno Mars", "Billie Eilish", "Harry Styles",
+      "Ariana Grande", "Post Malone", "Coldplay", "Imagine Dragons", "Miley Cyrus"]
+  },
+  {
+    "id": "uruguaya",
+    "nombre": "Música uruguaya",
+    "emoji": "🇺🇾",
+    "artistas": ["Jaime Roos", "Rubén Rada", "Jorge Drexler", "Alfredo Zitarrosa", "Los Olimareños", "Fernando Cabrera",
+      "Laura Canoura", "Natalia Oreiro", "Agarrate Catalina"]
+  }
+]
