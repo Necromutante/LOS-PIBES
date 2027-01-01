@@ -51,9 +51,11 @@ p.s{text-align:center;margin:12px 0 24px;font-weight:700;font-size:17px;color:#f
 .g::after{content:"";position:absolute;top:-60%;left:-40%;width:40%;height:220%;background:linear-gradient(90deg,transparent,#ffffff40,transparent);
  transform:rotate(20deg);animation:brillo 4.5s ease-in-out infinite;pointer-events:none}
 .g.i::after{animation-delay:2.2s}
+.g.m::after{animation-delay:3.4s}
 @keyframes brillo{0%,60%{left:-40%}100%{left:130%}}
 .g.t{background:linear-gradient(135deg,#7b2ff7 0%,#c13bf5 55%,#f107a3 100%);--sh:#4a0f8f}
 .g.i{background:linear-gradient(135deg,#0f9d58 0%,#16b86a 50%,#00c9a7 100%);--sh:#0a5c35}
+.g.m{background:linear-gradient(135deg,#ff3cac 0%,#784ba0 55%,#2b86c5 100%);--sh:#5a1f6e}
 .g .ic{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:82px;height:82px;border-radius:24px;display:grid;place-items:center;font-size:48px;
  background:#ffffff2e;box-shadow:inset 0 0 0 2px #ffffff55,0 6px 14px #0004}
 .g b{display:block;font:900 23px/1.05 "Arial Black","Segoe UI Black",sans-serif;text-shadow:0 2px 0 #0004}
@@ -74,6 +76,7 @@ p.s{text-align:center;margin:12px 0 24px;font-weight:700;font-size:17px;color:#f
   <span class="flota" style="right:4%;top:2%;animation-delay:-3s;font-size:28px">⚽</span>
   <span class="flota" style="left:4%;top:56%;animation-delay:-5s;font-size:28px">🧠</span>
   <span class="flota" style="right:5%;top:58%;animation-delay:-1.5s;font-size:30px">🕵️</span>
+  <span class="flota" style="left:46%;top:4%;animation-delay:-7s;font-size:26px">🎵</span>
 </div>
 <div id="w">
   <h1 class="titulo"><small>★ LA PREVIA ★</small><b>JUEGOS<br>CON AMIGOS</b></h1>
@@ -88,6 +91,11 @@ p.s{text-align:center;margin:12px 0 24px;font-weight:700;font-size:17px;color:#f
     <span class="ic">🕵️</span><b>Impostores de Fútbol</b>
     <small>Descubrí quién no sabe de qué crack hablamos.</small>
     <span class="chips"><span>👥 3 a 20</span><span>⚽ Fútbol</span><span class="go">JUGAR ▶</span></span>
+  </a>
+  <a class="g m" href="musica/">
+    <span class="ic">🎵</span><b>Adiviná la Canción</b>
+    <small>Suena en todos los celus. El primero que la sabe, la para.</small>
+    <span class="chips"><span>👥 1 a 12</span><span>🎧 Con sonido</span><span class="go">JUGAR ▶</span></span>
   </a>
   <p class="aviso" id="aviso" style="display:none">La trivia todavía no está instalada. Cerrá y volvé a abrir INICIAR_JUEGOS.bat.</p>
   <p class="pie" id="pie"></p>

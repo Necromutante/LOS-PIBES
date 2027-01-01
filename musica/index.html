@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#1b0736">
+<title>Adiviná la Canción</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;min-height:100vh;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#fff;
+ background:radial-gradient(ellipse at 50% 0%,#4a148c 0%,#1b0736 55%,#0b0218 100%) fixed}
+/* ---- Fondo: disco de vinilo girando + ecualizador ---- */
+#fondo{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.vinilo{position:absolute;right:-90px;top:-90px;width:300px;height:300px;border-radius:50%;opacity:.35;
+ background:radial-gradient(circle,#ff3cac 0 17%,#111 17.5% 19%,#1c1c1c 19.5% 100%),#111;
+ box-shadow:inset 0 0 0 2px #333;animation:gira 6s linear infinite}
+.vinilo::after{content:"";position:absolute;inset:8%;border-radius:50%;background:repeating-radial-gradient(circle,transparent 0 5px,#ffffff10 5px 6px)}
+.vinilo.b{right:auto;left:-120px;top:auto;bottom:60px;width:240px;height:240px;animation-duration:9s;opacity:.25}
+@keyframes gira{to{transform:rotate(360deg)}}
+.eq{position:absolute;left:0;right:0;bottom:0;height:90px;display:flex;gap:4px;align-items:flex-end;justify-content:center;opacity:.35}
+.eq i{flex:1;max-width:14px;background:linear-gradient(0deg,#ff3cac,#00e5ff);border-radius:4px 4px 0 0;height:20%;animation:salta 1s ease-in-out infinite alternate}
+@keyframes salta{to{height:95%}}
+body:not(.sonando) .eq i{animation-play-state:paused}
+@media (prefers-reduced-motion:reduce){.vinilo,.eq i,.disco{animation:none}}
+#app{position:relative;z-index:1;max-width:480px;margin:0 auto;padding:18px 16px 110px;text-shadow:0 1px 3px rgba(0,0,0,.55)}
+button,input,select{text-shadow:none}
+.volver{color:#00e5ff;text-decoration:none;font-weight:800;display:inline-block;background:rgba(0,0,0,.35);padding:6px 12px;border-radius:20px}
+h1{margin:6px 0 2px;font-size:30px;text-align:center;letter-spacing:.5px}
+h1 span{color:#ff3cac}
+h2{margin:0 0 10px;font-size:20px}
+.sub{text-align:center;opacity:.95;margin:0 0 18px;font-weight:600}
+.card{background:rgba(20,4,40,.7);border:1px solid rgba(255,255,255,.2);border-radius:18px;padding:16px;margin-bottom:14px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:0 8px 24px rgba(0,0,0,.35)}
+input{width:100%;padding:14px;font-size:18px;border-radius:12px;border:0;margin-bottom:10px;background:#fff;color:#111}
+input.code{text-transform:uppercase;letter-spacing:8px;text-align:center;font-weight:800;font-size:26px}
+button{width:100%;padding:15px;font-size:18px;font-weight:800;border:0;border-radius:14px;margin-top:8px;cursor:pointer;
+ background:#ff3cac;color:#fff;box-shadow:0 4px 0 #9c1465}
+button:active{transform:translateY(2px);box-shadow:0 2px 0 #9c1465}
+button.sec{background:rgba(255,255,255,.16);color:#fff;box-shadow:none}
+button.cyan{background:#00e5ff;color:#10022a;box-shadow:0 4px 0 #0093a6}
+button:disabled{opacity:.45}
+.err{background:#ff4d5e;color:#fff;padding:10px 12px;border-radius:10px;margin-bottom:10px;font-weight:600}
+.aviso{background:#fff3cd;color:#664d03;text-shadow:none;border-radius:12px;padding:8px 10px;margin:8px 0;font-size:14px;font-weight:600}
+.aviso a{color:#664d03}
+.invite{background:#00e5ff;color:#10022a;text-shadow:none;border-radius:12px;padding:10px 12px;margin-bottom:12px;font-weight:700;text-align:center}
+.code-big{font-size:52px;font-weight:900;letter-spacing:10px;text-align:center;color:#00e5ff;margin:4px 0}
+.qr{display:block;margin:10px auto 6px;width:190px;height:190px;border-radius:14px;background:#fff;padding:6px;border:3px solid #ff3cac}
+.plist{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pl{display:flex;align-items:center;gap:8px;background:rgba(0,0,0,.25);border-radius:12px;padding:8px 10px;font-weight:700;min-width:0}
+.pl .n{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pl.ya{opacity:.45}
+.av{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-weight:900;color:#111;text-shadow:none}
+.tag{font-size:12px;background:#00e5ff;color:#111;border-radius:6px;padding:1px 6px;margin-left:auto;text-shadow:none;font-weight:800}
+.cats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.cat{margin:0;padding:12px 8px;font-size:15px;background:rgba(255,255,255,.12);box-shadow:none;border:2px solid transparent;display:flex;gap:6px;align-items:center;justify-content:center;line-height:1.15}
+.cat.on{background:#ff3cac33;border-color:#ff3cac}
+.cat .e{font-size:22px}
+select{width:100%;padding:12px;font-size:17px;border-radius:12px;border:0;margin-bottom:6px}
+.mini{opacity:.92;font-size:14px;text-align:center}
+.big{font-size:22px;font-weight:800;text-align:center;margin:8px 0}
+.pill{display:inline-block;background:rgba(0,0,0,.3);border-radius:20px;padding:4px 12px;font-size:14px;font-weight:700;margin:2px}
+.falta{background:rgba(0,0,0,.35);border-radius:12px;padding:8px;margin-top:8px}
+/* jugando */
+.num{text-align:center;font-weight:800;letter-spacing:2px;color:#00e5ff;margin:4px 0 10px}
+.disco{width:170px;height:170px;margin:6px auto 14px;border-radius:50%;position:relative;
+ background:radial-gradient(circle,#fff 0 4%,#ff3cac 4.5% 20%,#111 20.5% 22%,#1c1c1c 22.5% 100%);
+ box-shadow:0 10px 30px rgba(0,0,0,.6),inset 0 0 0 2px #333;animation:gira 2.2s linear infinite;animation-play-state:paused}
+.disco::after{content:"";position:absolute;inset:6%;border-radius:50%;background:repeating-radial-gradient(circle,transparent 0 6px,#ffffff12 6px 7px)}
+body.sonando .disco{animation-play-state:running}
+.cuenta{font-size:96px;font-weight:900;text-align:center;color:#00e5ff;line-height:1;margin:10px 0}
+.barra{height:12px;background:rgba(255,255,255,.18);border-radius:8px;overflow:hidden;margin:8px 0 4px}
+.barra i{display:block;height:100%;width:0;background:linear-gradient(90deg,#00e5ff,#ff3cac);transition:width .25s linear}
+.lase{display:block;width:190px;height:190px;margin:16px auto 6px;border-radius:50%;font-size:30px;line-height:1.1;
+ background:radial-gradient(circle at 35% 30%,#ff7ac6,#ff1f8e 60%,#b0005c);box-shadow:0 10px 0 #7a003f,0 18px 40px rgba(255,31,142,.5)}
+.lase:active{transform:translateY(8px);box-shadow:0 2px 0 #7a003f,0 8px 20px rgba(255,31,142,.5)}
+.lase small{display:block;font-size:14px;font-weight:700;opacity:.9;margin-top:4px}
+.timer{font-size:60px;font-weight:900;color:#00e5ff;font-variant-numeric:tabular-nums;text-align:center;margin:2px 0}
+.timer.low{color:#ff4d5e}
+.opcs{display:grid;gap:8px}
+.op{margin:0;text-align:left;background:rgba(255,255,255,.14);box-shadow:none;font-size:17px;padding:13px 14px;border:2px solid transparent}
+.op.sel{background:#00e5ff;color:#10022a;border-color:#fff}
+.tapa{width:180px;height:180px;border-radius:14px;display:block;margin:6px auto 10px;box-shadow:0 10px 30px rgba(0,0,0,.6);background:#222}
+.tema{font-size:26px;font-weight:900;text-align:center;margin:4px 0 0}
+.artista{font-size:19px;font-weight:700;text-align:center;color:#00e5ff;margin:2px 0 10px}
+.resp{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.resp:last-child{border-bottom:0}
+.resp .d{flex:1;min-width:0;font-size:14px;opacity:.9}
+.resp .pts{font-weight:900;color:#00e5ff;font-size:18px}
+.rank{display:flex;align-items:center;gap:10px;padding:10px;border-radius:12px;margin-bottom:6px;background:rgba(0,0,0,.25);font-weight:800;font-size:18px}
+.rank.yo{outline:2px solid #00e5ff}
+.rank .m{width:34px;text-align:center;font-size:24px}
+.rank .p{margin-left:auto;color:#00e5ff}
+.win{font-size:30px;font-weight:900;text-align:center;margin:6px 0}
+.snd{position:fixed;z-index:5;bottom:max(12px,env(safe-area-inset-bottom));right:12px;width:46px;height:46px;border-radius:50%;padding:0;margin:0;font-size:22px;background:rgba(0,0,0,.45);box-shadow:none;color:#fff}
+.activar{background:#00e5ff;color:#10022a;box-shadow:0 4px 0 #0093a6;font-size:20px}
+.ok{color:#7dffb0;font-weight:800}
+/* reglas */
+#reglas{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.6);display:none;align-items:flex-end;justify-content:center;padding:14px}
+#reglas.on{display:flex}
+#reglas .card{width:100%;max-width:480px;margin:0;max-height:88vh;max-height:88dvh;overflow-y:auto;-webkit-overflow-scrolling:touch;background:rgba(20,4,40,.97);text-shadow:none}
+#reglas h3{margin:14px 0 4px;font-size:17px;color:#00e5ff}
+#reglas ul{margin:0;padding-left:20px;line-height:1.4}
+#reglas li{margin:4px 0}
+</style>
+</head>
+<body>
+<div id="fondo"><div class="vinilo"></div><div class="vinilo b"></div><div class="eq" id="eq"></div></div>
+<div id="app"></div>
+<button class="snd" id="snd" title="Sonido">🔊</button>
+<div id="reglas" onclick="if(event.target===this)cerrarReglas()">
+  <div class="card">
+    <h2>📖 Cómo se juega</h2>
+    <ul>
+      <li>Uno crea la sala, elige las categorías y cuántos temas, y los demás entran con el código o el QR.</li>
+      <li>Cada tema suena a la vez en todos los celulares (30 segundos).</li>
+      <li>El primero que toca <b>¡La sé!</b> pausa la música para todos y tiene 20 segundos para elegir el tema y el cantante entre 4 opciones.</li>
+      <li><b>Tema bien: 2 puntos. Cantante bien: 1 punto.</b></li>
+      <li>Si le erra al tema, la música sigue para los demás. Cada uno puede tocar ¡La sé! una sola vez por tema.</li>
+      <li>El tema termina cuando alguien acierta el nombre, cuando ya respondieron todos o cuando se acaban los 30 segundos.</li>
+    </ul>
+    <h3>Para que suene bien</h3>
+    <ul>
+      <li>Tocá <b>Activar sonido</b> antes de empezar: los celulares no dejan sonar música sin un toque.</li>
+      <li>Subí el volumen y sacá el modo silencio. Con el 🔇 de abajo se apaga todo el sonido del juego.</li>
+      <li>Los temas vienen de internet (Deezer), así que cada celular necesita conexión.</li>
+    </ul>
+    <button onclick="cerrarReglas()">¡Dale!</button>
+  </div>
+</div>
+<script src="../sonidos.js"></script>
+<script>
+const $app = document.getElementById('app');
+document.getElementById('eq').innerHTML = Array.from({length: 24}, (_, i) => `<i style="animation-delay:-${(i * 0.37 % 1).toFixed(2)}s;animation-duration:${(0.6 + (i * 0.53 % 0.7)).toFixed(2)}s"></i>`).join('');
+function verReglas() { const r = document.getElementById('reglas'); r.classList.add('on'); r.querySelector('.card').scrollTop = 0; }
+function cerrarReglas() { document.getElementById('reglas').classList.remove('on'); }
+
+// ===== Enlace + QR para invitar a la sala =====
+let LAN = null, CATS = [];
+const invitacion = (new URLSearchParams(location.search).get('sala') || '').toUpperCase().replace(/[^A-Z]/g, '').slice(0, 4);
+if (invitacion) history.replaceState(null, '', location.pathname);
+const baseUrl = () => (LAN ? LAN.replace(/\/$/, '') : location.origin);
+const linkSala = () => baseUrl() + location.pathname + '?sala=' + S.code;
+const qrSrc = () => 'https://api.qrserver.com/v1/create-qr-code/?size=300x300&margin=6&data=' + encodeURIComponent(linkSala());
+async function compartir() {
+  const url = linkSala();
+  try {
+    if (navigator.share) { await navigator.share({title: 'Adiviná la Canción', text: 'Sumate a mi sala ' + S.code, url}); return; }
+    await navigator.clipboard.writeText(url); alert('Enlace copiado');
+  } catch (e) { if (e && e.name !== 'AbortError') prompt('Copiá este enlace:', url); }
+}
+const COLORES = ['#ff3cac','#00e5ff','#ffd23f','#ba68c8','#81c784','#ff8a65','#90caf9','#ffb74d','#f06292','#aed581'];
+let ses = null;
+try { ses = JSON.parse(localStorage.getItem('mus_ses')); } catch(e){}
+if (invitacion && ses && ses.code !== invitacion) { localStorage.removeItem('mus_ses'); ses = null; }
+let S = null, firma = '', error = '', pollTimer = null, ocupado = false;
+let selT = -1, selA = -1, turnoDe = null;   // lo que va eligiendo el que adivina
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const color = id => COLORES[(parseInt(String(id).replace(/\D/g,'').slice(0,3)||'0',10)) % COLORES.length];
+const av = p => `<span class="av" style="background:${color(p.id)}">${esc(p.name.charAt(0).toUpperCase())}</span>`;
+const porId = () => Object.fromEntries(S.players.map(p => [p.id, p]));
+
+// ===== Reloj compartido con el servidor =====
+// Se guarda la diferencia de hora de la respuesta más rápida de las últimas, así todos los celulares
+// calculan el mismo "ahora" y arrancan el tema a la vez.
+let muestras = [], offset = 0;
+const ahoraServ = () => Date.now() / 1000 + offset;
+function medir(t0, t1, serv) {
+  muestras.push({rtt: t1 - t0, o: serv - (t0 + t1) / 2});
+  if (muestras.length > 15) muestras.shift();
+  offset = muestras.reduce((a, b) => b.rtt < a.rtt ? b : a).o;
+}
+
+// ===== Audio =====
+// Un solo reproductor para toda la partida. Los celulares solo dejan sonar después de un toque,
+// así que el primer toque lo "destraba" y desde ahí el juego lo maneja solo.
+const au = new Audio(); au.preload = 'auto';
+let cargado = '', audioOk = false, bloqueado = false, ultimoSalto = 0;
+const SILENCIO = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
+function activarAudio() {
+  Sonidos.unlock();
+  if (S && S.clip && S.clip.on && ahoraServ() >= S.clip.at) { sincronizar(true); return; }
+  if (audioOk) return;
+  const antes = cargado;
+  au.src = SILENCIO; cargado = '';
+  au.play().then(() => { au.pause(); audioOk = true; if (antes) { cargado = ''; sincronizar(); } render(); }).catch(() => {});
+}
+document.addEventListener('pointerdown', () => { if (!audioOk || bloqueado) activarAudio(); }, {passive: true});
+
+function posObjetivo() { const c = S.clip; return c.on ? c.pos + (ahoraServ() - c.at) : c.pos; }
+function sincronizar(forzar) {
+  const c = S && S.clip;
+  if (!c || !S.preview || S.phase === 'lobby') { if (!au.paused) au.pause(); document.body.classList.remove('sonando'); return; }
+  au.muted = !Sonidos.on;
+  if (cargado !== S.preview) { cargado = S.preview; au.src = S.preview; au.load(); }
+  const t = ahoraServ(), obj = posObjetivo();
+  const debe = c.on && t >= c.at && obj < (S.dur || 30) - 0.05;
+  document.body.classList.toggle('sonando', debe);
+  if (!debe) {
+    if (!au.paused) au.pause();
+    // antes de arrancar, dejarlo parado justo donde va a empezar
+    if (au.readyState >= 1 && Math.abs(au.currentTime - c.pos) > 0.3) { try { au.currentTime = c.pos; } catch (e) {} }
+    return;
+  }
+  if (au.paused || forzar) {
+    try { au.currentTime = Math.max(0, obj); } catch (e) {}
+    const p = au.play();
+    if (p && p.then) p.then(() => { audioOk = true; if (bloqueado) { bloqueado = false; render(true); } })
+      .catch(e => { if (e && e.name === 'NotAllowedError' && !bloqueado) { bloqueado = true; render(true); } });
+    return;
+  }
+  // ya suena: si se corrió más de un tercio de segundo, se acomoda (como mucho una vez cada 1,5 s)
+  if (au.readyState >= 3 && Math.abs(au.currentTime - obj) > 0.35 && Date.now() - ultimoSalto > 1500) {
+    ultimoSalto = Date.now();
+    try { au.currentTime = obj; } catch (e) {}
+  }
+}
+
+// Cuentas regresivas, barra del tema y reloj del que adivina: se actualizan sin redibujar todo
+function tick() {
+  if (S) {
+    sincronizar();
+    const cu = document.getElementById('cuenta');
+    if (cu && S.clip) { const r = Math.ceil(S.clip.at - ahoraServ()); if (r > 0) cu.textContent = r; else render(); }
+    const ba = document.getElementById('barra');
+    if (ba && S.clip) ba.style.width = Math.min(100, Math.max(0, posObjetivo() / (S.dur || 30) * 100)) + '%';
+    const ti = document.getElementById('timer');
+    if (ti && S.guessEnd) { const r = Math.max(0, Math.ceil(S.guessEnd - ahoraServ())); ti.textContent = r; ti.classList.toggle('low', r <= 5); }
+    const lb = document.getElementById('lase');
+    if (lb && S.clip) lb.disabled = ahoraServ() < S.clip.at - 0.2;
+  }
+}
+setInterval(tick, 200);
+
+// ===== Servidor =====
+async function api(a, datos = {}, usarSes = true) {
+  const body = usarSes && ses ? {code: ses.code, pid: ses.pid, token: ses.token, ...datos} : datos;
+  const r = await fetch('api.php?a=' + a, {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(body)});
+  const j = await r.json();
+  if (!r.ok) throw new Error(j.error || 'Error');
+  return j;
+}
+async function accion(a, datos) {
+  if (ocupado) return; ocupado = true; error = '';
+  if (a === 'start' || a === 'next') render(true);
+  try { await api(a, datos); await refrescar(true); }
+  catch (e) { error = e.message; render(true); }
+  ocupado = false; render(true);
+}
+function guardar(j) { ses = {code: j.code, pid: j.pid, token: j.token}; localStorage.setItem('mus_ses', JSON.stringify(ses)); }
+function salir() { localStorage.removeItem('mus_ses'); ses = null; S = null; clearInterval(pollTimer); firma = ''; sincronizar(); render(true); }
+
+async function crear() {
+  const name = document.getElementById('nom').value;
+  if (!name.trim()) { error = 'Te olvidaste de poner tu nombre'; render(true); return; }
+  activarAudio();
+  try { guardar(await api('create', {name}, false)); error = ''; empezarPoll(); } catch (e) { error = e.message; render(true); }
+}
+async function unirse() {
+  const name = document.getElementById('nom').value, code = document.getElementById('cod').value;
+  if (!name.trim()) { error = 'Te olvidaste de poner tu nombre'; render(true); document.getElementById('nom').focus(); return; }
+  activarAudio();
+  try { guardar(await api('join', {name, code}, false)); error = ''; empezarPoll(); } catch (e) { error = e.message; render(true); }
+}
+
+function empezarPoll() { clearInterval(pollTimer); refrescar(); pollTimer = setInterval(refrescar, 700); }
+async function refrescar(forzar) {
+  if (!ses) return;
+  try {
+    const t0 = Date.now() / 1000;
+    const nuevo = await api('state');
+    medir(t0, Date.now() / 1000, nuevo.now);
+    delete nuevo.now;
+    const f = JSON.stringify(nuevo);
+    if (S) sonidos(S, nuevo);
+    if (S && nuevo.phase !== S.phase) error = '';
+    if (nuevo.phase === 'guess' && nuevo.guessEnd !== (S && S.guessEnd)) { selT = -1; selA = -1; }
+    S = nuevo;
+    sincronizar();
+    if (f !== firma || forzar) { firma = f; render(true); tick(); }
+  } catch (e) {
+    if (/no existe|autorizado/i.test(e.message)) { error = 'La sala ya no existe'; salir(); }
+  }
+}
+
+function sonidos(a, n) {
+  if (n.phase === a.phase && n.n === a.n) return;
+  if (n.phase === 'guess') Sonidos.carta();
+  else if (n.phase === 'play' && a.phase === 'guess') Sonidos.error();
+  else if (n.phase === 'reveal') (n.answers && n.answers.some(x => x.tOk) ? Sonidos.ganar : Sonidos.perder)();
+  else if (n.phase === 'end') Sonidos.atrapado();
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('button, a'); if (!b || b.id === 'snd' || b.id === 'lase') return;
+  if (b.classList.contains('op') || b.classList.contains('cat')) Sonidos.voto(); else Sonidos.click();
+});
+const sndBtn = document.getElementById('snd');
+sndBtn.textContent = Sonidos.on ? '🔊' : '🔇';
+sndBtn.addEventListener('click', () => { sndBtn.textContent = Sonidos.toggle() ? '🔊' : '🔇'; au.muted = !Sonidos.on; Sonidos.click(); });
+
+// ===== Pantallas =====
+const errHtml = () => error ? `<div class="err">${esc(error)}</div>` : '';
+const titulo = '<p style="margin:0"><a href="../" class="volver">🏠 Menú principal</a></p><h1>🎵 Adiviná <span>la Canción</span></h1>';
+
+function render() {
+  if (!ses || !S) {
+    $app.innerHTML = titulo + '<p class="sub">Suena en todos los celus. El primero que la sabe, la para.</p>' + errHtml() +
+      (invitacion ? `<div class="invite">🎵 Te invitaron a la sala <b>${esc(invitacion)}</b>. Poné tu nombre y tocá “Unirme”.</div>` : '') + `
+      <div class="card">
+        <input id="nom" placeholder="Tu nombre" maxlength="14" autocomplete="off" value="${esc(localStorage.getItem('mus_nom')||'')}" oninput="localStorage.setItem('mus_nom',this.value)">
+        <button onclick="crear()">Crear sala</button>
+      </div>
+      <div class="card">
+        <input id="cod" class="code" placeholder="CÓDIGO" maxlength="4" autocomplete="off" value="${esc(invitacion)}">
+        <button class="sec" onclick="unirse()">Unirme a una sala</button>
+      </div>
+      <button class="sec" onclick="verReglas()">📖 Cómo se juega</button>`;
+    return;
+  }
+  const f = {lobby, play: fPlay, guess: fGuess, reveal: fReveal, end: fEnd}[S.phase];
+  $app.innerHTML = titulo + errHtml() + (f ? f() : '');
+}
+
+function listaJug() {
+  return `<div class="plist">` + S.players.map(p =>
+    `<div class="pl">${av(p)}<span class="n">${esc(p.name)}</span>${p.host ? '<span class="tag">👑</span>' : ''}</div>`).join('') + `</div>`;
+}
+function marcador(conEstado) {
+  const orden = [...S.players].sort((a, b) => b.score - a.score);
+  return `<div class="plist">` + orden.map(p =>
+    `<div class="pl ${conEstado && p.tried ? 'ya' : ''}">${av(p)}<span class="n">${esc(p.name)}</span><span class="tag">${p.score}</span></div>`).join('') + `</div>`;
+}
+const cajaAudio = () => audioOk
+  ? `<p class="mini ok">✅ Sonido activado. Subí el volumen del celu.</p>`
+  : `<button class="activar" onclick="activarAudio()">🔊 Activar sonido</button><p class="mini">Tocalo antes de empezar: sin eso el celular no deja sonar la música.</p>`;
+
+let catsElegidas = null;
+function lobby() {
+  const n = S.players.length, st = S.settings;
+  const nombresCats = st.cats.map(id => { const c = CATS.find(x => x.id === id); return c ? `${c.emoji} ${esc(c.nombre)}` : esc(id); });
+  let ajustes;
+  if (S.isHost) {
+    const sel = catsElegidas || st.cats;
+    ajustes = `<div class="card"><h2>🎼 Categorías</h2>
+      <p class="mini" style="margin:-4px 0 10px">Elegí una o varias: los temas salen mezclados.</p>
+      <div class="cats">${CATS.map(c => `<button class="cat ${sel.includes(c.id) ? 'on' : ''}" onclick="tocarCat('${c.id}')"><span class="e">${c.emoji}</span>${esc(c.nombre)}</button>`).join('') || '<p class="mini">Cargando…</p>'}</div>
+      <h2 style="margin-top:14px">🔢 Cantidad de temas</h2>
+      <select id="songs" onchange="cambiarAjustes()">${[5,10,15,20].map(x => `<option value="${x}" ${st.songs===x?'selected':''}>${x} temas</option>`).join('')}</select>
+      <h2 style="margin-top:10px">🎯 Dificultad</h2>
+      <select id="dif" onchange="cambiarAjustes()">
+        <option value="facil" ${st.dif==='facil'?'selected':''}>Fácil: solo los hits de cada artista</option>
+        <option value="normal" ${st.dif==='normal'?'selected':''}>Normal</option>
+        <option value="dificil" ${st.dif==='dificil'?'selected':''}>Difícil: también temas menos conocidos</option>
+      </select></div>
+      <button onclick="accion('start')" ${ocupado?'disabled':''}>${ocupado ? '⏳ Buscando el primer tema…' : `▶ Empezar con ${n} jugador${n===1?'':'es'}`}</button>`;
+  } else {
+    ajustes = `<div class="card"><h2>🎼 Categorías</h2><p style="margin:0">${nombresCats.map(x => `<span class="pill">${x}</span>`).join(' ')}</p>
+      <p class="mini" style="margin:10px 0 0">${st.songs} temas · dificultad ${({facil:'fácil',normal:'normal',dificil:'difícil'})[st.dif]}</p></div>
+      <p class="big">Esperando que el anfitrión empiece…</p>`;
+  }
+  const avisoLocal = LAN && /^(localhost|127\.|\[::1\])/.test(location.hostname)
+    ? `<div class="aviso">⚠️ Abriste el juego con <b>localhost</b>. El QR igual apunta a <a href="${esc(LAN)}">${esc(LAN)}</a>, que es la dirección que tienen que usar tus amigos.</div>` : '';
+  return `<div class="card" style="text-align:center"><p class="mini" style="margin:0">Código de la sala</p><div class="code-big">${S.code}</div>
+    <img class="qr" src="${qrSrc()}" alt="QR para entrar a la sala" onerror="this.style.display='none'">
+    <p class="mini" style="margin:0">Escaneen el QR con la cámara o entren con el código</p>${avisoLocal}
+    <button class="sec" onclick="compartir()">🔗 Compartir enlace</button></div>
+    <div class="card" style="text-align:center">${cajaAudio()}</div>
+    <div class="card"><h2>Jugadores (${n}/12)</h2>${listaJug()}</div>${ajustes}
+    <button class="sec" onclick="verReglas()">📖 Cómo se juega</button>
+    <button class="sec" onclick="salir()">Salir</button>`;
+}
+function tocarCat(id) {
+  const sel = [...(catsElegidas || S.settings.cats)];
+  const i = sel.indexOf(id);
+  if (i >= 0) { if (sel.length === 1) return; sel.splice(i, 1); } else sel.push(id);
+  catsElegidas = sel; render(); cambiarAjustes();
+}
+function cambiarAjustes() {
+  const cats = catsElegidas || S.settings.cats;
+  accion('settings', {cats, songs: +document.getElementById('songs').value, dif: document.getElementById('dif').value})
+    .then(() => { catsElegidas = null; });
+}
+
+const encabezado = () => `<div class="num">TEMA ${S.n} DE ${S.total}</div>`;
+const avisoBloqueado = () => bloqueado ? `<button class="activar" onclick="activarAudio()">🔇 Tocá acá para escuchar</button>` : '';
+
+function fPlay() {
+  const yo = porId()[S.meId];
+  const espera = ahoraServ() < S.clip.at;
+  const reanuda = S.clip.pos > 0.5;
+  let centro;
+  if (yo.tried) centro = `<p class="big">Ya respondiste este tema</p><p class="mini">Escuchá cómo le va al resto 🎧</p>`;
+  else centro = `<button class="lase" id="lase" onclick="laSe()" ${espera ? 'disabled' : ''}>✋<br>¡LA SÉ!<small>pausa la música</small></button>`;
+  return `${encabezado()}
+    ${espera ? `<div class="cuenta" id="cuenta">${Math.ceil(S.clip.at - ahoraServ())}</div><p class="mini">${reanuda ? 'Vuelve a sonar para los que quedan…' : 'Preparate…'}</p>` : '<div class="disco"></div>'}
+    <div class="barra"><i id="barra"></i></div>
+    ${avisoBloqueado()}${centro}
+    <div class="card" style="margin-top:14px"><h2>🏆 Puntos</h2>${marcador(true)}</div>`;
+}
+function laSe() {
+  au.pause();   // se pausa ya en este celu; los demás se enteran en menos de un segundo
+  Sonidos.carta();
+  accion('buzz');
+}
+
+function fGuess() {
+  const quien = porId()[S.guesser];
+  if (S.guesser !== S.meId || !S.opts) {
+    return `${encabezado()}<div class="disco"></div>
+      <p class="big">⏸️ ${esc(quien ? quien.name : '?')} está adivinando…</p>
+      <div class="timer" id="timer">${Math.ceil(S.guessEnd - ahoraServ())}</div>
+      <div class="card"><h2>🏆 Puntos</h2>${marcador(true)}</div>`;
+  }
+  const lista = (ops, sel, tipo) => ops.map((o, i) =>
+    `<button class="op ${sel === i ? 'sel' : ''}" onclick="elegir('${tipo}',${i})">${esc(o)}</button>`).join('');
+  return `${encabezado()}<div class="timer" id="timer">${Math.ceil(S.guessEnd - ahoraServ())}</div>
+    <p class="mini" style="margin-top:0">¡Pausaste la música! Elegí rápido.</p>
+    <div class="card"><h2>🎵 ¿Qué tema es? <small style="opacity:.8">(2 pts)</small></h2><div class="opcs">${lista(S.opts.t, selT, 't')}</div></div>
+    <div class="card"><h2>🎤 ¿Quién lo canta? <small style="opacity:.8">(1 pt)</small></h2><div class="opcs">${lista(S.opts.a, selA, 'a')}</div></div>
+    <button class="cyan" onclick="responder()" ${selT < 0 && selA < 0 ? 'disabled' : ''}>Responder ✅</button>`;
+}
+function elegir(tipo, i) { if (tipo === 't') selT = selT === i ? -1 : i; else selA = selA === i ? -1 : i; render(); }
+function responder() { accion('answer', {t: selT, a: selA}); }
+
+function fReveal() {
+  const pj = porId(), song = S.song || {};
+  const ganador = (S.answers || []).find(x => x.tOk);
+  const resp = (S.answers || []).map(x => {
+    const p = pj[x.id]; if (!p) return '';
+    const det = x.t === null && x.a === null ? 'No llegó a responder'
+      : `${x.tOk ? '✅' : '❌'} ${x.t === null ? 'sin tema' : esc(x.t)} · ${x.aOk ? '✅' : '❌'} ${x.a === null ? 'sin cantante' : esc(x.a)}`;
+    return `<div class="resp">${av(p)}<div class="d"><b>${esc(p.name)}</b><br>${det}</div><span class="pts">+${x.pts}</span></div>`;
+  }).join('');
+  const ultimo = S.n >= S.total;
+  return `${encabezado()}
+    ${song.cover ? `<img class="tapa" src="${esc(song.cover)}" alt="">` : ''}
+    <div class="tema">${esc(song.title || '')}</div><div class="artista">${esc(song.artist || '')}</div>
+    <p class="big">${ganador ? `🎉 ¡La sacó ${esc(pj[ganador.id] ? pj[ganador.id].name : '')}!` : '😅 Nadie la sacó'}</p>
+    ${resp ? `<div class="card">${resp}</div>` : ''}
+    <div class="card"><h2>🏆 Puntos</h2>${marcador(false)}</div>
+    ${S.isHost ? `<button onclick="accion('next')" ${ocupado?'disabled':''}>${ocupado ? '⏳ Buscando el próximo…' : (ultimo ? 'Ver resultados 🏆' : 'Siguiente tema ▶')}</button>` : '<p class="mini">El anfitrión pasa al siguiente tema</p>'}`;
+}
+
+function fEnd() {
+  const orden = [...S.players].sort((a, b) => b.score - a.score);
+  const top = orden[0], empate = orden.length > 1 && orden[1].score === top.score;
+  const medallas = ['🥇','🥈','🥉'];
+  let pos = 0, prev = null;
+  const filas = orden.map((p, i) => { if (p.score !== prev) { pos = i; prev = p.score; }
+    return `<div class="rank ${p.id === S.meId ? 'yo' : ''}"><span class="m">${medallas[pos] || (pos + 1)}</span>${av(p)}<span>${esc(p.name)}</span><span class="p">${p.score} pts</span></div>`; }).join('');
+  return `<div class="win">${empate ? '🤝 ¡Empate arriba!' : `🏆 ¡Ganó ${esc(top.name)}!`}</div>
+    <p class="mini">${S.total} temas jugados</p>
+    <div class="card">${filas}</div>
+    ${S.isHost ? `<button onclick="accion('start')" ${ocupado?'disabled':''}>${ocupado ? '⏳ Buscando el primer tema…' : '🔄 Otra partida igual'}</button>
+      <button class="sec" onclick="accion('again')">🎼 Cambiar categorías</button>` : '<p class="mini">El anfitrión puede armar otra partida</p>'}
+    <button class="sec" onclick="salir()">Salir de la sala</button>`;
+}
+
+render();
+if (ses) empezarPoll();
+api('config', {}, false).then(c => { LAN = c.lan || null; CATS = c.cats || []; if (S && S.phase === 'lobby') render(); }).catch(() => {});
+</script>
+</body>
+</html>

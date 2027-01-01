@@ -57,7 +57,7 @@ echo.
 if defined IP (
   echo  ENTRA VOS Y TUS AMIGOS CON:   http://%IP%:%PORT%
   echo  ^(los celulares tienen que estar en el MISMO WiFi que esta PC^)
-  echo  Ahi eligen: Trivia entre Amigos o Impostores de Futbol.
+  echo  Ahi eligen: Trivia, Impostores de Futbol o Adivina la Cancion.
 ) else (
   echo  No se encontro la IP de red. Conectate al WiFi y volve a abrir este archivo.
   echo  En esta PC abri: http://localhost:%PORT%
@@ -66,7 +66,8 @@ echo.
 echo  Para cerrar el servidor, cerra esta ventana.
 echo.
 start "" "%OPEN%"
-"php\php.exe" -S 0.0.0.0:%PORT% router.php
+rem openssl: el juego de musica busca las canciones en internet (Deezer) por https
+"php\php.exe" -d extension_dir="%~dp0php\ext" -d extension=openssl -S 0.0.0.0:%PORT% router.php
 pause
 exit /b
 
